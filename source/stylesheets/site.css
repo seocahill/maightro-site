@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer components {
+  /* Custom radio button styling for peer-checked states */
+  input[type="radio"]:checked + div {
+    @apply border-green-600 bg-green-50 shadow-md;
+  }
+  
+  input[type="radio"]:checked + div .radio-dot {
+    @apply border-green-600 bg-green-600;
+  }
+}
+
 .submit-button {
   position: relative;
 }

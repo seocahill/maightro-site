@@ -11,74 +11,42 @@
     <%= javascript_include_tag "site" %>
     <script src="https://unpkg.com/htmx.org@1.8.4"></script>
   </head>
-  <body>
-    <header class="bg-green-500 py-4">
-      <div class="container mx-auto flex justify-between items-center px-4">
-        <a href="/" class="text-white font-bold text-xl">Maytró</a>
-        <nav>
-          <ul class="flex space-x-4">
-            <li><a href="articles/about.html" class="text-white hover:text-gray-300">About</a></li>
-            <li><a href="articles/history.html" class="text-white hover:text-gray-300">History</a></li>
-            <li><a href="articles/analysis.html" class="text-white hover:text-gray-300">Analysis</a></li>
-          </ul>
-        </nav>
-      </div>
+  <body class="bg-gray-50">
+    <!-- Header with green theme and red accent for Mayo -->
+    <header class="bg-gradient-to-r from-green-700 to-green-800 shadow-lg border-b-2 border-red-600">
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between">
+          <div class="flex items-center">
+            <div class="flex-shrink-0">
+              <a href="/" class="block">
+                <h1 class="text-2xl font-bold text-white">
+                  <span class="ml-2">Maightró</span>
+                  <span class="ml-2 text-red-400">Mayo</span>
+                </h1>
+                <p class="text-xs text-green-200 mt-0.5">Local Rail Service</p>
+              </a>
+            </div>
+          </div>
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-4">
+              <a href="/" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+              <a href="articles/about.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+              <a href="articles/history.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">History</a>
+              <a href="articles/analysis.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Analysis</a>
+            </div>
+          </div>
+        </div>
+      </nav>
     </header>
-    <main class="bg-cover bg-no-repeat bg-center min-h-screen" style="background-image: url('images/maytro.jpg')">
-      <section class="md:py-20 py-8">
-        <div class="container mx-auto px-4">
-          <h1 class="md:text-4xl text-2xl font-bold mb-8">Search local rail services in Mayo</h1>
-          <!-- Update the form to include inputs for "from", "to", and "date" -->
-          <form action="#" class="max-w-lg mx-auto lg:flex lg:items-center lg:justify-center lg:space-x-4" method="GET" hx-post="//<%= ENV.fetch('API_DOMAIN', 'localhost:9292') %>/timetable" hx-target="#results-table">
-            <div class="flex flex-col mb-4 lg:flex-row lg:mb-0 lg:items-center">
-              <label for="from" class="hidden lg:block text-gray-600 mr-4">From:</label>
-              <select id="from" name="from" class="py-3 px-4 rounded-lg border-t border-b border-l text-gray-800 border-gray-200  ml-0 lg:ml-2">
-                <option value="Ballina" selected>Ballina</option>
-                <option value="Foxford">Foxford</option>
-                <option value="Castlebar">Castlebar</option>
-                <option value="Westport">Westport</option>
-                <option value="Claremorris">Claremorris</option>
-                <option value="Ballyhaunis">Ballyhaunis</option>
-              </select>
-            </div>
-            <div class="flex flex-col mb-4 lg:flex-row lg:mb-0 lg:items-center">
-              <label for="to" class="hidden lg:block text-gray-600 mr-4">To:</label>
-              <select id="to" name="to" class="py-3 px-4 rounded-lg border-t border-b border-l text-gray-800 border-gray-200  ml-0 lg:ml-2">
-                <option value="Ballina">Ballina</option>
-                <option value="Foxford">Foxford</option>
-                <option value="Castlebar">Castlebar</option>
-                <option value="Westport" selected>Westport</option>
-                <option value="Claremorris">Claremorris</option>
-                <option value="Ballyhaunis">Ballyhaunis</option>
-              </select>
-            </div>
-            <div class="flex flex-col mb-4 lg:flex-row lg:mb-0 lg:items-center">
-              <label for="date" class="hidden lg:block text-gray-600 mr-4">Date:</label>
-              <input type="date" id="date" name="date" class="py-3 px-4 rounded-lg border-t border-b border-l text-gray-800 border-gray-200  ml-0 lg:ml-2">
-            </div>
-            <div class="flex flex-col mb-4 lg:flex-row lg:mb-0 lg:items-center">
-              <label for="timetable" class="hidden lg:block text-gray-600 mr-4">Timetable:</label>
-              <select id="timetable" name="scenario" class="py-3 px-4 rounded-lg border-t border-b border-l text-gray-800 border-gray-200  ml-0 lg:ml-2">
-                <option value="Option1" selected>Current</option>
-                <option value="Option1a">Current with better connections</option>
-                <option value="Option2">Ballina-Westport direct</option>
-                <option value="Option3">Extra Claremorris services</option>
-                <option value="Option3b">Extra Ballyhaunis services</option>
-              </select>
-            </div>
-            <button class="py-3 px-6 bg-green-500 text-white font-semibold rounded-lg border border-green-500 hover:bg-green-600 transition-all duration-300 mt-4 lg:mt-0 transition duration-200 ease-in-out submit-button htmx">
-              <span class="default-text">Search</span>
-              <span class="loading-text hidden">Loading...</span>
-            </button>
-            <!-- Add a button to reverse the direction of travel -->
-            <button class="py-3 px-6 bg-gray-200 text-gray-800 font-semibold rounded-lg border border-gray-200 hover:bg-gray-300 transition-all duration-300 ml-4" id="reverseDirection"  onclick="swapValues()">Reverse</button>
-          </form>
-        </div>
-      </section>
-      <section class="py-20">
-        <div class="container mx-auto px-4" id="results-table">
-          <%= yield %>
-        </div>
-      </section>
+
+    <main class="min-h-screen">
+      <%= yield %>
     </main>
+
+    <footer class="bg-gray-800 text-gray-300 py-8 mt-12">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-sm">Maightró - Imagining better rail service for Mayo</p>
+      </div>
+    </footer>
   </body>
+</html>

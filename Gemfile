@@ -13,3 +13,5 @@ gem "middleman-blog", "~> 4.0"
 gem "nokogiri", "~> 1.14"
 
 gem "builder", "~> 3.2"
+gem 'bigdecimal' # Required for Ruby 3.4+
+gem 'mutex_m' # Required for Ruby 3.4+

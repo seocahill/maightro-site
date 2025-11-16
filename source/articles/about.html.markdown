@@ -39,7 +39,7 @@ Perhaps this was the final motivation required to build the Maytró site, that i
 For a deeper dive into the code you can [check this page out](/articles/analysis.html) but here’s a quick non-technical overview. All train data is pulled from the same source as the irishrail website/app. On top of that I offer 5 different “flavours” of maytró to choose from. The approach is to start with existing services and progressively enhance them, using available resources.
 
 *   Option 1 is simply the status quo, just presented to you in a more Mayo-centric fashion. You can use this as you would irishrail.ie.
-*   Option 2 improves on the status quo by shifting trains around to make better connections so all trains are usable.
+*   Option 2 improves on the status quo by shifting trains around to make Current + Better connections so all trains are usable.
 *   Options 3 optimizes the use of the Ballina railcar while keeping current connections to the Dublin trains. Generally trains between Ballina and Westport are direct. Some trains only go to Castlebar, due to timing constraints. I schedule trains starting with the first real morning train and going until midnight.
 *   Option 4 adds a fictional extra railcar starting from Claremorris (inspired by the 15 minutes Westport group tweet) to complete the Maytró network! The idea here is to run it up and down to Westport while connecting to Ballina trains as much as possible given the constraints of existing real trains.
 *   Option 5 is as above but extended to Ballyhaunis.
