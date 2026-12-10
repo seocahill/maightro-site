@@ -1,0 +1,190 @@
+// Maytró journey planner. Everything runs in the browser from data/timetables.json,
+// which the timetable engine exports (see scripts/export_timetables.py).
+(function () {
+  "use strict";
+
+  var TOWNS = ["ballina", "foxford", "castlebar", "westport", "claremorris", "ballyhaunis"];
+  var MIN_CHANGE = 2, MAX_CHANGE = 30;   // minutes allowed for a change of train
+  var FIRST_HOUR = 6, LAST_HOUR = 22;   // hours shown in the strip and counted in the summary
+
+  var data, state = { from: "ballina", to: "westport", option: "1a" };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function hhmm(m) {
+    m = ((m % 1440) + 1440) % 1440;
+    return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function name(p) { return data.places[p] || p; }
+
+  // One train's leg from place a to place b, if it calls at both in that order.
+  function leg(train, a, b) {
+    var s = train.stops, i, j;
+    for (i = 0; i < s.length; i++) if (s[i][0] === a && s[i][2] != null) break;
+    if (i >= s.length) return null;
+    for (j = i + 1; j < s.length; j++) if (s[j][0] === b && s[j][1] != null) {
+      return { train: train, from: a, to: b, dep: s[i][2], arr: s[j][1] };
+    }
+    return null;
+  }
+
+  // Direct trains and journeys with one change, keeping only the ones nobody would skip:
+  // drop a journey if another leaves no earlier and arrives no later.
+  function journeys(option, a, b) {
+    var trains = option.trains, out = [], places = Object.keys(data.places);
+    trains.forEach(function (t) {
+      var d = leg(t, a, b);
+      if (d) out.push({ dep: d.dep, arr: d.arr, legs: [d] });
+    });
+    places.forEach(function (x) {
+      if (x === a || x === b) return;
+      trains.forEach(function (t1) {
+        var l1 = leg(t1, a, x);
+        if (!l1) return;
+        trains.forEach(function (t2) {
+          if (t2 === t1) return;
+          var l2 = leg(t2, x, b);
+          if (!l2) return;
+          var wait = l2.dep - l1.arr;
+          if (wait >= MIN_CHANGE && wait <= MAX_CHANGE) out.push({ dep: l1.dep, arr: l2.arr, legs: [l1, l2] });
+        });
+      });
+    });
+    out.sort(function (p, q) { return p.dep - q.dep || p.arr - q.arr || p.legs.length - q.legs.length; });
+    return out.filter(function (j) {
+      return !out.some(function (k) {
+        return k !== j && k.dep >= j.dep && k.arr <= j.arr &&
+          (k.dep > j.dep || k.arr < j.arr || k.legs.length < j.legs.length);
+      });
+    }).filter(function (j, i, arr) {  // identical times: keep the first (fewest changes)
+      return i === 0 || arr[i - 1].dep !== j.dep || arr[i - 1].arr !== j.arr;
+    });
+  }
+
+  function hoursServed(js) {
+    var h = {};
+    js.forEach(function (j) { var x = Math.floor(j.dep / 60); if (x >= FIRST_HOUR && x <= LAST_HOUR) h[x] = true; });
+    return h;
+  }
+
+  function journeyCard(j, isNew) {
+    var mins = j.arr - j.dep, change;
+    if (j.legs.length > 1) {
+      change = "Change at " + esc(name(j.legs[0].to)) + ", " + (j.legs[1].dep - j.legs[0].arr) + " min wait";
+    } else {
+      change = "Direct";
+    }
+    return '<li class="flex items-center justify-between rounded-lg bg-white ring-1 ' +
+      (isNew ? "ring-green-300" : "ring-stone-200") + ' px-4 py-3">' +
+      '<div><div class="font-semibold tabular-nums">' + hhmm(j.dep) + ' → ' + hhmm(j.arr) + '</div>' +
+      '<div class="text-xs text-stone-500">' + change + '</div></div>' +
+      '<div class="text-right"><div class="text-sm tabular-nums">' + mins + ' min</div>' +
+      (isNew ? '<span class="inline-block mt-0.5 rounded bg-green-100 px-1.5 text-xs font-medium text-green-800">new</span>' : "") +
+      '</div></li>';
+  }
+
+  function emptyCard() {
+    return '<li class="rounded-lg bg-white ring-1 ring-stone-200 px-4 py-6 text-center text-sm text-stone-500">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</li>';
+  }
+
+  function stat(label, before, after, better) {
+    return '<div class="rounded-xl bg-white ring-1 ring-stone-200 p-4">' +
+      '<div class="text-sm text-stone-500">' + label + '</div>' +
+      '<div class="mt-1 text-2xl font-bold tabular-nums"><span class="text-stone-400">' + before + '</span>' +
+      ' <span class="text-stone-300">→</span> <span class="' + (better ? "text-green-700" : "") + '">' + after + '</span></div></div>';
+  }
+
+  function strip(label, hours, cls) {
+    var cells = "";
+    for (var h = FIRST_HOUR; h <= LAST_HOUR; h++) {
+      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-6 flex-1 rounded-sm ' + (hours[h] ? cls : "bg-stone-100") + '"></div>';
+    }
+    return '<div class="flex items-center gap-3"><div class="w-28 sm:w-44 shrink-0 text-sm text-stone-600 truncate">' + esc(label) + '</div>' +
+      '<div class="flex flex-1 gap-0.5">' + cells + '</div></div>';
+  }
+
+  function avgMinutes(js) {
+    if (!js.length) return null;
+    return Math.round(js.reduce(function (s, j) { return s + j.arr - j.dep; }, 0) / js.length);
+  }
+
+  function render() {
+    var today = data.options.find(function (o) { return o.key === "today"; });
+    var opt = data.options.find(function (o) { return o.key === state.option; }) ||
+      data.options.find(function (o) { return o.key !== "today"; });
+    var a = state.from, b = state.to;
+
+    document.querySelectorAll("#options button").forEach(function (btn) {
+      var on = btn.dataset.key === opt.key;
+      btn.className = "rounded-full px-3 py-1.5 text-sm ring-1 " + (on ? "bg-green-700 text-white ring-green-700" : "bg-white text-stone-700 ring-stone-300 hover:ring-green-600");
+      btn.setAttribute("aria-pressed", on);
+    });
+    $("option-desc").textContent = opt.description;
+    $("title-option").textContent = "With Maytró: " + opt.label;
+
+    if (a === b) {
+      $("summary").innerHTML = ""; $("hours").innerHTML = ""; $("moved").innerHTML = "";
+      $("list-today").innerHTML = $("list-option").innerHTML = '<li class="text-sm text-stone-500">Pick two different towns.</li>';
+      return;
+    }
+
+    var jt = journeys(today, a, b), jo = journeys(opt, a, b);
+    var ht = hoursServed(jt), ho = hoursServed(jo);
+    var nt = Object.keys(ht).length, no = Object.keys(ho).length, span = LAST_HOUR - FIRST_HOUR + 1;
+    var at = avgMinutes(jt), ao = avgMinutes(jo);
+    // "new" = no train today leaving within 15 minutes of this one
+    var isNew = function (j) { return !jt.some(function (k) { return Math.abs(k.dep - j.dep) <= 15; }); };
+
+    $("summary").innerHTML =
+      stat("Trains a day", jt.length, jo.length, jo.length > jt.length) +
+      stat("Hours with a train (of " + span + ")", nt, no, no > nt) +
+      stat("Average journey", at == null ? "–" : at + " min", ao == null ? "–" : ao + " min", at != null && ao != null && ao < at);
+
+    $("hours").innerHTML = strip("Today", ht, "bg-stone-400") + strip(opt.label, ho, "bg-green-600") +
+      '<div class="flex items-center gap-3 text-xs text-stone-400"><div class="w-28 sm:w-44 shrink-0"></div><div class="flex flex-1 justify-between"><span>06:00</span><span>12:00</span><span>18:00</span><span>22:00</span></div></div>';
+
+    $("list-today").innerHTML = jt.length ? jt.map(function (j) { return journeyCard(j, false); }).join("") : emptyCard();
+    $("list-option").innerHTML = jo.length ? jo.map(function (j) { return journeyCard(j, isNew(j)); }).join("") : emptyCard();
+
+    var moved = opt.moved || [];
+    $("moved").innerHTML = moved.length ?
+      '<div class="rounded-xl bg-amber-50 ring-1 ring-amber-200 p-4 text-sm text-amber-900"><strong>What this option changes on the main line.</strong> ' +
+      moved.map(function (m) {
+        return "The " + hhmm(m.published) + " from " + esc(name(m.from)) + " runs " + Math.abs(m.shift) + " minutes " + (m.shift > 0 ? "later" : "earlier") + " through Mayo.";
+      }).join(" ") + " Irish Rail would need to confirm these against the rest of the line.</div>" : "";
+
+    var q = "?from=" + a + "&to=" + b + "&option=" + opt.key;
+    if (location.search !== q) history.replaceState(null, "", q);
+  }
+
+  function setup() {
+    var params = new URLSearchParams(location.search);
+    ["from", "to", "option"].forEach(function (k) { if (params.get(k)) state[k] = params.get(k); });
+
+    var towns = TOWNS.filter(function (t) { return data.places[t]; });
+    ["from", "to"].forEach(function (k) {
+      $(k).innerHTML = towns.map(function (t) { return '<option value="' + t + '">' + esc(name(t)) + "</option>"; }).join("");
+      $(k).value = state[k];
+      $(k).addEventListener("change", function () { state[k] = this.value; render(); });
+    });
+    $("swap").addEventListener("click", function () {
+      var f = state.from; state.from = state.to; state.to = f;
+      $("from").value = state.from; $("to").value = state.to; render();
+    });
+
+    $("options").innerHTML = data.options.filter(function (o) { return o.key !== "today"; }).map(function (o) {
+      return '<button type="button" data-key="' + o.key + '">' + esc(o.label) + "</button>";
+    }).join("");
+    document.querySelectorAll("#options button").forEach(function (btn) {
+      btn.addEventListener("click", function () { state.option = this.dataset.key; render(); });
+    });
+
+    var d = new Date(data.date + "T12:00:00");
+    $("data-note").textContent = "Timetables for " + d.toLocaleDateString("en-IE", { weekday: "long", day: "numeric", month: "long", year: "numeric" }) +
+      ", from Irish Rail's published GTFS data (" + data.gtfs + "). The Maytró options come from an open-source scheduling model that keeps every Dublin connection Irish Rail guarantees today and the single-track rules. They are proposals, not a real service. A change of train counts if the wait is 2 to " + MAX_CHANGE + " minutes.";
+    render();
+  }
+
+  fetch("/data/timetables.json").then(function (r) { return r.json(); }).then(function (d) { data = d; setup(); })
+    .catch(function () { $("list-today").innerHTML = '<li class="text-sm text-red-700">Couldn\'t load the timetables.</li>'; });
+})();

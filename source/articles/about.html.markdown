@@ -1,21 +1,19 @@
 ---
 
-title: About
+title: Why Maytró
 date: 2023-04-12 09:00 UTC
 tags: articles
 
 ---
 
-About Maytró
---------------
+Why Maytró
+----------
 
-<img src="../images/map.svg">
-
-“Maytró” (this website) is conceived to be both practical and aspirational. At heart it’s simply an online rail journey planner exclusively branded for Mayo. Its other purpose is to demonstrate concretely, how easy it would be to provide significantly more useful local rail services than those currently offered.
+“Maytró” (this website) is conceived to be both practical and aspirational. At heart it’s a rail journey planner for Mayo. Its other purpose is to demonstrate concretely, how easy it would be to provide significantly more useful local rail services than those currently offered.
 
 The name (apologies if obvious) is a combination of Mayo and metro and Maigh Eo agus méitreo i nGaeilge - "Maightreo" mar a thugaim air. The original project, the inspiration for this proposal, was called "Mayolink".
 
-The actual service itself as mentioned [elsewhere](#history) has been going since 2007. “Phase 1” (let’s hopefully call it!) covers a grand total of 15 miles between Foxford and Ballina. There are eight trains each way, the first one leaving Ballina at 5:05 and the last one arriving back in Ballina 21:32. The interval between each train in either direction is about 2 hours on average. This makes it a more frequent service than any available in Limerick, Galway or Waterford, numbers three to five of Ireland’s most populous cities. It’s a glimpse of what the service could really be like, if it was operated in a way that sought to maximize available resources.
+The actual service itself as mentioned [elsewhere](/articles/history.html) has been going since 2007. “Phase 1” (let’s hopefully call it!) covers a grand total of 15 miles between Foxford and Ballina. There are eight trains each way, the first one leaving Ballina at 5:05 and the last one arriving back in Ballina 21:32. The interval between each train in either direction is about 2 hours on average. This makes it a more frequent service than any available in Limerick, Galway or Waterford, numbers three to five of Ireland’s most populous cities. It’s a glimpse of what the service could really be like, if it was operated in a way that sought to maximize available resources.
 
 It is possible today to get as far as Westport but the service is an afterthought to say the least. There are a handful of viable connections each way, three in the evening from Ballina (none before 3pm) and a couple before lunch from Westport and one in the evening. The travel time is competitive but could be much better (50-55 mins or about 65 km/h on average), there is the penalty of a modal change (though the connection is guaranteed) and day returns are not really doable. It’s just about better than nothing but people do use it nevertheless. Even for something as simple as a Mayo match in Castlebar, it’s not really usable.
 
@@ -34,24 +32,7 @@ Leaving with our tail between our legs we passed the building site of the new by
 
 Perhaps this was the final motivation required to build the Maytró site, that is to raise awareness of alternative approaches to solving Mayo's transport problems, solutions that leverage existing, under-utilised infrastructure.
 
-<h3 id="how-it-works">How it works</h3>
-
-For a deeper dive into the code you can [check this page out](/articles/analysis.html) but here’s a quick non-technical overview. All train data is pulled from the same source as the irishrail website/app. On top of that I offer 5 different “flavours” of maytró to choose from. The approach is to start with existing services and progressively enhance them, using available resources.
-
-*   Option 1 is simply the status quo, just presented to you in a more Mayo-centric fashion. You can use this as you would irishrail.ie.
-*   Option 2 improves on the status quo by shifting trains around to make Current + Better connections so all trains are usable.
-*   Options 3 optimizes the use of the Ballina railcar while keeping current connections to the Dublin trains. Generally trains between Ballina and Westport are direct. Some trains only go to Castlebar, due to timing constraints. I schedule trains starting with the first real morning train and going until midnight.
-*   Option 4 adds a fictional extra railcar starting from Claremorris (inspired by the 15 minutes Westport group tweet) to complete the Maytró network! The idea here is to run it up and down to Westport while connecting to Ballina trains as much as possible given the constraints of existing real trains.
-*   Option 5 is as above but extended to Ballyhaunis.
-
-You can find a statistical analysis of each option [here.](/results.html) There are also some limitations to this current iteration worth mentioning:
-
-*   I assume extra resources when needed for a particular option (staff, fuel, extra rolling stock etc) are simply available.
-*   I haven’t specifically preserved paths for freight trains as I don’t have an information on scheduling.
-*   The junction layout at Manulla is not optimal when two trains have to cross.
-*   Some options have specific limitations, see page on [code](/articles/analysis.html#code) for more.
-
-Having admitted the above, these limitations are trivial, taking into account the scope of the project itself. This is not metrolink.
+The [journey planner](/) shows today's trains next to each Maytró option, and [the case](/case.html) sets out the proposal and what it needs.
 
 ### Policy
 
@@ -77,7 +58,7 @@ What a pity that in the hypercentralized, technocratically ruled society we live
 
 The [Connecting Ireland Mobility Plan](https://www.nationaltransport.ie/connecting-ireland/) mandates local bus services for all towns with a population over 10,000. In countries with well functioning regional public transport, modes compliment each other creating a network effect as opposed to ignoring or "competing" against each other. The Maytró map thus includes bus transfer points at Ballina and Castlebar, necessary given the natural hinterland of the former and the spread out topography of the latter.
 
-_Example local bus network for Ballina linking traditional satellite towns ranging in population from 500-2000 inhabitants. Ardnaree is the eastern shore of the town centre, the Quay is the main suburb. Tireragh and Tirawley are historical Túatha that extend from either side of the town._ ![Ballina local bus](ballina-bus.svg) _My attempt at an orbital bus line for Castlebar, starting and finishing at the railway station. [The Draft Castlebar Town Plan 7.9.1](https://consult.mayo.ie/en/consultation/draft-castlebar-town-environs-local-area-plan-2023-2029) contains details of two bus routes, one serving the train station on a circuitous route._ ![Castlebar local bus](Castlebar-bus-map.svg)
+_Example local bus network for Ballina linking traditional satellite towns ranging in population from 500-2000 inhabitants. Ardnaree is the eastern shore of the town centre, the Quay is the main suburb. Tireragh and Tirawley are historical Túatha that extend from either side of the town._ ![Ballina local bus](/images/ballina-bus.svg) _My attempt at an orbital bus line for Castlebar, starting and finishing at the railway station. [The Draft Castlebar Town Plan 7.9.1](https://consult.mayo.ie/en/consultation/draft-castlebar-town-environs-local-area-plan-2023-2029) contains details of two bus routes, one serving the train station on a circuitous route._ ![Castlebar local bus](/images/Castlebar-bus-map.svg)
 
 Another aspect of Maytró is the ambition to run early and late. Citizens should be able to use the service not just for daytime appointments but also for leisure and nocturnal entertainment. This is also consistent with current Government policy. The recent report from the [Night Time Economy Taskforce](https://www.gov.ie/en/publication/c1ba7-report-of-the-night-time-economy-taskforce/) (which the current government has committed to implement) speaks about “Public transport as an essential support for the NTE” and recommends “Additional Night-Time Economy services in rural areas”. An interesting thought experiment is to consider the difference between jumping on a train to go from a bar in one part of Berlin or London to a bar in another, a trip that could take 45 minutes or longer. Is there any reason why one wouldn't do the same in Mayo assuming Maytró existed, was similarly affordable and ran at night?
 
@@ -101,7 +82,7 @@ Maytró is a simple idea that could be massively progressive for Mayo. Whether a
 
 Maytró fits neatly into national and local policy frameworks both current and past. It requires little extra resourcing, it is rather about adopting a new mental model, defining new, heightened expectations around what level of service the Irish public can expect, outside Dublin.
 
-While other regional cities are starting to talk about implementing local rail services (and that is both welcome and overdue), there is no reason why Mayo should have to wait at the back of the line. Mayo is ready to lead, this project is ready to go. The required investment is so negligible as to be not worth mentioning.
+While other regional cities are starting to talk about implementing local rail services (and that is both welcome and overdue), there is no reason why Mayo should have to wait at the back of the line. Mayo is ready to lead, this project is ready to go. The first step, re-timing the Ballina railcar, needs no new trains or track.
 
 In my opinion it would be infinitely more beneficial for Mayo if its railways changed focus to knitting local urban settlements together into a whole (as happens in a traditional city) instead of delivering people to Dublin. The last number of decades has seen knowledge freed from physical centralization. This was followed during the pandemic by the distribution of the workplace, long delayed due to resistance from rentiers and the manager-worker power dynamic but finally born out of necessity. The dominance of a single location in Ireland is an anachronism historically and it makes no sense under our current social conditions, yet our thinking around public transport provision is still wired that way.
 

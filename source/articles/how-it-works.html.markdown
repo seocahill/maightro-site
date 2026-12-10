@@ -1,0 +1,56 @@
+---
+
+title: How it works
+date: 2026-12-10 09:00 UTC
+tags: articles
+
+---
+
+How it works
+------------
+
+Every timetable on this site comes from an open-source scheduling model. The code and data are [on GitHub](https://github.com/seocahill/maightro) under the Unlicense, so anyone can check or re-run the results.
+
+### The data
+
+The model reads Irish Rail's published timetable in GTFS format, the open data feed the National Transport Authority publishes for journey planners. The "Today" timetable in the [journey planner](/) is that feed, unchanged, for the date shown at the bottom of the page.
+
+### The railway
+
+One file describes the railway in Mayo, from Ballyhaunis to Westport plus the Ballina branch:
+
+- the stations, and how many trains each can hold at once
+- the single-track sections between them and the running time over each, taken from the published timetable
+- where trains can pass: Claremorris, the termini, and any proposed loop (Foxford, Castlebar or Manulla) an option switches on
+- how long a railcar needs to turn around, and what counts as a connection
+
+Each option is then a short list of settings: which railcars run, where each may turn back, and which loops exist. Options are combinations of settings, not separate programs.
+
+### The solver
+
+The model uses Google's OR-Tools CP-SAT solver to choose which railcar trips run and when. It must:
+
+- keep every main line train at its published time, unless the option allows a few minutes' move within Mayo
+- let only one train into a single-track section at a time
+- never put more trains at a station than it has tracks
+- give each railcar its turnaround
+- keep every Dublin connection Irish Rail guarantees today
+
+Within those rules it looks for the timetable that gives the most useful service: for each pair of towns, how many hours of the day have a train, direct or with one short change. Trains spread through the day score better than trains bunched together, and long waits at Manulla cost points.
+
+As a check, today's published timetable is put through the same rules. It passes with no conflicts, which is the main evidence that the model of the track is right.
+
+### The journey planner
+
+The model exports each option's full timetable to a file the website loads. The planner in your browser then finds every direct train and every journey with one change of 2 to 30 minutes, and hides any journey that another one beats on both departure and arrival.
+
+### What the model doesn't cover
+
+- **The main line east of Ballyhaunis.** Where an option moves a Dublin–Westport train, Irish Rail would need to confirm the new path.
+- **Freight.** The freight working timetable isn't public, so freight paths on the Ballina branch aren't reserved.
+- **Crew rosters.** The model reports extra running time, not shifts.
+- **The exact layout at Manulla.** The Ballina railcar is assumed to wait clear of the main line, as it does today.
+
+### History
+
+The first version of Maytró, in 2023, used a hand-written scheduling algorithm in Ruby and the Irish Rail website's journey data. It found the same Option 1a timetable the new model finds, by a different method. You can read the [2023 draft timetable](/articles/2023-draft-timetable.html) it produced.

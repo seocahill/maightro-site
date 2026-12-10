@@ -2,50 +2,36 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!-- Use the title from a page's frontmatter if it has one -->
-    <title><%= current_page.data.title || "Maytró" %></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= current_page.data.title ? "#{current_page.data.title} · Maytró" : "Maytró · a local rail service for Mayo" %></title>
+    <meta name="description" content="Look up any train between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis, today and with the Maytró timetable.">
     <%= stylesheet_link_tag "site" %>
-    <%= javascript_include_tag "site" %>
-    <script src="https://unpkg.com/htmx.org@1.8.4"></script>
   </head>
-  <body class="bg-gray-50">
-    <!-- Header with green theme and red accent for Mayo -->
-    <header class="bg-gradient-to-r from-green-700 to-green-800 shadow-lg border-b-2 border-red-600">
-      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="flex h-20 items-center justify-between">
-          <div class="flex items-center">
-            <div class="flex-shrink-0">
-              <a href="/" class="block">
-                <h1 class="text-2xl font-bold text-white">
-                  <span class="ml-2">Maightró</span>
-                  <span class="ml-2 text-red-400">Mayo</span>
-                </h1>
-                <p class="text-xs text-green-200 mt-0.5">Local Rail Service</p>
-              </a>
-            </div>
-          </div>
-          <div class="hidden md:block">
-            <div class="ml-10 flex items-baseline space-x-4">
-              <a href="/" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
-              <a href="articles/about.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
-              <a href="articles/history.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">History</a>
-              <a href="articles/analysis.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Analysis</a>
-            </div>
-          </div>
-        </div>
+  <body class="bg-stone-50 text-stone-900 antialiased">
+    <header class="bg-green-800 border-b-4 border-red-600">
+      <nav class="mx-auto max-w-5xl px-4 sm:px-6 flex flex-wrap items-center justify-between gap-y-2 py-4">
+        <a href="/" class="flex items-baseline gap-2 text-white">
+          <span class="text-2xl font-bold tracking-tight">Maytró</span>
+          <span class="hidden sm:inline text-sm text-green-200">a local rail service for Mayo</span>
+        </a>
+        <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"], ["/articles/about.html", "Why Maytró"]] %>
+        <ul class="flex flex-wrap gap-1 text-sm">
+          <% nav.each do |href, label| %>
+            <% here = "/#{current_page.path}".sub(/index\.html$/, "") == href %>
+            <li><a href="<%= href %>" class="rounded px-3 py-1.5 <%= here ? 'bg-green-900 text-white' : 'text-green-100 hover:bg-green-700 hover:text-white' %>"><%= label %></a></li>
+          <% end %>
+        </ul>
       </nav>
     </header>
 
-    <main class="min-h-screen">
+    <main>
       <%= yield %>
     </main>
 
-    <footer class="bg-gray-800 text-gray-300 py-8 mt-12">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p class="text-center text-sm">Maightró - Imagining better rail service for Mayo</p>
+    <footer class="mt-16 border-t border-stone-200 bg-white">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-8 text-sm text-stone-500 flex flex-col sm:flex-row gap-2 sm:justify-between">
+        <p>Maytró: Mayo + metro. <span lang="ga">Maigh Eo agus méitreo.</span> An independent proposal, not an Irish Rail service.</p>
+        <p><a class="underline hover:text-stone-700" href="https://github.com/seocahill/maightro">Timetable model and data on GitHub</a></p>
       </div>
     </footer>
   </body>

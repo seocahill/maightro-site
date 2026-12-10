@@ -1,0 +1,43 @@
+name: Refresh timetables
+
+# Re-runs the Maytró timetable engine on Irish Rail's current published timetable
+# and commits source/data/timetables.json if it changed.
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # Mondays 05:00 UTC
+  workflow_dispatch:
+    inputs:
+      engine_ref:
+        description: "Branch or tag of seocahill/maightro to run the engine from"
+        default: "main"
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: seocahill/maightro
+          ref: ${{ inputs.engine_ref || 'main' }}
+          path: maightro
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r maightro/engine/requirements.txt
+      - name: Download today's Irish Rail GTFS
+        working-directory: maightro/engine
+        run: python -m maytro_engine fetch
+      - name: Export timetables
+        working-directory: maightro/engine
+        run: PYTHONPATH=. python "$GITHUB_WORKSPACE/scripts/export_timetables.py" --out "$GITHUB_WORKSPACE/source/data/timetables.json" --time-limit 120
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add source/data/timetables.json
+          git diff --cached --quiet || git commit -m "Refresh timetables from the current Irish Rail GTFS feed"
+          git push
