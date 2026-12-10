@@ -4,21 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><%= current_page.data.title ? "#{current_page.data.title} · Maytró" : "Maytró · a local rail service for Mayo" %></title>
-    <meta name="description" content="Look up any train between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis, today and with the Maytró timetable.">
+    <meta name="description" content="<%= current_page.data.description || "Every train between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis, today and with the Maytró timetable." %>">
+    <meta name="theme-color" content="#0e1116">
+    <link rel="icon" href="/images/mark.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <%= stylesheet_link_tag "site" %>
   </head>
-  <body class="bg-stone-50 text-stone-900 antialiased">
-    <header class="bg-green-800 border-b-4 border-red-600">
-      <nav class="mx-auto max-w-5xl px-4 sm:px-6 flex flex-wrap items-center justify-between gap-y-2 py-4">
-        <a href="/" class="flex items-baseline gap-2 text-white">
-          <span class="text-2xl font-bold tracking-tight">Maytró</span>
-          <span class="hidden sm:inline text-sm text-green-200">a local rail service for Mayo</span>
+  <body class="bg-paper text-ink">
+    <header class="site bg-ink text-white">
+      <nav class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/images/mark.svg" alt="" class="h-8 w-8">
+          <span class="display text-2xl">Maytró</span>
         </a>
-        <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"], ["/articles/about.html", "Why Maytró"]] %>
-        <ul class="flex flex-wrap gap-1 text-sm">
+        <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/reports/", "Reports"], ["/stations.html", "Stations"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"]] %>
+        <% here = "/" + current_page.path.sub(/index\.html$/, "") %>
+        <ul class="flex flex-wrap gap-x-1 gap-y-1 text-sm font-medium">
           <% nav.each do |href, label| %>
-            <% here = "/#{current_page.path}".sub(/index\.html$/, "") == href %>
-            <li><a href="<%= href %>" class="rounded px-3 py-1.5 <%= here ? 'bg-green-900 text-white' : 'text-green-100 hover:bg-green-700 hover:text-white' %>"><%= label %></a></li>
+            <% on = href == "/" ? here == "/" : here.start_with?(href.sub(/\.html$/, "")) %>
+            <li><a href="<%= href %>" class="block rounded-full px-3 py-1.5 transition <%= on ? 'bg-white text-ink' : 'text-white/75 hover:text-white hover:bg-white/10' %>"><%= label %></a></li>
           <% end %>
         </ul>
       </nav>
@@ -28,10 +32,29 @@
       <%= yield %>
     </main>
 
-    <footer class="mt-16 border-t border-stone-200 bg-white">
-      <div class="mx-auto max-w-5xl px-4 sm:px-6 py-8 text-sm text-stone-500 flex flex-col sm:flex-row gap-2 sm:justify-between">
-        <p>Maytró: Mayo + metro. <span lang="ga">Maigh Eo agus méitreo.</span> An independent proposal, not an Irish Rail service.</p>
-        <p><a class="underline hover:text-stone-700" href="https://github.com/seocahill/maightro">Timetable model and data on GitHub</a></p>
+    <footer class="site mt-24 bg-ink text-white/70">
+      <div class="wrap grid gap-8 py-12 sm:grid-cols-3 text-sm">
+        <div>
+          <div class="flex items-center gap-3 text-white"><img src="/images/mark.svg" alt="" class="h-7 w-7"><span class="display text-xl">Maytró</span></div>
+          <p class="mt-3 max-w-xs">Mayo + metro. <span lang="ga">Maigh Eo agus méitreo.</span> An independent proposal for local rail in Mayo, not an Irish Rail service.</p>
+        </div>
+        <div>
+          <div class="eyebrow text-white/50">Read</div>
+          <ul class="mt-3 space-y-1.5">
+            <li><a class="hover:text-white" href="/case.html">The case</a></li>
+            <li><a class="hover:text-white" href="/reports/minister-summary.html">Summary for the Minister</a></li>
+            <li><a class="hover:text-white" href="/reports/appraisal.html">Screening appraisal</a></li>
+            <li><a class="hover:text-white" href="/articles/about.html">Why Maytró</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="eyebrow text-white/50">Check the work</div>
+          <ul class="mt-3 space-y-1.5">
+            <li><a class="hover:text-white" href="/articles/how-it-works.html">How the timetables are made</a></li>
+            <li><a class="hover:text-white" href="https://github.com/seocahill/maightro">Timetable model on GitHub</a></li>
+            <li><a class="hover:text-white" href="https://github.com/seocahill/maightro-site">This website on GitHub</a></li>
+          </ul>
+        </div>
       </div>
     </footer>
   </body>

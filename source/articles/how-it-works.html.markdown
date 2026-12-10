@@ -1,15 +1,27 @@
 ---
 
-title: How it works
+title: "How it works"
 date: 2026-12-10 09:00 UTC
 tags: articles
-
+kicker: "Technical background"
+description: "How the timetables on this site are made, and where to find the code."
 ---
 
-How it works
-------------
+# How it works
 
 Every timetable on this site comes from an open-source scheduling model. The code and data are [on GitHub](https://github.com/seocahill/maightro) under the Unlicense, so anyone can check or re-run the results.
+
+**In short:** Irish Rail's published timetable goes in, along with a description of the track. A constraint solver works out the best timetable each option allows. The website shows the result next to today's trains.
+
+| Part | What it is | Code |
+|---|---|---|
+| Timetable data | Irish Rail GTFS feed from the NTA | [`gtfs.py`](https://github.com/seocahill/maightro/blob/main/engine/maytro_engine/gtfs.py) |
+| The railway | Stations, single-track sections, loops, turnaround rules | [`railway.yaml`](https://github.com/seocahill/maightro/blob/main/engine/data/railway.yaml) |
+| The options | Which railcars run and where they turn back | [`scenarios.yaml`](https://github.com/seocahill/maightro/blob/main/engine/data/scenarios.yaml) |
+| The solver | Google OR-Tools CP-SAT | [`solver.py`](https://github.com/seocahill/maightro/blob/main/engine/maytro_engine/solver.py) |
+| The checker | Re-checks every rule and scores any timetable | [`evaluate.py`](https://github.com/seocahill/maightro/blob/main/engine/maytro_engine/evaluate.py) |
+| Costs and demand | Low, central and high inputs with sources | [`funder.yaml`](https://github.com/seocahill/maightro/blob/main/engine/data/funder.yaml) |
+| The website | Exports timetables and finds journeys in the browser | [`export_timetables.py`](https://github.com/seocahill/maightro-site/blob/master/scripts/export_timetables.py), [`planner.js`](https://github.com/seocahill/maightro-site/blob/master/source/javascripts/planner.js) |
 
 ### The data
 
@@ -42,7 +54,7 @@ As a check, today's published timetable is put through the same rules. It passes
 
 ### The journey planner
 
-The model exports each option's full timetable to a file the website loads. The planner in your browser then finds every direct train and every journey with one change of 2 to 30 minutes, and hides any journey that another one beats on both departure and arrival.
+The model exports each option's full timetable to a file the website loads. A GitHub workflow re-runs the export every Monday on Irish Rail's current timetable. The planner in your browser then finds every direct train and every journey with one change of 2 to 30 minutes, and hides any journey that another one beats on both departure and arrival.
 
 ### What the model doesn't cover
 

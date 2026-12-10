@@ -1,5 +1,8 @@
 <% wrap_layout :layout do %>
-  <article class="mx-auto max-w-3xl px-4 sm:px-6 py-10 prose prose-stone prose-a:text-green-700 prose-headings:tracking-tight">
-    <%= yield %>
+  <%= partial "partials/page_hero" %>
+  <article class="wrap py-12 sm:py-16">
+    <div class="mx-auto max-w-3xl longform">
+      <%= yield %>
+    </div>
   </article>
 <% end %>

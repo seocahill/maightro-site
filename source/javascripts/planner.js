@@ -74,32 +74,32 @@
     } else {
       change = "Direct";
     }
-    return '<li class="flex items-center justify-between rounded-lg bg-white ring-1 ' +
-      (isNew ? "ring-green-300" : "ring-stone-200") + ' px-4 py-3">' +
-      '<div><div class="font-semibold tabular-nums">' + hhmm(j.dep) + ' → ' + hhmm(j.arr) + '</div>' +
-      '<div class="text-xs text-stone-500">' + change + '</div></div>' +
-      '<div class="text-right"><div class="text-sm tabular-nums">' + mins + ' min</div>' +
-      (isNew ? '<span class="inline-block mt-0.5 rounded bg-green-100 px-1.5 text-xs font-medium text-green-800">new</span>' : "") +
+    return '<li class="flex items-center justify-between gap-4 rounded-xl bg-white px-4 py-3 ring-1 ' +
+      (isNew ? "ring-nephin/50 shadow-sm" : "ring-ink/10") + '">' +
+      '<div><div class="text-lg font-bold tabular-nums tracking-tight">' + hhmm(j.dep) + ' <span class="text-ink/30">→</span> ' + hhmm(j.arr) + '</div>' +
+      '<div class="text-xs text-ink/55">' + change + '</div></div>' +
+      '<div class="text-right"><div class="text-sm font-semibold tabular-nums">' + mins + ' min</div>' +
+      (isNew ? '<span class="mt-1 inline-block rounded-full bg-nephin px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-white">new</span>' : "") +
       '</div></li>';
   }
 
   function emptyCard() {
-    return '<li class="rounded-lg bg-white ring-1 ring-stone-200 px-4 py-6 text-center text-sm text-stone-500">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</li>';
+    return '<li class="rounded-xl bg-white px-4 py-8 text-center text-sm text-ink/55 ring-1 ring-ink/10">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</li>';
   }
 
   function stat(label, before, after, better) {
-    return '<div class="rounded-xl bg-white ring-1 ring-stone-200 p-4">' +
-      '<div class="text-sm text-stone-500">' + label + '</div>' +
-      '<div class="mt-1 text-2xl font-bold tabular-nums"><span class="text-stone-400">' + before + '</span>' +
-      ' <span class="text-stone-300">→</span> <span class="' + (better ? "text-green-700" : "") + '">' + after + '</span></div></div>';
+    return '<div class="card p-5">' +
+      '<div class="eyebrow text-ink/50">' + label + '</div>' +
+      '<div class="display mt-2 text-3xl tabular-nums sm:text-4xl"><span class="text-ink/30">' + before + '</span>' +
+      ' <span class="text-ink/20">→</span> <span class="' + (better ? "text-nephin" : "") + '">' + after + '</span></div></div>';
   }
 
   function strip(label, hours, cls) {
     var cells = "";
     for (var h = FIRST_HOUR; h <= LAST_HOUR; h++) {
-      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-6 flex-1 rounded-sm ' + (hours[h] ? cls : "bg-stone-100") + '"></div>';
+      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-6 flex-1 rounded-sm ' + (hours[h] ? cls : "bg-paper-2") + '"></div>';
     }
-    return '<div class="flex items-center gap-3"><div class="w-28 sm:w-44 shrink-0 text-sm text-stone-600 truncate">' + esc(label) + '</div>' +
+    return '<div class="flex items-center gap-3"><div class="w-28 sm:w-44 shrink-0 text-sm font-medium truncate">' + esc(label) + '</div>' +
       '<div class="flex flex-1 gap-0.5">' + cells + '</div></div>';
   }
 
@@ -116,15 +116,18 @@
 
     document.querySelectorAll("#options button").forEach(function (btn) {
       var on = btn.dataset.key === opt.key;
-      btn.className = "rounded-full px-3 py-1.5 text-sm ring-1 " + (on ? "bg-green-700 text-white ring-green-700" : "bg-white text-stone-700 ring-stone-300 hover:ring-green-600");
+      btn.className = "rounded-full px-4 py-2 text-sm font-semibold ring-1 transition " + (on ? "bg-ink text-white ring-ink" : "bg-white text-ink ring-ink/15 hover:ring-ink");
       btn.setAttribute("aria-pressed", on);
     });
     $("option-desc").textContent = opt.description;
     $("title-option").textContent = "With Maytró: " + opt.label;
+    document.querySelectorAll(".schematic .stn").forEach(function (el) {
+      el.classList.toggle("on", el.id === "st-" + a || el.id === "st-" + b);
+    });
 
     if (a === b) {
       $("summary").innerHTML = ""; $("hours").innerHTML = ""; $("moved").innerHTML = "";
-      $("list-today").innerHTML = $("list-option").innerHTML = '<li class="text-sm text-stone-500">Pick two different towns.</li>';
+      $("list-today").innerHTML = $("list-option").innerHTML = '<li class="text-sm text-ink/55">Pick two different towns.</li>';
       return;
     }
 
@@ -138,17 +141,17 @@
     $("summary").innerHTML =
       stat("Trains a day", jt.length, jo.length, jo.length > jt.length) +
       stat("Hours with a train (of " + span + ")", nt, no, no > nt) +
-      stat("Average journey", at == null ? "–" : at + " min", ao == null ? "–" : ao + " min", at != null && ao != null && ao < at);
+      stat("Average journey, minutes", at == null ? "–" : at, ao == null ? "–" : ao, at != null && ao != null && ao < at);
 
-    $("hours").innerHTML = strip("Today", ht, "bg-stone-400") + strip(opt.label, ho, "bg-green-600") +
-      '<div class="flex items-center gap-3 text-xs text-stone-400"><div class="w-28 sm:w-44 shrink-0"></div><div class="flex flex-1 justify-between"><span>06:00</span><span>12:00</span><span>18:00</span><span>22:00</span></div></div>';
+    $("hours").innerHTML = strip("Today", ht, "bg-ink/40") + strip(opt.label, ho, "bg-nephin") +
+      '<div class="flex items-center gap-3 text-xs text-ink/40"><div class="w-28 sm:w-44 shrink-0"></div><div class="flex flex-1 justify-between"><span>06:00</span><span>12:00</span><span>18:00</span><span>22:00</span></div></div>';
 
     $("list-today").innerHTML = jt.length ? jt.map(function (j) { return journeyCard(j, false); }).join("") : emptyCard();
     $("list-option").innerHTML = jo.length ? jo.map(function (j) { return journeyCard(j, isNew(j)); }).join("") : emptyCard();
 
     var moved = opt.moved || [];
     $("moved").innerHTML = moved.length ?
-      '<div class="rounded-xl bg-amber-50 ring-1 ring-amber-200 p-4 text-sm text-amber-900"><strong>What this option changes on the main line.</strong> ' +
+      '<div class="rounded-2xl border-l-8 border-platform bg-white p-5 text-sm ring-1 ring-ink/10"><strong>What this option changes on the main line.</strong> ' +
       moved.map(function (m) {
         return "The " + hhmm(m.published) + " from " + esc(name(m.from)) + " runs " + Math.abs(m.shift) + " minutes " + (m.shift > 0 ? "later" : "earlier") + " through Mayo.";
       }).join(" ") + " Irish Rail would need to confirm these against the rest of the line.</div>" : "";

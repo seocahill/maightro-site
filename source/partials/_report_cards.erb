@@ -1,0 +1,15 @@
+<div class="mt-6 grid gap-4 md:grid-cols-3">
+  <% [["/reports/minister-summary.html", "/downloads/maytro-minister-summary.pdf", "Summary for the Minister", "Two pages for the Minister and Irish Rail: the problem, the re-timed railcar and what we're asking.", nil],
+      ["/reports/appraisal.html", "/downloads/maytro-screening-appraisal.pdf", "Screening appraisal", "Options, running costs, demand, wider effects and the risks Irish Rail must check.", "Draft"],
+      ["/stations.html", nil, "Town stations", "Concept study for stations in the centre of Westport and Ballina, on disused branch lines.", "Concept"]].each do |href, pdf, title, blurb, tag| %>
+    <div class="card flex flex-col p-6">
+      <div class="flex items-center justify-between"><span class="eyebrow text-signal">Report</span><% if tag %><span class="rounded-full bg-platform px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider"><%= tag %></span><% end %></div>
+      <h3 class="mt-3 text-xl font-bold"><a href="<%= href %>" class="hover:underline"><%= title %></a></h3>
+      <p class="mt-2 flex-1 text-ink/70"><%= blurb %></p>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <a href="<%= href %>" class="btn-ink">Read</a>
+        <% if pdf %><a href="<%= pdf %>" class="btn-line" download>PDF</a><% end %>
+      </div>
+    </div>
+  <% end %>
+</div>

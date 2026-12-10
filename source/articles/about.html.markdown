@@ -1,13 +1,12 @@
 ---
 
-title: Why Maytró
+title: "Why Maytró"
 date: 2023-04-12 09:00 UTC
 tags: articles
-
+kicker: "Essay"
 ---
 
-Why Maytró
-----------
+# Why Maytró
 
 “Maytró” (this website) is conceived to be both practical and aspirational. At heart it’s a rail journey planner for Mayo. Its other purpose is to demonstrate concretely, how easy it would be to provide significantly more useful local rail services than those currently offered.
 
@@ -58,7 +57,7 @@ What a pity that in the hypercentralized, technocratically ruled society we live
 
 The [Connecting Ireland Mobility Plan](https://www.nationaltransport.ie/connecting-ireland/) mandates local bus services for all towns with a population over 10,000. In countries with well functioning regional public transport, modes compliment each other creating a network effect as opposed to ignoring or "competing" against each other. The Maytró map thus includes bus transfer points at Ballina and Castlebar, necessary given the natural hinterland of the former and the spread out topography of the latter.
 
-_Example local bus network for Ballina linking traditional satellite towns ranging in population from 500-2000 inhabitants. Ardnaree is the eastern shore of the town centre, the Quay is the main suburb. Tireragh and Tirawley are historical Túatha that extend from either side of the town._ ![Ballina local bus](/images/ballina-bus.svg) _My attempt at an orbital bus line for Castlebar, starting and finishing at the railway station. [The Draft Castlebar Town Plan 7.9.1](https://consult.mayo.ie/en/consultation/draft-castlebar-town-environs-local-area-plan-2023-2029) contains details of two bus routes, one serving the train station on a circuitous route._ ![Castlebar local bus](/images/Castlebar-bus-map.svg)
+_Example local bus network for Ballina linking traditional satellite towns ranging in population from 500-2000 inhabitants. Ardnaree is the eastern shore of the town centre, the Quay is the main suburb. Tireragh and Tirawley are historical Túatha that extend from either side of the town._ ![Ballina local bus](/images/ballina-bus.svg) _My attempt at an orbital bus line for Castlebar, starting and finishing at the railway station. [The Draft Castlebar Town Plan 7.9.1](https://consult.mayo.ie/en/consultation/draft-castlebar-town-environs-local-area-plan-2023-2029) contains details of two bus routes, one serving the train station on a circuitous route._ ![Castlebar local bus](/images/castlebar-orbital.svg)
 
 Another aspect of Maytró is the ambition to run early and late. Citizens should be able to use the service not just for daytime appointments but also for leisure and nocturnal entertainment. This is also consistent with current Government policy. The recent report from the [Night Time Economy Taskforce](https://www.gov.ie/en/publication/c1ba7-report-of-the-night-time-economy-taskforce/) (which the current government has committed to implement) speaks about “Public transport as an essential support for the NTE” and recommends “Additional Night-Time Economy services in rural areas”. An interesting thought experiment is to consider the difference between jumping on a train to go from a bar in one part of Berlin or London to a bar in another, a trip that could take 45 minutes or longer. Is there any reason why one wouldn't do the same in Mayo assuming Maytró existed, was similarly affordable and ran at night?
 

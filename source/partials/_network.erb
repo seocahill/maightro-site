@@ -1,0 +1,39 @@
+<%# The Maytró network schematic. Three services share the track:
+    Nephin (Ballina–Westport), Covey (Westport–Ballyhaunis), Costello (Ballyhaunis–Ballina). %>
+<% show_key = locals.fetch(:key, true) %>
+<svg class="schematic w-full h-auto" viewBox="20 20 790 345" role="img" aria-labelledby="net-title">
+  <title id="net-title">Maytró network: Ballina and Foxford on the Ballina branch, meeting the Westport line at Manulla Junction, with Castlebar and Westport to the west and Claremorris and Ballyhaunis to the east.</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+    <path d="M 780 304 H 700" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 12"/>
+    <path class="line-nephin" d="M 90 290 H 372 Q 390 290 390 272 V 70" stroke="#00a05a"/>
+    <path class="line-costello" d="M 700 290 H 428 Q 410 290 410 272 V 70" stroke="#2f6fdf"/>
+    <path class="line-covey" d="M 90 304 H 700" stroke="#e4002b"/>
+  </g>
+  <%# stations: capsules across the ribbon %>
+  <g>
+    <rect id="st-ballina" class="stn" x="378" y="56" width="44" height="22" rx="11"/>
+    <rect id="st-foxford" class="stn" x="378" y="160" width="44" height="22" rx="11"/>
+    <rect id="st-manulla" class="stn" x="374" y="270" width="52" height="46" rx="16" style="stroke-width:4"/>
+    <rect id="st-westport" class="stn" x="78" y="280" width="24" height="34" rx="12"/>
+    <rect id="st-castlebar" class="stn" x="228" y="280" width="24" height="34" rx="12"/>
+    <rect id="st-claremorris" class="stn" x="558" y="280" width="24" height="34" rx="12"/>
+    <rect id="st-ballyhaunis" class="stn" x="688" y="280" width="24" height="34" rx="12"/>
+  </g>
+  <g font-size="19">
+    <text x="436" y="74">Ballina</text>
+    <text x="436" y="178">Foxford</text>
+    <text x="400" y="346" text-anchor="middle">Manulla Junction</text>
+    <text x="90" y="262" text-anchor="middle">Westport</text>
+    <text x="240" y="262" text-anchor="middle">Castlebar</text>
+    <text x="570" y="262" text-anchor="middle">Claremorris</text>
+    <text x="700" y="262" text-anchor="middle">Ballyhaunis</text>
+    <text x="780" y="336" text-anchor="end" class="lbl-sub" font-size="14">to Athlone and Dublin</text>
+  </g>
+  <% if show_key %>
+  <g font-size="14" transform="translate(40 40)">
+    <line x1="0" y1="0" x2="28" y2="0" stroke="#00a05a" stroke-width="8" stroke-linecap="round"/><text x="40" y="5">Nephin · Ballina–Westport</text>
+    <line x1="0" y1="26" x2="28" y2="26" stroke="#e4002b" stroke-width="8" stroke-linecap="round"/><text x="40" y="31">Covey · Westport–Ballyhaunis</text>
+    <line x1="0" y1="52" x2="28" y2="52" stroke="#2f6fdf" stroke-width="8" stroke-linecap="round"/><text x="40" y="57">Costello · Ballyhaunis–Ballina</text>
+  </g>
+  <% end %>
+</svg>

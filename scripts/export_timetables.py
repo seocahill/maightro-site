@@ -22,9 +22,9 @@ from maytro_engine.scenario import load_scenarios
 # Shown on the site, in this order. "today" is the published timetable.
 OPTIONS = [
     ("status_quo", "today", "Today", "The published Irish Rail timetable."),
-    ("option_1a", "1a", "Better connections",
-     "Option 1a. The same Ballina railcar, re-timed with a few extra trips so it meets every "
-     "Dublin train at Manulla both ways. No new trains, track or staff beyond a few extra trips."),
+    ("option_1a_5min_turns", "1a", "Better connections",
+     "Option 1a. The same Ballina railcar, re-timed with four extra short trips a day so it meets every "
+     "Dublin–Westport train at Manulla in both directions. No new trains or track."),
     ("through", "2", "Direct to Westport",
      "Option 2. The Ballina railcar may also run through to Castlebar and Westport, so there's no "
      "change at Manulla."),

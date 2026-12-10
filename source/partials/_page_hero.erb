@@ -1,0 +1,9 @@
+<section class="bg-ink text-white">
+  <div class="wrap py-12 sm:py-16">
+    <div class="mx-auto max-w-3xl">
+      <p class="eyebrow text-platform"><%= current_page.data.kicker || "Maytró" %></p>
+      <h1 class="display mt-4 text-4xl sm:text-5xl"><%= current_page.data.title %></h1>
+      <% if current_page.data.description %><p class="mt-5 text-lg text-white/75"><%= current_page.data.description %></p><% end %>
+    </div>
+  </div>
+</section>
