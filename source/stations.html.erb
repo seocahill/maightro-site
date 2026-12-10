@@ -2,19 +2,19 @@
 title: Town stations
 description: Concept study for town-centre stations in Westport and Ballina, on disused branch lines that leave the existing stations.
 ---
-<section class="bg-ink text-white">
-  <div class="wrap py-14 sm:py-20">
-    <p class="eyebrow text-platform">Concept study · not surveyed</p>
-    <h1 class="display mt-4 max-w-4xl text-4xl sm:text-6xl">A station in the centre of town, on track bed the towns already own</h1>
-    <p class="mt-5 max-w-2xl text-lg text-white/75">Westport's old Quay line and Ballina's old Killala siding both leave the existing station and run toward the town core. Reusing them would put a platform about four minutes' walk from Bridge Street in Westport, and make Ballina's bus station a real bus and rail interchange. <strong class="text-white">Westport Town is the stronger case.</strong></p>
+<section class="print-plain bg-band text-white">
+  <div class="wrap pb-12 pt-6 sm:pb-14 sm:pt-8">
+    <p class="text-sm font-semibold text-white/75">Concept study · not surveyed</p>
+    <h1 class="h-page mt-2 max-w-3xl">A station in the centre of town, on track bed the towns already own</h1>
+    <p class="mt-3 max-w-2xl text-white/80 sm:text-lg">Westport's old Quay line and Ballina's old Killala siding both leave the existing station and run toward the town core. Reusing them would put a platform about four minutes' walk from Bridge Street in Westport, and make Ballina's bus station a real bus and rail interchange. <strong class="text-white">Westport Town is the stronger case.</strong></p>
   </div>
 </section>
 
 <% sites = [
-  { id: "westport", name: "Westport Town", verdict: "Recommend", tone: "bg-signal text-white",
+  { id: "westport", name: "Westport Town", verdict: "Recommend", tone: "bg-accent text-onaccent",
     head: "A terminus on the Quay line, at the foot of the Mill Street car park",
     stats: [["0.8 km", "new single line"], ["~4 min", "walk to Bridge St"], ["+2 min", "train time each way"]],
-    spur: { from: "Castlebar", main: "Westport", main_sub: "Dublin trains end here", town: "Westport Town", town_sub: "Mill St car park", lines: ["#00a05a", "#e4002b"], km: "0.8 km at 25 km/h", bus: false },
+    spur: { from: "Castlebar", main: "Westport", main_sub: "Dublin trains end here", town: "Westport Town", town_sub: "Mill St car park", lines: ["l-nephin", "l-covey"], km: "0.8 km at 25 km/h", bus: false },
     history: "The Quay extension opened in 1875, lost passengers in 1912 and closed for good in 1978. The track was lifted around 1988, but most of the route survives as the greenway that passes under High Street, and a stub of the old line is still visible at the west end of Westport station.",
     layout: [
       ["One track, one platform.", "A 90 m platform on the town side holds a three-car railcar with room to spare. The buffer stop sits just short of the High Street bridge, so the bridge and the greenway under it stay untouched."],
@@ -25,10 +25,10 @@ description: Concept study for town-centre stations in Westport and Ballina, on 
     ],
     call: "Worth pushing hard. The main station is about 1 km and 12 minutes from Bridge Street. Town would be about 4 minutes away. The alignment is publicly owned and unbuilt-on, and the only new junction is at a station that already exists.",
     risks: ["Corridor width behind Monastery View, where houses back onto the line. This is the pinch point.", "Greenway users will push back on any loss of the route. Keep it continuous from day one.", "The level difference between the car park and the track bed sets how big the lift and stairs must be.", "Noise and lighting next to the Monastery View houses.", "Points and signalling at the main station's west end, the biggest cost item."] },
-  { id: "ballina", name: "Ballina Interchange", verdict: "Recommend, with a catch", tone: "bg-ink text-white",
+  { id: "ballina", name: "Ballina Interchange", verdict: "Recommend, with a catch", tone: "bg-newbg text-newfg",
     head: "Extend passengers up the old Killala siding to the bus station",
     stats: [["~0.5 km", "siding upgraded"], ["1 min", "platform to buses"], ["3 min", "walk to Bury St"]],
-    spur: { from: "Foxford", main: "Ballina", main_sub: "freight yard, runaround", town: "Interchange", town_sub: "behind the bus station", lines: ["#00a05a", "#2f6fdf"], km: "about 0.5 km", bus: true },
+    spur: { from: "Foxford", main: "Ballina", main_sub: "freight yard, runaround", town: "Interchange", town_sub: "behind the bus station", lines: ["l-nephin", "l-costello"], km: "about 0.5 km", bus: true },
     history: "The Killala line opened in 1893 and closed in 1934. The only piece left is the short siding beside Station Road past the level crossing toward the bus terminus, which Irish Rail now uses for freight. The Ballina Station Gateway concept study already puts a joint concourse on the bus depot with a North Gate to a platform behind it. This adds the rail side of that idea.",
     layout: [
       ["Platform on the bus side.", "An 80 m platform on the east side of the siding, so the North Gate opens straight onto it. Bus to train is about a minute, under cover."],
@@ -41,39 +41,39 @@ description: Concept study for town-centre stations in Westport and Ballina, on 
 ] %>
 
 <% sites.each_with_index do |s, i| %>
-<section id="<%= s[:id] %>" class="<%= i.odd? ? 'bg-white' : '' %>">
-  <div class="wrap py-14 sm:py-20">
+<section id="<%= s[:id] %>" class="<%= i.odd? ? 'border-y border-rule bg-card' : '' %>">
+  <div class="wrap py-10 sm:py-14">
     <div class="flex flex-wrap items-center gap-3">
-      <h2 class="display text-3xl sm:text-5xl"><%= s[:name] %></h2>
-      <span class="rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider <%= s[:tone] %>"><%= s[:verdict] %></span>
+      <h2 class="h-sect"><%= s[:name] %></h2>
+      <span class="rounded-full px-3 py-1 text-xs font-bold <%= s[:tone] %>"><%= s[:verdict] %></span>
     </div>
-    <p class="mt-3 max-w-3xl text-xl text-ink/70"><%= s[:head] %></p>
+    <p class="mt-2 max-w-3xl text-lg text-mute"><%= s[:head] %></p>
 
-    <div class="mt-8 grid gap-3 sm:grid-cols-3">
+    <div class="mt-6 grid grid-cols-3 gap-2 sm:gap-3">
       <% s[:stats].each do |n, l| %>
-        <div class="card p-5 <%= i.odd? ? 'bg-paper' : '' %>"><div class="display text-4xl"><%= n %></div><div class="mt-1 text-sm text-ink/60"><%= l %></div></div>
+        <div class="card p-3 sm:p-5 <%= i.odd? ? 'bg-bg' : '' %>"><div class="text-xl font-extrabold tracking-tight sm:text-3xl"><%= n %></div><div class="mt-1 text-xs text-mute sm:text-sm"><%= l %></div></div>
       <% end %>
     </div>
 
-    <div class="mt-8 card p-4 sm:p-8 <%= i.odd? ? 'bg-paper' : '' %>">
+    <div class="card mt-3 p-3 sm:p-6 <%= i.odd? ? 'bg-bg' : '' %>">
       <%= partial "partials/spur", locals: s[:spur] %>
     </div>
 
-    <div class="mt-10 grid gap-10 lg:grid-cols-[1.2fr_1fr]">
+    <div class="mt-8 grid gap-8 lg:grid-cols-[1.2fr_1fr]">
       <div>
-        <p class="text-lg leading-relaxed text-ink/80"><%= s[:history] %></p>
-        <h3 class="mt-8 text-xl font-bold">The layout</h3>
+        <p class="leading-relaxed text-fg/85 sm:text-lg"><%= s[:history] %></p>
+        <h3 class="mt-8 text-lg font-extrabold">The layout</h3>
         <ul class="mt-3 space-y-3">
           <% s[:layout].each do |b, t| %><li class="leading-relaxed"><strong><%= b %></strong> <%= t %></li><% end %>
         </ul>
       </div>
       <div>
-        <div class="rounded-2xl border-l-8 border-signal bg-ink p-6 text-white">
-          <div class="eyebrow text-platform">Verdict</div>
+        <div class="rounded-2xl bg-band p-5 text-white sm:p-6">
+          <div class="text-sm font-semibold text-white/75">Verdict</div>
           <p class="mt-2 leading-relaxed"><%= s[:call] %></p>
         </div>
-        <h3 class="mt-8 text-xl font-bold">Risks to check</h3>
-        <ul class="mt-3 list-disc space-y-2 pl-5 text-ink/80">
+        <h3 class="mt-8 text-lg font-extrabold">Risks to check</h3>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-fg/85 marker:text-accent">
           <% s[:risks].each do |r| %><li><%= r %></li><% end %>
         </ul>
       </div>
@@ -82,13 +82,13 @@ description: Concept study for town-centre stations in Westport and Ballina, on 
 </section>
 <% end %>
 
-<section class="wrap py-14">
-  <h2 class="display text-3xl">Next steps</h2>
+<section class="wrap py-10 sm:py-14">
+  <h2 class="h-sect">Next steps</h2>
   <ul class="mt-5 grid gap-3 sm:grid-cols-2">
     <li class="card p-5">Walk or survey the Monastery View section and the Ballina siding to confirm corridor widths and levels.</li>
     <li class="card p-5">Add both extensions to the timetable model as a scenario, with the extra running time, to check the Manulla and Westport connections still hold.</li>
     <li class="card p-5">Check land ownership along the old Quay line and the Mill Street car park edge with Mayo County Council.</li>
     <li class="card p-5">Ask Irish Rail about freight use of the Ballina siding and the west end of Westport station.</li>
   </ul>
-  <p class="mt-8 max-w-3xl text-sm text-ink/55">Distances are scaled from maps and the Ballina Station Gateway concept study (August 2026), not surveyed. Treat them as plus or minus 20%. Sources: <a class="underline" href="https://railscot.co.uk/locations/W/Westport_Quay">RailScot, Westport Quay</a> · <a class="underline" href="https://mayo.me/2018/05/01/fascinating-story-behind-ballina-to-killala-railway-line/">Mayo.me, Ballina to Killala line</a> · <a class="underline" href="https://en.wikipedia.org/wiki/Ballina_railway_station">Wikipedia, Ballina railway station</a>.</p>
+  <p class="mt-8 max-w-3xl text-sm text-mute">Distances are scaled from maps and the Ballina Station Gateway concept study (August 2026), not surveyed. Treat them as plus or minus 20%. Sources: <a class="lnk font-medium" href="https://railscot.co.uk/locations/W/Westport_Quay">RailScot, Westport Quay</a> · <a class="lnk font-medium" href="https://mayo.me/2018/05/01/fascinating-story-behind-ballina-to-killala-railway-line/">Mayo.me, Ballina to Killala line</a> · <a class="lnk font-medium" href="https://en.wikipedia.org/wiki/Ballina_railway_station">Wikipedia, Ballina railway station</a>.</p>
 </section>

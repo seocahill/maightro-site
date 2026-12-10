@@ -1,25 +1,24 @@
-<%# Town-centre spur, in the network's style. locals: from, main, main_sub, town, town_sub, lines (array of colours), km, bus %>
-<svg class="schematic w-full h-auto" viewBox="0 0 620 170" role="img" aria-label="<%= "#{locals[:main]} station, then a #{locals[:km]} spur to #{locals[:town]}" %>">
-  <rect x="268" y="56" width="236" height="48" rx="24" fill="#ffd600" opacity=".35"/>
+<%# Town-centre spur. locals: from, main, main_sub, town, town_sub, lines (line classes), km, bus %>
+<svg class="schematic h-auto w-full" viewBox="0 0 620 170" role="img" aria-label="<%= "#{locals[:main]} station, then a #{locals[:km]} spur to #{locals[:town]}" %>">
+  <rect class="hl" x="268" y="56" width="236" height="48" rx="24"/>
   <g fill="none" stroke-linecap="round" stroke-width="8">
     <% locals[:lines].each_with_index do |c, i| %>
       <% y = 80 + (i - (locals[:lines].size - 1) / 2.0) * 10 %>
-      <path d="M 30 <%= y %> H 250" stroke="<%= c %>"/>
-      <path d="M 250 <%= y %> H 520" stroke="<%= c %>" stroke-dasharray="1 0"/>
+      <path class="<%= c %>" d="M 30 <%= y %> H 520"/>
     <% end %>
   </g>
   <% h = 22 + locals[:lines].size * 10 %>
   <rect class="stn" x="238" y="<%= 80 - h / 2 %>" width="24" height="<%= h %>" rx="12"/>
-  <rect class="stn" x="508" y="<%= 80 - h / 2 %>" width="24" height="<%= h %>" rx="12" style="fill:#ffd600"/>
+  <rect class="stn new" x="508" y="<%= 80 - h / 2 %>" width="24" height="<%= h %>" rx="12"/>
   <% if locals[:bus] %>
-    <rect x="552" y="66" width="44" height="28" rx="8" fill="#2f6fdf"/><text x="574" y="85" text-anchor="middle" font-size="13" style="fill:#fff">BUS</text>
+    <rect x="552" y="66" width="48" height="28" rx="8" style="fill: rgb(var(--accent))"/><text x="576" y="85" text-anchor="middle" font-size="13" style="fill: rgb(var(--onaccent))">BUS</text>
   <% end %>
   <g font-size="16">
-    <text x="30" y="52" class="lbl-sub">from <%= locals[:from] %></text>
+    <text x="30" y="52" class="sub">from <%= locals[:from] %></text>
     <text x="250" y="136" text-anchor="middle"><%= locals[:main] %></text>
-    <text x="250" y="156" text-anchor="middle" class="lbl-sub" font-size="13"><%= locals[:main_sub] %></text>
-    <text x="386" y="44" text-anchor="middle" class="lbl-sub" font-size="13">new spur · <%= locals[:km] %></text>
+    <text x="250" y="156" text-anchor="middle" class="sub" font-size="13"><%= locals[:main_sub] %></text>
+    <text x="386" y="44" text-anchor="middle" class="sub" font-size="13">new spur · <%= locals[:km] %></text>
     <text x="520" y="136" text-anchor="middle"><%= locals[:town] %></text>
-    <text x="520" y="156" text-anchor="middle" class="lbl-sub" font-size="13"><%= locals[:town_sub] %></text>
+    <text x="520" y="156" text-anchor="middle" class="sub" font-size="13"><%= locals[:town_sub] %></text>
   </g>
 </svg>

@@ -68,39 +68,54 @@
   }
 
   function journeyCard(j, isNew) {
-    var mins = j.arr - j.dep, change;
+    var mins = j.arr - j.dep, how;
     if (j.legs.length > 1) {
-      change = "Change at " + esc(name(j.legs[0].to)) + ", " + (j.legs[1].dep - j.legs[0].arr) + " min wait";
+      how = "change at " + esc(name(j.legs[0].to).replace(/ Junction$/, "")) + ", " + (j.legs[1].dep - j.legs[0].arr) + " min wait";
     } else {
-      change = "Direct";
+      how = "direct";
     }
-    return '<li class="flex items-center justify-between gap-4 rounded-xl bg-white px-4 py-3 ring-1 ' +
-      (isNew ? "ring-nephin/50 shadow-sm" : "ring-ink/10") + '">' +
-      '<div><div class="text-lg font-bold tabular-nums tracking-tight">' + hhmm(j.dep) + ' <span class="text-ink/30">→</span> ' + hhmm(j.arr) + '</div>' +
-      '<div class="text-xs text-ink/55">' + change + '</div></div>' +
-      '<div class="text-right"><div class="text-sm font-semibold tabular-nums">' + mins + ' min</div>' +
-      (isNew ? '<span class="mt-1 inline-block rounded-full bg-nephin px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-white">new</span>' : "") +
-      '</div></li>';
+    return '<li class="card flex items-center justify-between gap-3 px-4 py-3' + (isNew ? " border-newfg/40" : "") + '">' +
+      '<div class="min-w-0"><div class="text-lg font-extrabold tabular-nums tracking-tight">' + hhmm(j.dep) + ' <span class="font-medium text-mute">–</span> ' + hhmm(j.arr) + '</div>' +
+      '<div class="truncate text-sm text-mute">' + mins + ' min · ' + how + '</div></div>' +
+      (isNew ? '<span class="pill-new shrink-0">New</span>' : "") +
+      '</li>';
   }
 
   function emptyCard() {
-    return '<li class="rounded-xl bg-white px-4 py-8 text-center text-sm text-ink/55 ring-1 ring-ink/10">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</li>';
+    return '<li class="card px-4 py-8 text-center text-sm text-mute">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</li>';
   }
 
   function stat(label, before, after, better) {
-    return '<div class="card p-5">' +
-      '<div class="eyebrow text-ink/50">' + label + '</div>' +
-      '<div class="display mt-2 text-3xl tabular-nums sm:text-4xl"><span class="text-ink/30">' + before + '</span>' +
-      ' <span class="text-ink/20">→</span> <span class="' + (better ? "text-nephin" : "") + '">' + after + '</span></div></div>';
+    return '<div class="card p-3 sm:p-5">' +
+      '<div class="text-xs font-semibold leading-tight text-mute sm:text-sm">' + label + '</div>' +
+      '<div class="mt-1.5 text-xl font-extrabold tabular-nums tracking-tight sm:text-3xl"><span class="font-semibold text-mute">' + before + '</span>' +
+      ' <span class="text-base font-medium text-mute sm:text-xl">→</span> <span class="' + (better ? "text-accent" : "") + '">' + after + '</span></div></div>';
   }
 
   function strip(label, hours, cls) {
     var cells = "";
     for (var h = FIRST_HOUR; h <= LAST_HOUR; h++) {
-      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-6 flex-1 rounded-sm ' + (hours[h] ? cls : "bg-paper-2") + '"></div>';
+      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-5 flex-1 rounded-[3px] ' + (hours[h] ? cls : "bg-field") + '"></div>';
     }
-    return '<div class="flex items-center gap-3"><div class="w-28 sm:w-44 shrink-0 text-sm font-medium truncate">' + esc(label) + '</div>' +
-      '<div class="flex flex-1 gap-0.5">' + cells + '</div></div>';
+    return '<div class="flex items-center gap-3"><div class="w-20 shrink-0 truncate text-sm font-semibold sm:w-40">' + esc(label) + '</div>' +
+      '<div class="flex flex-1 gap-[2px]">' + cells + '</div></div>';
+  }
+
+  function note(js) {
+    if (!js.length) return "No trains for this journey.";
+    var first = js.reduce(function (m, j) { return Math.min(m, j.arr); }, 1e9);
+    return js.length + (js.length === 1 ? " train" : " trains") + " · first arrives " + hhmm(first);
+  }
+
+  function showTab(which) {
+    state.tab = which;
+    [["today", $("tab-today"), $("col-today")], ["option", $("tab-option"), $("col-option")]].forEach(function (x) {
+      var on = x[0] === which;
+      x[1].className = "h-10 rounded-lg text-sm font-bold transition " + (on ? "bg-card text-fg shadow-sm" : "text-mute");
+      x[1].setAttribute("aria-selected", on);
+      x[2].classList.toggle("hidden", !on);
+      x[2].classList.add("md:block");
+    });
   }
 
   function avgMinutes(js) {
@@ -116,18 +131,19 @@
 
     document.querySelectorAll("#options button").forEach(function (btn) {
       var on = btn.dataset.key === opt.key;
-      btn.className = "rounded-full px-4 py-2 text-sm font-semibold ring-1 transition " + (on ? "bg-ink text-white ring-ink" : "bg-white text-ink ring-ink/15 hover:ring-ink");
+      btn.className = "shrink-0 rounded-full px-4 py-2 text-sm font-bold transition " + (on ? "bg-accent text-onaccent" : "bg-field text-fg hover:bg-rule");
       btn.setAttribute("aria-pressed", on);
     });
     $("option-desc").textContent = opt.description;
-    $("title-option").textContent = "With Maytró: " + opt.label;
+    $("title-option").textContent = "With Maytró · " + opt.label;
     document.querySelectorAll(".schematic .stn").forEach(function (el) {
       el.classList.toggle("on", el.id === "st-" + a || el.id === "st-" + b);
     });
 
     if (a === b) {
       $("summary").innerHTML = ""; $("hours").innerHTML = ""; $("moved").innerHTML = "";
-      $("list-today").innerHTML = $("list-option").innerHTML = '<li class="text-sm text-ink/55">Pick two different towns.</li>';
+      $("note-today").textContent = $("note-option").textContent = "";
+      $("list-today").innerHTML = $("list-option").innerHTML = '<li class="card px-4 py-8 text-center text-sm text-mute">Pick two different towns.</li>';
       return;
     }
 
@@ -140,21 +156,23 @@
 
     $("summary").innerHTML =
       stat("Trains a day", jt.length, jo.length, jo.length > jt.length) +
-      stat("Hours with a train (of " + span + ")", nt, no, no > nt) +
-      stat("Average journey, minutes", at == null ? "–" : at, ao == null ? "–" : ao, at != null && ao != null && ao < at);
+      stat("Hours served, of " + span, nt, no, no > nt) +
+      stat("Average minutes", at == null ? "–" : at, ao == null ? "–" : ao, at != null && ao != null && ao < at);
 
-    $("hours").innerHTML = strip("Today", ht, "bg-ink/40") + strip(opt.label, ho, "bg-nephin") +
-      '<div class="flex items-center gap-3 text-xs text-ink/40"><div class="w-28 sm:w-44 shrink-0"></div><div class="flex flex-1 justify-between"><span>06:00</span><span>12:00</span><span>18:00</span><span>22:00</span></div></div>';
+    $("hours").innerHTML = strip("Today", ht, "bg-mute/50") + strip("Maytró", ho, "bg-accent") +
+      '<div class="flex items-center gap-3 text-xs text-mute"><div class="w-20 shrink-0 sm:w-40"></div><div class="flex flex-1 justify-between"><span>06:00</span><span>12:00</span><span>18:00</span><span>22:00</span></div></div>';
 
+    $("note-today").textContent = note(jt);
+    $("note-option").textContent = note(jo);
     $("list-today").innerHTML = jt.length ? jt.map(function (j) { return journeyCard(j, false); }).join("") : emptyCard();
     $("list-option").innerHTML = jo.length ? jo.map(function (j) { return journeyCard(j, isNew(j)); }).join("") : emptyCard();
 
     var moved = opt.moved || [];
     $("moved").innerHTML = moved.length ?
-      '<div class="rounded-2xl border-l-8 border-platform bg-white p-5 text-sm ring-1 ring-ink/10"><strong>What this option changes on the main line.</strong> ' +
+      '<div class="card border-l-4 border-l-accent p-4 text-sm sm:p-5"><strong>What this option changes on the main line.</strong> <span class="text-mute">' +
       moved.map(function (m) {
         return "The " + hhmm(m.published) + " from " + esc(name(m.from)) + " runs " + Math.abs(m.shift) + " minutes " + (m.shift > 0 ? "later" : "earlier") + " through Mayo.";
-      }).join(" ") + " Irish Rail would need to confirm these against the rest of the line.</div>" : "";
+      }).join(" ") + " Irish Rail would need to confirm these against the rest of the line.</span></div>" : "";
 
     var q = "?from=" + a + "&to=" + b + "&option=" + opt.key;
     if (location.search !== q) history.replaceState(null, "", q);
@@ -182,6 +200,10 @@
       btn.addEventListener("click", function () { state.option = this.dataset.key; render(); });
     });
 
+    $("tab-today").addEventListener("click", function () { showTab("today"); });
+    $("tab-option").addEventListener("click", function () { showTab("option"); });
+    showTab("option");
+
     var d = new Date(data.date + "T12:00:00");
     $("data-note").textContent = "Timetables for " + d.toLocaleDateString("en-IE", { weekday: "long", day: "numeric", month: "long", year: "numeric" }) +
       ", from Irish Rail's published GTFS data (" + data.gtfs + "). The Maytró options come from an open-source scheduling model that keeps every Dublin connection Irish Rail guarantees today and the single-track rules. They are proposals, not a real service. A change of train counts if the wait is 2 to " + MAX_CHANGE + " minutes.";
@@ -189,5 +211,5 @@
   }
 
   fetch("/data/timetables.json").then(function (r) { return r.json(); }).then(function (d) { data = d; setup(); })
-    .catch(function () { $("list-today").innerHTML = '<li class="text-sm text-red-700">Couldn\'t load the timetables.</li>'; });
+    .catch(function () { $("list-today").innerHTML = '<li class="card px-4 py-8 text-center text-sm text-covey">Couldn\'t load the timetables.</li>'; });
 })();

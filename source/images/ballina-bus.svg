@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Archivo, Helvetica Neue, Arial, sans-serif" font-weight="600" fill="#0e1116">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="600" fill="#0e1116">
   <title>Ballina local bus network: the Tireragh line from Crossmolina through Ballina and the Quay to Enniscrone, and the Tirawley line from Killala through Ballina and Ardnaree to Bonniconlon</title>
-  <rect width="640" height="460" rx="24" fill="#f5f4ef"/>
+  <rect width="640" height="460" rx="24" fill="#ffffff"/>
   <path d="M 352 0 C 330 80, 370 140, 345 220 S 360 360, 340 460" fill="none" stroke="#cfe0ee" stroke-width="34"/>
   <text x="372" y="440" font-size="13" font-weight="500" fill="#5f87a8">River Moy</text>
   <g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">

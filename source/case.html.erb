@@ -2,75 +2,75 @@
 title: The case
 description: Why Mayo's railway should be timed for journeys between Mayo's towns, what the first step costs, and what we're asking for.
 ---
-<section class="bg-ink text-white">
-  <div class="wrap py-14 sm:py-20">
-    <p class="eyebrow text-platform">The case for Maytró</p>
-    <h1 class="display mt-4 max-w-4xl text-4xl sm:text-6xl">The railcar, the crew and the track are already paid for. The problem is when the railcar runs.</h1>
-    <p class="mt-6 max-w-2xl text-lg text-white/75">Mayo's railway is timed around trains to and from Dublin, so it barely works for journeys between Mayo's own towns. Re-timing the Ballina railcar, with four extra short trips a day, would connect every Dublin–Westport train at Manulla with Ballina in both directions.</p>
+<section class="bg-band text-white">
+  <div class="wrap pb-20 pt-6 sm:pb-24 sm:pt-8">
+    <p class="text-sm font-semibold text-white/75">The case for Maytró</p>
+    <h1 class="h-page mt-2 max-w-3xl">The railcar, the crew and the track are already paid for. The problem is when the railcar runs.</h1>
+    <p class="mt-3 max-w-2xl text-white/80 sm:text-lg">Mayo's railway is timed around trains to and from Dublin, so it barely works for journeys between Mayo's own towns. Re-timing the Ballina railcar, with four extra short trips a day, would connect every Dublin–Westport train at Manulla with Ballina in both directions.</p>
   </div>
 </section>
 
-<section class="wrap -mt-10">
-  <div class="grid gap-3 sm:grid-cols-4">
+<section class="wrap -mt-14 sm:-mt-16">
+  <div class="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
     <% [["3 of 17", "hours with a usable Ballina–Castlebar train today"], ["09:07", "first arrival in Ballina from Castlebar or Dublin today"], ["11 of 11", "main line trains connected both ways with Option 1a, against 6 today"], ["€0", "capital cost. Running cost €0.6m–€2.9m a year"]].each do |n, l| %>
-      <div class="card p-5 shadow-lg shadow-ink/5"><div class="display text-4xl"><%= n %></div><div class="mt-2 text-sm text-ink/65"><%= l %></div></div>
+      <div class="card p-4 shadow-lift sm:p-5"><div class="text-2xl font-extrabold tracking-tight text-accent sm:text-3xl"><%= n %></div><div class="mt-1.5 text-sm leading-snug text-mute"><%= l %></div></div>
     <% end %>
   </div>
 </section>
 
-<section class="wrap mt-16 grid items-center gap-10 lg:grid-cols-2">
+<section class="wrap mt-12 grid items-center gap-8 lg:grid-cols-2">
   <div>
-    <h2 class="display text-3xl sm:text-4xl">Five of Mayo's six biggest towns, one railway</h2>
-    <div class="mt-5 space-y-4 text-lg leading-relaxed text-ink/80">
+    <h2 class="h-sect">Five of Mayo's six biggest towns, one railway</h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-fg/85 sm:text-lg">
       <p>Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis all sit on a line that is open every day. The Ballina railcar shuttles to Manulla Junction to meet Dublin–Westport trains, at times that suit Dublin, not Mayo.</p>
-      <p>On today's timetable the first connection reaches Ballina at 09:07, too late for school or a 9am start. Deputy Paul Lawless <a class="underline decoration-signal decoration-2 underline-offset-2" href="https://www.con-telegraph.ie/2026/04/04/mayo-commuters-late-for-work-and-school-due-to-irish-rail-timetable/">raised this with the Minister</a> in April 2026, along with hour-long waits at Manulla.</p>
+      <p>On today's timetable the first connection reaches Ballina at 09:07, too late for school or a 9am start. Deputy Paul Lawless <a class="lnk" href="https://www.con-telegraph.ie/2026/04/04/mayo-commuters-late-for-work-and-school-due-to-irish-rail-timetable/">raised this with the Minister</a> in April 2026, along with hour-long waits at Manulla.</p>
       <p>1,108 people commute between the Ballina and Castlebar areas. Public transport carries under 1% of them.</p>
     </div>
   </div>
-  <div class="card p-4 sm:p-6"><%= partial "partials/network" %></div>
+  <div class="card p-3 sm:p-6"><%= partial "partials/network" %></div>
 </section>
 
-<section class="wrap mt-20">
-  <h2 class="display text-3xl sm:text-4xl">The options, smallest first</h2>
-  <p class="mt-3 max-w-2xl text-lg text-ink/70">Every option was worked out by the same scheduling model, on Irish Rail's published timetable, under the same track rules, and keeps every Dublin connection guaranteed today.</p>
-  <ol class="mt-8 grid gap-3 lg:grid-cols-4">
+<section class="wrap mt-14">
+  <h2 class="h-sect">The options, smallest first</h2>
+  <p class="mt-3 max-w-2xl text-mute sm:text-lg">Every option was worked out by the same scheduling model, on Irish Rail's published timetable, under the same track rules, and keeps every Dublin connection guaranteed today.</p>
+  <ol class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
     <% [["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and move two main line trains a few minutes within Mayo.", "6 trains Ballina→Westport, 5 back. 11 of 11 connections.", "Recommended", true],
         ["2", "Direct to Westport", "The same railcar also runs through to Castlebar and Westport, with no change at Manulla.", "Needs a passing loop at Manulla to beat Option 1a.", "After the loops", false],
         ["3", "Second railcar", "A second railcar shuttles between Claremorris and Westport.", "One more railcar and crew.", "Later", false],
         ["3b", "To Ballyhaunis", "The second railcar extends to Ballyhaunis.", "As Option 3, with more running.", "Later", false]].each do |k, t, d, n, tag, rec| %>
-      <li class="rounded-2xl p-6 <%= rec ? 'bg-ink text-white' : 'card' %>">
-        <div class="flex items-center justify-between"><span class="display text-5xl <%= rec ? 'text-platform' : 'text-ink/25' %>"><%= k %></span><span class="rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider <%= rec ? 'bg-platform text-ink' : 'bg-paper text-ink/60' %>"><%= tag %></span></div>
-        <h3 class="mt-4 text-xl font-bold"><%= t %></h3>
-        <p class="mt-2 text-sm leading-relaxed <%= rec ? 'text-white/75' : 'text-ink/70' %>"><%= d %></p>
+      <li class="rounded-2xl p-5 <%= rec ? 'bg-band text-white' : 'card' %>">
+        <div class="flex items-center justify-between"><span class="text-sm font-bold <%= rec ? 'text-white/75' : 'text-mute' %>">Option <%= k %></span><span class="rounded-full px-2.5 py-1 text-xs font-bold <%= rec ? 'bg-newbg text-newfg' : 'bg-field text-mute' %>"><%= tag %></span></div>
+        <h3 class="mt-3 text-lg font-extrabold"><%= t %></h3>
+        <p class="mt-2 text-sm leading-relaxed <%= rec ? 'text-white/80' : 'text-mute' %>"><%= d %></p>
         <p class="mt-3 text-sm font-semibold"><%= n %></p>
       </li>
     <% end %>
   </ol>
-  <a href="/?from=ballina&to=castlebar&option=1a" class="btn-ink mt-6">Compare them in the journey planner →</a>
+  <a href="/?from=ballina&to=castlebar&option=1a" class="btn-accent mt-5">Compare them in the journey planner</a>
 </section>
 
-<section class="wrap mt-20 grid gap-10 lg:grid-cols-2">
+<section class="wrap mt-14 grid gap-10 lg:grid-cols-2">
   <div>
-    <h2 class="display text-3xl sm:text-4xl">What we're asking</h2>
-    <ol class="mt-6 space-y-4">
+    <h2 class="h-sect">What we're asking</h2>
+    <ol class="mt-5 space-y-4">
       <% [["Irish Rail", "check the re-timed railcar schedule against freight paths, crew rosters and unit diagrams, and confirm whether the two main line moves work east of Ballyhaunis."],
           ["The NTA and the Department of Transport", "support the change in the next timetable consultation, ideally as a 12-month trial with passenger counts."],
           ["Mayo County Council", "confirm the fit with Objective MTO 18, and help count demand from schools and employers in Ballina and Castlebar."]].each_with_index do |(who, what), i| %>
-        <li class="flex gap-4"><span class="display grid h-10 w-10 shrink-0 place-items-center rounded-full bg-signal text-white"><%= i + 1 %></span><p class="pt-1.5 text-lg leading-relaxed"><strong><%= who %>:</strong> <%= what %></p></li>
+        <li class="flex gap-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-accent font-extrabold text-onaccent"><%= i + 1 %></span><p class="pt-1 leading-relaxed sm:text-lg"><strong><%= who %>:</strong> <%= what %></p></li>
       <% end %>
     </ol>
   </div>
   <div>
-    <h2 class="display text-3xl sm:text-4xl">Why now</h2>
-    <ul class="mt-6 space-y-4 text-lg leading-relaxed text-ink/80">
-      <li>The <a class="underline decoration-signal decoration-2 underline-offset-2" href="https://www.gov.ie/en/department-of-transport/press-releases/ministers-welcome-publication-of-rail-project-prioritisation-strategy/">Rail Project Prioritisation Strategy</a> plans new passing loops on the Westport/Ballina line. Re-timing the railcar works now, and the model can show which loop placement unlocks the most later.</li>
-      <li>The <a class="underline decoration-signal decoration-2 underline-offset-2" href="https://www.mayo.ie/planning/county-development-plans/2022-2028">Mayo County Development Plan 2022–2028</a> calls for more frequent rail between Westport, Castlebar and Ballina (Objective MTO 18).</li>
-      <li><a class="underline decoration-signal decoration-2 underline-offset-2" href="https://www.nationaltransport.ie/connecting-ireland/">Connecting Ireland</a> is building local bus networks. Good rail connections at Ballina and Castlebar make both work better.</li>
+    <h2 class="h-sect">Why now</h2>
+    <ul class="mt-5 list-disc space-y-4 pl-5 leading-relaxed text-fg/85 marker:text-accent sm:text-lg">
+      <li>The <a class="lnk" href="https://www.gov.ie/en/department-of-transport/press-releases/ministers-welcome-publication-of-rail-project-prioritisation-strategy/">Rail Project Prioritisation Strategy</a> plans new passing loops on the Westport/Ballina line. Re-timing the railcar works now, and the model can show which loop placement unlocks the most later.</li>
+      <li>The <a class="lnk" href="https://www.mayo.ie/planning/county-development-plans/2022-2028">Mayo County Development Plan 2022–2028</a> calls for more frequent rail between Westport, Castlebar and Ballina (Objective MTO 18).</li>
+      <li><a class="lnk" href="https://www.nationaltransport.ie/connecting-ireland/">Connecting Ireland</a> is building local bus networks. Good rail connections at Ballina and Castlebar make both work better.</li>
     </ul>
   </div>
 </section>
 
-<section class="wrap mt-20">
-  <h2 class="display text-3xl sm:text-4xl">Read the detail</h2>
+<section class="wrap mt-14">
+  <h2 class="h-sect">Read the detail</h2>
   <%= partial "partials/report_cards" %>
 </section>

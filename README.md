@@ -40,7 +40,16 @@ node scripts/make_pdfs.js
 
 ## Design
 
-One schematic style for every map: 8px lines, white capsule stations with an ink
-outline, yellow for anything new or selected. Line colours: Nephin green
-`#00a05a`, Covey red `#e4002b`, Costello blue `#2f6fdf`. Type is Archivo
-(self-hosted, SIL Open Font License), wide and heavy for headings.
+Clean and mobile first: a teal band header with the plain name "Maytró" and the
+subheading "Ballina · Castlebar · Westport railway", no logo. Content sits on
+white cards that overlap the band. Type is Manrope (self-hosted, SIL Open Font
+License).
+
+Colours are CSS variables in `source/stylesheets/site.css` (RGB triplets used by
+Tailwind as `bg`, `band`, `card`, `field`, `fg`, `mute`, `rule`, `accent`,
+`newbg`/`newfg`), with a `.dark` set. The page follows the system theme until
+someone uses the moon button, which is remembered in localStorage.
+
+Every map uses the same schematic style through the `.schematic` classes:
+round stations, Nephin green, Covey red and Costello blue lines, and the amber
+"new" colour for anything proposed. They recolour for dark mode on their own.
