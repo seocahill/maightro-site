@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><%= current_page.data.title ? "#{current_page.data.title} · Maytró" : "Maytró · Ballina, Castlebar and Westport railway" %></title>
     <meta name="description" content="<%= current_page.data.description || "Every train between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis, today and with the Maytró timetable." %>">
-    <meta name="theme-color" content="#0b5563">
+    <meta name="theme-color" content="#006241">
     <link rel="preload" href="/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
     <script>
       // Follow the device's light or dark setting unless the visitor picked one.
@@ -17,9 +17,9 @@
     <%= stylesheet_link_tag "site" %>
   </head>
   <body>
-    <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/reports/", "Reports"], ["/stations.html", "Stations"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"]] %>
+    <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/reports/", "Reports"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"]] %>
     <% here = "/" + current_page.path.sub(/index\.html$/, "") %>
-    <header class="site bg-band text-white">
+    <header class="site border-t-[5px] border-hoop bg-band text-white">
       <div class="wrap flex items-center justify-between gap-4 pt-3 pb-2">
         <a href="/" class="leading-tight">
           <span class="block text-xl font-extrabold tracking-tight">Maytró</span>

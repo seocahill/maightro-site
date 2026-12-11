@@ -1,10 +1,9 @@
 <% lift = defined?(lift) && lift %>
-<div class="<%= lift ? '' : 'mt-5' %> grid gap-3 md:grid-cols-3">
+<div class="<%= lift ? '' : 'mt-5' %> grid gap-3 md:grid-cols-2">
   <% [["/reports/minister-summary.html", "/downloads/maytro-minister-summary.pdf", "Summary for the Minister", "Two pages for the Minister and Irish Rail: the problem, the re-timed railcar and what we're asking.", nil],
-      ["/reports/appraisal.html", "/downloads/maytro-screening-appraisal.pdf", "Screening appraisal", "Options, running costs, demand, wider effects and the risks Irish Rail must check.", "Draft"],
-      ["/stations.html", nil, "Town stations", "Concept study for stations in the centre of Westport and Ballina, on disused branch lines.", "Concept"]].each do |href, pdf, title, blurb, tag| %>
+      ["/reports/appraisal.html", "/downloads/maytro-screening-appraisal.pdf", "Screening appraisal", "Options, running costs, demand, wider effects and the risks Irish Rail must check.", "Draft"]].each do |href, pdf, title, blurb, tag| %>
     <div class="card flex flex-col p-5 <%= lift ? 'shadow-lift' : '' %>">
-      <div class="flex items-center justify-between gap-2"><span class="text-sm font-semibold text-mute"><%= pdf ? "Report · PDF" : "Study" %></span><% if tag %><span class="pill-new"><%= tag %></span><% end %></div>
+      <div class="flex items-center justify-between gap-2"><span class="text-sm font-semibold text-mute">Report · PDF</span><% if tag %><span class="pill-new"><%= tag %></span><% end %></div>
       <h3 class="mt-2 text-lg font-extrabold"><a href="<%= href %>" class="hover:underline"><%= title %></a></h3>
       <p class="mt-1.5 flex-1 text-sm leading-relaxed text-mute"><%= blurb %></p>
       <div class="mt-4 flex flex-wrap gap-2">

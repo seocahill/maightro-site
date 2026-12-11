@@ -7,14 +7,14 @@
 /* Theme tokens (RGB triplets). Light by default, .dark switches. */
 @layer base {
   :root {
-    --bg: 241 245 246; --band: 11 85 99; --card: 255 255 255; --field: 238 243 244; --fg: 13 43 51; --mute: 85 112 122;
-    --rule: 225 233 235; --accent: 11 85 99; --onaccent: 255 255 255; --newbg: 255 241 214; --newfg: 138 83 0;
+    --bg: 242 246 243; --band: 0 98 65; --card: 255 255 255; --field: 236 243 239; --fg: 14 40 28; --mute: 82 110 96;
+    --rule: 222 233 226; --accent: 0 110 72; --onaccent: 255 255 255; --newbg: 254 228 230; --newfg: 176 18 42; --hoop: 200 16 46;
     --nephin: 0 135 90; --covey: 214 0 42; --costello: 37 99 235;
     color-scheme: light;
   }
   .dark {
-    --bg: 8 23 27; --band: 13 58 67; --card: 17 38 43; --field: 24 51 58; --fg: 232 243 244; --mute: 156 182 186;
-    --rule: 31 60 67; --accent: 95 211 219; --onaccent: 6 33 38; --newbg: 59 42 18; --newfg: 255 201 119;
+    --bg: 7 22 17; --band: 6 52 36; --card: 14 36 29; --field: 21 48 39; --fg: 232 244 238; --mute: 150 184 168;
+    --rule: 30 62 50; --accent: 74 222 128; --onaccent: 4 40 22; --newbg: 76 18 24; --newfg: 254 178 178; --hoop: 239 68 68;
     --nephin: 52 211 153; --covey: 251 113 133; --costello: 96 165 250;
     color-scheme: dark;
   }
@@ -61,9 +61,9 @@
 }
 
 @media print {
-  :root, .dark { --bg: 255 255 255; --card: 255 255 255; --fg: 13 43 51; --mute: 85 112 122; --rule: 210 220 222; --accent: 11 85 99; }
+  :root, .dark { --bg: 255 255 255; --card: 255 255 255; --fg: 14 40 28; --mute: 82 110 96; --rule: 210 222 214; --accent: 0 110 72; }
   header.site, footer.site, .no-print { display: none !important; }
-  .print-plain { background: #fff !important; color: rgb(13 43 51) !important; padding-top: 0 !important; }
+  .print-plain { background: #fff !important; color: rgb(14 40 28) !important; padding-top: 0 !important; }
   .print-plain * { color: inherit !important; }
   .longform { font-size: 10.5pt; }
   .longform h2 { break-after: avoid; }

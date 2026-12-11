@@ -40,8 +40,8 @@ node scripts/make_pdfs.js
 
 ## Design
 
-Clean and mobile first: a teal band header with the plain name "Maytró" and the
-subheading "Ballina · Castlebar · Westport railway", no logo. Content sits on
+Clean and mobile first, in Mayo green and red: a green band header with a
+red stripe along the top, the plain name "Maytró" and the subheading "Ballina · Castlebar · Westport railway", no logo. Content sits on
 white cards that overlap the band. Type is Manrope (self-hosted, SIL Open Font
 License).
 
@@ -51,5 +51,5 @@ Tailwind as `bg`, `band`, `card`, `field`, `fg`, `mute`, `rule`, `accent`,
 someone uses the moon button, which is remembered in localStorage.
 
 Every map uses the same schematic style through the `.schematic` classes:
-round stations, Nephin green, Covey red and Costello blue lines, and the amber
+round stations, Nephin green, Covey red and Costello blue lines, and the red
 "new" colour for anything proposed. They recolour for dark mode on their own.

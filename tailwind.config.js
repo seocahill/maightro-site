@@ -8,10 +8,10 @@ module.exports = {
       fontFamily: { sans: ["Manrope", "system-ui", "sans-serif"] },
       colors: {
         bg: v("bg"), band: v("band"), card: v("card"), field: v("field"), fg: v("fg"), mute: v("mute"),
-        rule: v("rule"), accent: v("accent"), onaccent: v("onaccent"), newbg: v("newbg"), newfg: v("newfg"),
+        rule: v("rule"), accent: v("accent"), onaccent: v("onaccent"), newbg: v("newbg"), newfg: v("newfg"), hoop: v("hoop"),
         nephin: v("nephin"), covey: v("covey"), costello: v("costello"),
       },
-      boxShadow: { lift: "0 8px 28px rgb(5 30 36 / 0.16)" },
+      boxShadow: { lift: "0 8px 28px rgb(4 30 20 / 0.16)" },
     },
   },
   plugins: [require("@tailwindcss/typography"), require("@tailwindcss/forms")],
