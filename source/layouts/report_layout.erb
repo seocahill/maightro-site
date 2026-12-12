@@ -1,17 +1,9 @@
 <% wrap_layout :layout do %>
   <%= partial "partials/page_hero" %>
-  <div class="wrap no-print">
-    <div class="mx-auto -mt-5 flex max-w-3xl flex-wrap items-center justify-between gap-3 rounded-2xl border border-rule bg-card p-3 shadow-lift">
-      <a href="/reports/" class="px-2 text-sm font-semibold text-mute hover:text-fg">← All reports</a>
-      <div class="flex flex-wrap items-center gap-2">
-        <% if current_page.data.status %><span class="pill-new"><%= current_page.data.status %></span><% end %>
-        <% if current_page.data.pdf %><a class="btn-accent" href="<%= current_page.data.pdf %>" download>Download PDF</a><% end %>
-      </div>
-    </div>
-  </div>
-  <article class="wrap py-10">
-    <div class="mx-auto max-w-3xl longform">
+  <div class="wrap grid gap-10 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16">
+    <%= partial "partials/doc_aside" %>
+    <article class="longform min-w-0 max-w-3xl lg:order-1">
       <%= yield %>
-    </div>
-  </article>
+    </article>
+  </div>
 <% end %>

@@ -1,57 +1,71 @@
-@font-face { font-family: "Manrope"; font-style: normal; font-display: swap; font-weight: 200 800; src: url(/fonts/manrope.woff2) format("woff2"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/public-sans.woff2) format("woff2"); }
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Theme tokens (RGB triplets). Light by default, .dark switches. */
+/* Theme tokens (RGB triplets). Light by default, .dark switches.
+   Mayo green for the bar and links, Mayo red for the stripe and anything new. */
 @layer base {
   :root {
-    --bg: 242 246 243; --band: 0 98 65; --card: 255 255 255; --field: 236 243 239; --fg: 14 40 28; --mute: 82 110 96;
-    --rule: 222 233 226; --accent: 0 110 72; --onaccent: 255 255 255; --newbg: 254 228 230; --newfg: 176 18 42; --hoop: 200 16 46;
+    --bg: 255 255 255; --band: 0 98 65; --card: 255 255 255; --field: 243 246 244; --fg: 24 32 29; --mute: 84 97 91;
+    --rule: 216 223 219; --accent: 0 110 72; --onaccent: 255 255 255; --newbg: 253 234 236; --newfg: 176 18 42; --hoop: 200 16 46;
     --nephin: 0 135 90; --covey: 214 0 42; --costello: 37 99 235;
     color-scheme: light;
   }
   .dark {
-    --bg: 7 22 17; --band: 6 52 36; --card: 14 36 29; --field: 21 48 39; --fg: 232 244 238; --mute: 150 184 168;
-    --rule: 30 62 50; --accent: 74 222 128; --onaccent: 4 40 22; --newbg: 76 18 24; --newfg: 254 178 178; --hoop: 239 68 68;
+    --bg: 15 20 18; --band: 9 58 40; --card: 21 28 25; --field: 26 34 31; --fg: 234 239 236; --mute: 158 171 165;
+    --rule: 46 57 52; --accent: 96 212 145; --onaccent: 6 30 18; --newbg: 66 22 28; --newfg: 254 178 178; --hoop: 239 68 68;
     --nephin: 52 211 153; --covey: 251 113 133; --costello: 96 165 250;
     color-scheme: dark;
   }
   html { -webkit-font-smoothing: antialiased; background: rgb(var(--bg)); }
-  body { @apply bg-bg text-fg font-sans; font-feature-settings: "tnum" 1; }
-  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; }
+  body { @apply bg-bg text-fg font-sans; }
+  :focus-visible { outline: 3px solid rgb(var(--hoop)); outline-offset: 2px; }
+  select, input { color: inherit; }
 }
 
 @layer components {
-  .wrap { @apply mx-auto max-w-5xl px-4 sm:px-6; }
-  .card { @apply rounded-2xl border border-rule bg-card; }
-  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-4 text-sm font-bold transition; }
+  .wrap { @apply mx-auto max-w-6xl px-4 sm:px-6 lg:px-8; }
+  .box { @apply rounded-md border border-rule bg-card; }
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md px-4 text-[15px] font-semibold transition; }
   .btn-accent { @apply btn bg-accent text-onaccent hover:opacity-90; }
-  .btn-line { @apply btn border border-rule bg-card hover:border-accent; }
-  .btn-band { @apply btn bg-white/15 text-white hover:bg-white/25; }
-  .pill-new { @apply inline-block rounded-full bg-newbg px-2.5 py-1 text-xs font-bold text-newfg; }
-  .h-page { @apply text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl; }
-  .h-sect { @apply text-2xl font-extrabold tracking-tight sm:text-3xl; }
-  .lnk { @apply font-semibold text-accent underline decoration-2 underline-offset-2; }
+  .btn-line { @apply btn border border-rule bg-card text-fg hover:border-accent; }
+  .tag-new { @apply inline-block rounded-sm bg-newbg px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-newfg; }
+  .tag { @apply inline-block rounded-sm bg-field px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-mute; }
+  .kicker { @apply text-sm font-semibold uppercase tracking-wider text-accent; }
+  .h-page { @apply text-3xl font-bold leading-tight sm:text-4xl; }
+  .h-sect { @apply text-2xl font-bold leading-tight; }
+  .lnk { @apply text-accent underline decoration-1 underline-offset-2 hover:decoration-2; }
+  .field-label { @apply mb-1 block text-sm font-semibold; }
+  .field-select { @apply block h-12 w-full rounded-md border-rule bg-card pr-10 text-base font-semibold focus:border-accent focus:ring-accent; }
 
-  .longform { @apply prose max-w-none sm:prose-lg; --tw-prose-body: rgb(var(--fg) / .88); --tw-prose-headings: rgb(var(--fg)); --tw-prose-links: rgb(var(--accent)); --tw-prose-bold: rgb(var(--fg)); --tw-prose-counters: rgb(var(--mute)); --tw-prose-bullets: rgb(var(--accent)); --tw-prose-hr: rgb(var(--rule)); --tw-prose-quotes: rgb(var(--fg)); --tw-prose-quote-borders: rgb(var(--accent)); --tw-prose-captions: rgb(var(--mute)); --tw-prose-code: rgb(var(--fg)); --tw-prose-th-borders: rgb(var(--rule)); --tw-prose-td-borders: rgb(var(--rule)); }
-  .longform a { @apply font-semibold decoration-2 underline-offset-2; }
-  .longform h2 { @apply font-extrabold tracking-tight; }
+  /* Plain data tables */
+  .tbl { @apply w-full border-collapse text-[15px]; }
+  .tbl th { @apply border-b-2 border-fg/70 px-3 py-2 text-left text-xs font-bold uppercase tracking-wide text-mute; }
+  .tbl td { @apply border-b border-rule px-3 py-2.5 align-top; }
+  .tbl th:first-child, .tbl td:first-child { @apply pl-0; }
+  .tbl .num { @apply text-right tabular-nums; }
+
+  .longform { @apply prose max-w-none; --tw-prose-body: rgb(var(--fg) / .9); --tw-prose-headings: rgb(var(--fg)); --tw-prose-links: rgb(var(--accent)); --tw-prose-bold: rgb(var(--fg)); --tw-prose-counters: rgb(var(--mute)); --tw-prose-bullets: rgb(var(--mute)); --tw-prose-hr: rgb(var(--rule)); --tw-prose-quotes: rgb(var(--fg)); --tw-prose-quote-borders: rgb(var(--accent)); --tw-prose-captions: rgb(var(--mute)); --tw-prose-code: rgb(var(--fg)); --tw-prose-th-borders: rgb(var(--fg) / .7); --tw-prose-td-borders: rgb(var(--rule)); font-size: 1.0625rem; }
+  .longform a { @apply font-normal decoration-1 underline-offset-2; }
+  .longform h2 { @apply mt-12 scroll-mt-6 border-t border-rule pt-8 text-2xl font-bold; }
+  .longform h3 { @apply font-bold; }
   .longform > h1:first-child { display: none; }
+  .longform > h2:first-of-type { @apply mt-0 border-0 pt-0; }
   .longform blockquote { @apply font-normal not-italic; }
-  .longform code { @apply rounded bg-field px-1 py-0.5 text-[0.85em] font-semibold; }
+  .longform code { @apply rounded-sm bg-field px-1 py-0.5 text-[0.85em] font-semibold; }
   .longform code::before, .longform code::after { content: none; }
-  .longform table { @apply block overflow-x-auto text-sm sm:table sm:text-base; }
-  .longform thead th { @apply text-sm text-mute; }
+  .longform table { @apply block overflow-x-auto text-[15px] sm:table; }
+  .longform thead th { @apply text-xs uppercase tracking-wide text-mute; }
   .longform td, .longform th { @apply px-2 py-2 align-top; }
-  .longform img { @apply rounded-2xl; }
+  .longform img { @apply rounded-md; }
 
   /* Schematics: one style, both themes */
-  .schematic text { font-family: Manrope, system-ui, sans-serif; font-weight: 700; fill: rgb(var(--fg)); }
+  .schematic text { font-family: "Public Sans", system-ui, sans-serif; font-weight: 700; fill: rgb(var(--fg)); }
   .schematic .sub { font-weight: 500; fill: rgb(var(--mute)); }
   .schematic .stn { fill: rgb(var(--card)); stroke: rgb(var(--fg)); stroke-width: 3; }
-  .schematic .stn.on { fill: rgb(var(--accent)); stroke: rgb(var(--accent)); }
+  .schematic .stn.on { fill: rgb(var(--hoop)); stroke: rgb(var(--hoop)); }
   .schematic .stn.new { fill: rgb(var(--newbg)); stroke: rgb(var(--newfg)); }
   .schematic .l-nephin { stroke: rgb(var(--nephin)); }
   .schematic .l-covey { stroke: rgb(var(--covey)); }
@@ -61,11 +75,10 @@
 }
 
 @media print {
-  :root, .dark { --bg: 255 255 255; --card: 255 255 255; --fg: 14 40 28; --mute: 82 110 96; --rule: 210 222 214; --accent: 0 110 72; }
+  :root, .dark { --bg: 255 255 255; --card: 255 255 255; --field: 255 255 255; --fg: 24 32 29; --mute: 84 97 91; --rule: 210 220 214; --accent: 0 110 72; }
   header.site, footer.site, .no-print { display: none !important; }
-  .print-plain { background: #fff !important; color: rgb(14 40 28) !important; padding-top: 0 !important; }
-  .print-plain * { color: inherit !important; }
+  .print-plain { background: #fff !important; border: 0 !important; padding-top: 0 !important; }
   .longform { font-size: 10.5pt; }
-  .longform h2 { break-after: avoid; }
+  .longform h2 { break-after: avoid; border: 0; padding-top: 0; margin-top: 1.6em; }
   .longform table, .longform figure { break-inside: avoid; }
 }

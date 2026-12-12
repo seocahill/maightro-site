@@ -1,0 +1,21 @@
+<%# Publication list. Page counts and sizes are read from the PDFs at build time. %>
+<% compact = locals.fetch(:compact, false) %>
+<% reports = [
+  ["/reports/minister-summary.html", "maytro-minister-summary.pdf", "Summary for the Minister and Irish Rail", "The problem, the re-timed railcar and what we're asking, on a few pages.", "10 December 2026", nil],
+  ["/reports/appraisal.html", "maytro-screening-appraisal.pdf", "Screening appraisal", "Options, running costs, demand, wider effects and the risks Irish Rail must check.", "10 December 2026", "Draft"],
+] %>
+<ul class="<%= compact ? 'mt-3' : 'mt-2' %> divide-y divide-rule border-y border-rule">
+  <% reports.each do |href, pdf, title, blurb, date, status| %>
+    <% file = File.expand_path("source/downloads/#{pdf}") %>
+    <% bytes = File.binread(file) %>
+    <% meta = "PDF, #{bytes.scan(%r{/Type\s*/Page[^s]}).size} pages, #{(bytes.size / 1024.0).round} KB" %>
+    <li class="py-4">
+      <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+        <a href="<%= href %>" class="<%= compact ? 'text-base' : 'text-lg' %> font-bold text-accent hover:underline"><%= title %></a>
+        <% if status %><span class="tag-new"><%= status %></span><% end %>
+      </div>
+      <% unless compact %><p class="mt-1 text-mute"><%= blurb %></p><% end %>
+      <p class="mt-1 text-sm text-mute"><%= date %> · <a class="lnk" href="/downloads/<%= pdf %>" download><%= meta %></a></p>
+    </li>
+  <% end %>
+</ul>

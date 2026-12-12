@@ -40,16 +40,24 @@ node scripts/make_pdfs.js
 
 ## Design
 
-Clean and mobile first, in Mayo green and red: a green band header with a
-red stripe along the top, the plain name "Maytró" and the subheading "Ballina · Castlebar · Westport railway", no logo. Content sits on
-white cards that overlap the band. Type is Manrope (self-hosted, SIL Open Font
-License).
+A plain public-information site in Mayo green and red: a white header with the
+name "Maytró" and the subheading "Ballina · Castlebar · Westport railway" (no
+logo), a green navigation bar with a red marker on the current page, and a red
+stripe along the top. Timetables are real tables, long documents have a
+contents sidebar, and reports and data are listed like publications. Type is
+Public Sans (self-hosted, SIL Open Font License).
 
-Colours are CSS variables in `source/stylesheets/site.css` (RGB triplets used by
-Tailwind as `bg`, `band`, `card`, `field`, `fg`, `mute`, `rule`, `accent`,
-`newbg`/`newfg`), with a `.dark` set. The page follows the system theme until
-someone uses the moon button, which is remembered in localStorage.
+Colours are CSS variables in `source/stylesheets/site.css` (RGB triplets used
+by Tailwind as `bg`, `band`, `card`, `field`, `fg`, `mute`, `rule`, `accent`,
+`hoop`, `newbg`/`newfg`), with a `.dark` set. The page follows the system
+theme until someone uses the moon button, which is remembered in localStorage.
 
 Every map uses the same schematic style through the `.schematic` classes:
-round stations, Nephin green, Covey red and Costello blue lines, and the red
-"new" colour for anything proposed. They recolour for dark mode on their own.
+round stations, Nephin green, Covey red and Costello blue lines. The towns
+picked in the journey planner turn red. They recolour for dark mode on their own.
+
+## Open data
+
+`/data.html` lists every timetable with CSV downloads (`source/data/csv/`,
+written by `scripts/timetables_csv.py`) and the full JSON. The weekly workflow
+rewrites both.

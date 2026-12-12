@@ -1,0 +1,28 @@
+<%# Sidebar for long documents: actions, then a contents list built from the h2s. %>
+<aside class="no-print lg:order-2">
+  <div class="space-y-6 lg:sticky lg:top-6">
+    <% if current_page.data.pdf || current_page.data.status %>
+      <div class="space-y-3">
+        <% if current_page.data.status %><p class="border-l-4 border-hoop pl-3 text-[15px] font-semibold"><%= current_page.data.status %></p><% end %>
+        <% if current_page.data.pdf %><a class="btn-accent w-full" href="<%= current_page.data.pdf %>" download>Download PDF</a><% end %>
+      </div>
+    <% end %>
+    <nav class="hidden lg:block" aria-label="On this page">
+      <h2 class="text-xs font-bold uppercase tracking-wide text-mute">On this page</h2>
+      <ol id="toc" class="mt-2 space-y-1 border-l border-rule text-[15px]"></ol>
+    </nav>
+    <% if current_page.data.layout == "report_layout" %><p><a class="lnk text-[15px]" href="/reports/">All reports</a></p><% end %>
+  </div>
+</aside>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var toc = document.getElementById("toc"); if (!toc) return;
+    document.querySelectorAll(".longform h2[id]").forEach(function (h) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = "#" + h.id; a.textContent = h.textContent;
+      a.className = "-ml-px block border-l-2 border-transparent py-1 pl-3 text-mute hover:border-accent hover:text-fg";
+      li.appendChild(a); toc.appendChild(li);
+    });
+    if (!toc.children.length) toc.parentNode.remove();
+  });
+</script>

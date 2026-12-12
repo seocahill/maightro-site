@@ -67,51 +67,49 @@
     return h;
   }
 
-  function journeyCard(j, isNew) {
+  function row(j, isNew) {
     var mins = j.arr - j.dep, how;
     if (j.legs.length > 1) {
-      how = "change at " + esc(name(j.legs[0].to).replace(/ Junction$/, "")) + ", " + (j.legs[1].dep - j.legs[0].arr) + " min wait";
+      how = "Change at " + esc(name(j.legs[0].to).replace(/ Junction$/, "")) + ", " + (j.legs[1].dep - j.legs[0].arr) + " min";
     } else {
-      how = "direct";
+      how = "Direct";
     }
-    return '<li class="card flex items-center justify-between gap-3 px-4 py-3' + (isNew ? " border-newfg/40" : "") + '">' +
-      '<div class="min-w-0"><div class="text-lg font-extrabold tabular-nums tracking-tight">' + hhmm(j.dep) + ' <span class="font-medium text-mute">–</span> ' + hhmm(j.arr) + '</div>' +
-      '<div class="truncate text-sm text-mute">' + mins + ' min · ' + how + '</div></div>' +
-      (isNew ? '<span class="pill-new shrink-0">New</span>' : "") +
-      '</li>';
+    return '<tr' + (isNew ? ' class="bg-newbg/50"' : "") + '>' +
+      '<td class="font-bold tabular-nums' + (isNew ? " shadow-[inset_4px_0_0_rgb(var(--hoop))] !pl-3" : "") + '">' + hhmm(j.dep) +
+      (isNew ? ' <span class="tag-new ml-1 align-[1px]">New</span>' : "") + '</td>' +
+      '<td class="font-bold tabular-nums">' + hhmm(j.arr) + '</td>' +
+      '<td><span class="tabular-nums">' + mins + ' min</span><span class="block whitespace-nowrap text-sm text-mute">' + how + '</span></td></tr>';
   }
 
-  function emptyCard() {
-    return '<li class="card px-4 py-8 text-center text-sm text-mute">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</li>';
+  function emptyRow() {
+    return '<tr><td colspan="3" class="py-6 text-mute">No trains, or no change shorter than ' + MAX_CHANGE + ' minutes.</td></tr>';
   }
 
-  function stat(label, before, after, better) {
-    return '<div class="card p-3 sm:p-5">' +
-      '<div class="text-xs font-semibold leading-tight text-mute sm:text-sm">' + label + '</div>' +
-      '<div class="mt-1.5 text-xl font-extrabold tabular-nums tracking-tight sm:text-3xl"><span class="font-semibold text-mute">' + before + '</span>' +
-      ' <span class="text-base font-medium text-mute sm:text-xl">→</span> <span class="' + (better ? "text-accent" : "") + '">' + after + '</span></div></div>';
+  function srow(label, before, after, better) {
+    return '<tr><td>' + label + '</td><td class="num text-mute">' + before + '</td><td class="num font-bold' + (better ? " text-accent" : "") + '">' + after + '</td></tr>';
   }
 
   function strip(label, hours, cls) {
     var cells = "";
     for (var h = FIRST_HOUR; h <= LAST_HOUR; h++) {
-      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-5 flex-1 rounded-[3px] ' + (hours[h] ? cls : "bg-field") + '"></div>';
+      cells += '<div title="' + String(h).padStart(2, "0") + ':00" class="h-4 flex-1 ' + (hours[h] ? cls : "bg-rule/70") + '"></div>';
     }
-    return '<div class="flex items-center gap-3"><div class="w-20 shrink-0 truncate text-sm font-semibold sm:w-40">' + esc(label) + '</div>' +
-      '<div class="flex flex-1 gap-[2px]">' + cells + '</div></div>';
+    return '<div class="flex items-center gap-2"><div class="w-16 shrink-0 text-sm font-semibold">' + esc(label) + '</div>' +
+      '<div class="flex flex-1 gap-px">' + cells + '</div></div>';
   }
 
   function note(js) {
     if (!js.length) return "No trains for this journey.";
-    var first = js.reduce(function (m, j) { return Math.min(m, j.arr); }, 1e9);
-    return js.length + (js.length === 1 ? " train" : " trains") + " · first arrives " + hhmm(first);
+    return js.length + (js.length === 1 ? " train" : " trains") + " a day";
   }
 
+  function first(js, k) { return js.length ? hhmm(js.reduce(function (m, j) { return Math.min(m, j[k]); }, 1e9)) : "–"; }
+  function last(js, k) { return js.length ? hhmm(js.reduce(function (m, j) { return Math.max(m, j[k]); }, -1)) : "–"; }
+
   function showTab(which) {
-    state.tab = which;
     [["today", $("tab-today"), $("col-today")], ["option", $("tab-option"), $("col-option")]].forEach(function (x) {
       var on = x[0] === which;
-      x[1].className = "h-10 rounded-lg text-sm font-bold transition " + (on ? "bg-card text-fg shadow-sm" : "text-mute");
+      x[1].className = "-mb-px flex-1 border-b-4 px-3 py-3 font-semibold " + (on ? "border-hoop text-fg" : "border-transparent text-mute");
       x[1].setAttribute("aria-selected", on);
       x[2].classList.toggle("hidden", !on);
       x[2].classList.add("md:block");
@@ -129,50 +127,56 @@
       data.options.find(function (o) { return o.key !== "today"; });
     var a = state.from, b = state.to;
 
-    document.querySelectorAll("#options button").forEach(function (btn) {
-      var on = btn.dataset.key === opt.key;
-      btn.className = "shrink-0 rounded-full px-4 py-2 text-sm font-bold transition " + (on ? "bg-accent text-onaccent" : "bg-field text-fg hover:bg-rule");
-      btn.setAttribute("aria-pressed", on);
-    });
+    $("option").value = opt.key;
     $("option-desc").textContent = opt.description;
-    $("title-option").textContent = "With Maytró · " + opt.label;
+    $("title-option").textContent = "With Maytró: " + opt.label;
     document.querySelectorAll(".schematic .stn").forEach(function (el) {
       el.classList.toggle("on", el.id === "st-" + a || el.id === "st-" + b);
     });
 
     if (a === b) {
+      $("route").textContent = "Pick two different towns";
+      $("headline").textContent = "";
       $("summary").innerHTML = ""; $("hours").innerHTML = ""; $("moved").innerHTML = "";
       $("note-today").textContent = $("note-option").textContent = "";
-      $("list-today").innerHTML = $("list-option").innerHTML = '<li class="card px-4 py-8 text-center text-sm text-mute">Pick two different towns.</li>';
+      $("list-today").innerHTML = $("list-option").innerHTML = "";
       return;
     }
 
     var jt = journeys(today, a, b), jo = journeys(opt, a, b);
     var ht = hoursServed(jt), ho = hoursServed(jo);
-    var nt = Object.keys(ht).length, no = Object.keys(ho).length, span = LAST_HOUR - FIRST_HOUR + 1;
+    var nt = Object.keys(ht).length, no = Object.keys(ho).length;
     var at = avgMinutes(jt), ao = avgMinutes(jo);
     // "new" = no train today leaving within 15 minutes of this one
     var isNew = function (j) { return !jt.some(function (k) { return Math.abs(k.dep - j.dep) <= 15; }); };
 
-    $("summary").innerHTML =
-      stat("Trains a day", jt.length, jo.length, jo.length > jt.length) +
-      stat("Hours served, of " + span, nt, no, no > nt) +
-      stat("Average minutes", at == null ? "–" : at, ao == null ? "–" : ao, at != null && ao != null && ao < at);
+    $("route").textContent = name(a) + " to " + name(b);
+    var more = jo.length - jt.length;
+    $("headline").textContent = more > 0 ?
+      more + (more === 1 ? " more train" : " more trains") + " a day than today, with the first arriving at " + first(jo, "arr") + " instead of " + first(jt, "arr") + "." :
+      (more === 0 ? "The same number of trains as today." : "Fewer direct options than today on this journey.");
 
-    $("hours").innerHTML = strip("Today", ht, "bg-mute/50") + strip("Maytró", ho, "bg-accent") +
-      '<div class="flex items-center gap-3 text-xs text-mute"><div class="w-20 shrink-0 sm:w-40"></div><div class="flex flex-1 justify-between"><span>06:00</span><span>12:00</span><span>18:00</span><span>22:00</span></div></div>';
+    $("summary").innerHTML =
+      srow("Trains a day", jt.length, jo.length, jo.length > jt.length) +
+      srow("First arrival", first(jt, "arr"), first(jo, "arr"), jo.length && (!jt.length || first(jo, "arr") < first(jt, "arr"))) +
+      srow("Last departure", last(jt, "dep"), last(jo, "dep"), jo.length && (!jt.length || last(jo, "dep") > last(jt, "dep"))) +
+      srow("Hours with a train", nt + " of 17", no + " of 17", no > nt) +
+      srow("Average journey", at == null ? "–" : at + " min", ao == null ? "–" : ao + " min", at != null && ao != null && ao < at);
+
+    $("hours").innerHTML = strip("Today", ht, "bg-mute") + strip("Maytró", ho, "bg-accent") +
+      '<div class="flex items-center gap-2 text-xs text-mute"><div class="w-16 shrink-0"></div><div class="flex flex-1 justify-between"><span>06</span><span>12</span><span>18</span><span>22</span></div></div>';
 
     $("note-today").textContent = note(jt);
     $("note-option").textContent = note(jo);
-    $("list-today").innerHTML = jt.length ? jt.map(function (j) { return journeyCard(j, false); }).join("") : emptyCard();
-    $("list-option").innerHTML = jo.length ? jo.map(function (j) { return journeyCard(j, isNew(j)); }).join("") : emptyCard();
+    $("list-today").innerHTML = jt.length ? jt.map(function (j) { return row(j, false); }).join("") : emptyRow();
+    $("list-option").innerHTML = jo.length ? jo.map(function (j) { return row(j, isNew(j)); }).join("") : emptyRow();
 
     var moved = opt.moved || [];
     $("moved").innerHTML = moved.length ?
-      '<div class="card border-l-4 border-l-accent p-4 text-sm sm:p-5"><strong>What this option changes on the main line.</strong> <span class="text-mute">' +
+      '<div class="border-l-4 border-accent bg-field p-4 text-[15px]"><strong>What this option changes on the main line.</strong> ' +
       moved.map(function (m) {
         return "The " + hhmm(m.published) + " from " + esc(name(m.from)) + " runs " + Math.abs(m.shift) + " minutes " + (m.shift > 0 ? "later" : "earlier") + " through Mayo.";
-      }).join(" ") + " Irish Rail would need to confirm these against the rest of the line.</span></div>" : "";
+      }).join(" ") + " Irish Rail would need to confirm these against the rest of the line.</div>" : "";
 
     var q = "?from=" + a + "&to=" + b + "&option=" + opt.key;
     if (location.search !== q) history.replaceState(null, "", q);
@@ -193,12 +197,10 @@
       $("from").value = state.from; $("to").value = state.to; render();
     });
 
-    $("options").innerHTML = data.options.filter(function (o) { return o.key !== "today"; }).map(function (o) {
-      return '<button type="button" data-key="' + o.key + '">' + esc(o.label) + "</button>";
+    $("option").innerHTML = data.options.filter(function (o) { return o.key !== "today"; }).map(function (o) {
+      return '<option value="' + o.key + '">' + esc(o.label) + "</option>";
     }).join("");
-    document.querySelectorAll("#options button").forEach(function (btn) {
-      btn.addEventListener("click", function () { state.option = this.dataset.key; render(); });
-    });
+    $("option").addEventListener("change", function () { state.option = this.value; render(); });
 
     $("tab-today").addEventListener("click", function () { showTab("today"); });
     $("tab-option").addEventListener("click", function () { showTab("option"); });
@@ -211,5 +213,5 @@
   }
 
   fetch("/data/timetables.json").then(function (r) { return r.json(); }).then(function (d) { data = d; setup(); })
-    .catch(function () { $("list-today").innerHTML = '<li class="card px-4 py-8 text-center text-sm text-covey">Couldn\'t load the timetables.</li>'; });
+    .catch(function () { $("list-today").innerHTML = '<tr><td colspan="3" class="text-covey">Couldn\'t load the timetables.</td></tr>'; });
 })();

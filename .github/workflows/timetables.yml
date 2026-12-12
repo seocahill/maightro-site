@@ -34,10 +34,12 @@ jobs:
       - name: Export timetables
         working-directory: maightro/engine
         run: PYTHONPATH=. python "$GITHUB_WORKSPACE/scripts/export_timetables.py" --out "$GITHUB_WORKSPACE/source/data/timetables.json" --time-limit 120
+      - name: Write CSV copies
+        run: python scripts/timetables_csv.py source/data/timetables.json source/data/csv
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add source/data/timetables.json
+          git add source/data/timetables.json source/data/csv
           git diff --cached --quiet || git commit -m "Refresh timetables from the current Irish Rail GTFS feed"
           git push

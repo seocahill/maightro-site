@@ -6,7 +6,7 @@
     <title><%= current_page.data.title ? "#{current_page.data.title} · Maytró" : "Maytró · Ballina, Castlebar and Westport railway" %></title>
     <meta name="description" content="<%= current_page.data.description || "Every train between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis, today and with the Maytró timetable." %>">
     <meta name="theme-color" content="#006241">
-    <link rel="preload" href="/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
     <script>
       // Follow the device's light or dark setting unless the visitor picked one.
       (function () {
@@ -16,64 +16,64 @@
     </script>
     <%= stylesheet_link_tag "site" %>
   </head>
-  <body>
-    <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/reports/", "Reports"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"]] %>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-card focus:p-2">Skip to main content</a>
+    <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/reports/", "Reports"], ["/data.html", "Data"], ["/articles/how-it-works.html", "How it works"], ["/articles/history.html", "History"], ["/articles/about.html", "About"]] %>
     <% here = "/" + current_page.path.sub(/index\.html$/, "") %>
-    <header class="site border-t-[5px] border-hoop bg-band text-white">
-      <div class="wrap flex items-center justify-between gap-4 pt-3 pb-2">
-        <a href="/" class="leading-tight">
-          <span class="block text-xl font-extrabold tracking-tight">Maytró</span>
-          <span class="block text-xs text-white/80">Ballina · Castlebar · Westport railway</span>
-        </a>
-        <div class="flex items-center gap-2">
-          <nav class="hidden lg:block" aria-label="Main">
-            <ul class="flex gap-1 text-sm font-semibold">
-              <% nav.each do |href, label| %>
-                <% on = href == "/" ? here == "/" : here.start_with?(href.sub(/\.html$/, "")) %>
-                <li><a href="<%= href %>" <%= 'aria-current="page"' if on %> class="block rounded-xl px-3 py-2.5 <%= on ? 'bg-white/20' : 'text-white/80 hover:bg-white/10 hover:text-white' %>"><%= label %></a></li>
-              <% end %>
-            </ul>
-          </nav>
-          <button id="theme" type="button" class="grid h-11 w-11 place-items-center rounded-xl bg-white/15 hover:bg-white/25" aria-label="Switch between light and dark mode">
-            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-          </button>
+    <header class="site">
+      <div class="border-t-4 border-hoop bg-bg">
+        <div class="wrap flex items-center justify-between gap-4 py-3 sm:py-4">
+          <a href="/" class="group flex items-baseline gap-x-3 gap-y-0 flex-wrap">
+            <span class="text-2xl font-extrabold tracking-tight text-accent sm:text-[1.7rem]">Maytró</span>
+            <span class="text-sm font-medium text-mute sm:text-base">Ballina · Castlebar · Westport railway</span>
+          </a>
+          <div class="flex items-center gap-1">
+            <span class="mr-3 hidden text-sm text-mute lg:inline">An independent proposal. Not an Irish Rail service.</span>
+            <button id="theme" type="button" class="grid h-11 w-11 place-items-center rounded-md text-mute hover:bg-field hover:text-fg" aria-label="Switch between light and dark mode">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+            <button id="menu" type="button" class="grid h-11 w-11 place-items-center rounded-md text-fg hover:bg-field md:hidden" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+          </div>
         </div>
       </div>
-      <nav class="lg:hidden" aria-label="Main">
-        <ul class="wrap flex gap-1.5 overflow-x-auto pb-3 pt-1 text-sm font-semibold [scrollbar-width:none]">
+      <nav id="nav" class="hidden bg-band text-white md:block" aria-label="Main">
+        <ul class="wrap flex flex-col py-1 md:flex-row md:py-0">
           <% nav.each do |href, label| %>
             <% on = href == "/" ? here == "/" : here.start_with?(href.sub(/\.html$/, "")) %>
-            <li class="shrink-0"><a href="<%= href %>" <%= 'aria-current="page"' if on %> class="block rounded-full px-3.5 py-2 <%= on ? 'bg-white text-band' : 'bg-white/10 text-white/85' %>"><%= label %></a></li>
+            <li><a href="<%= href %>" <%= 'aria-current="page"' if on %> class="block border-l-4 px-3 py-3 font-semibold md:border-l-0 md:border-b-4 md:px-4 md:pb-2.5 md:pt-3.5 <%= on ? 'border-hoop bg-black/15' : 'border-transparent hover:bg-black/10' %>"><%= label %></a></li>
           <% end %>
         </ul>
       </nav>
     </header>
 
-    <main>
+    <main id="main" class="flex-1 pb-16">
       <%= yield %>
     </main>
 
-    <footer class="site mt-20 border-t border-rule bg-card">
-      <div class="wrap grid gap-8 py-10 text-sm sm:grid-cols-3">
-        <div>
+    <footer class="site border-t-4 border-hoop bg-band text-white">
+      <div class="wrap grid gap-8 py-10 text-[15px] sm:grid-cols-2 lg:grid-cols-4">
+        <div class="lg:col-span-2">
           <div class="text-lg font-extrabold">Maytró</div>
-          <p class="mt-2 max-w-xs text-mute">An independent proposal for a local rail service linking Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis. Not an Irish Rail service. <span lang="ga">Maigh Eo agus méitreo.</span></p>
+          <p class="mt-2 max-w-sm text-white/80">An independent proposal for a local rail service between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis. Not an Irish Rail service. <span lang="ga">Maigh Eo agus méitreo.</span></p>
         </div>
         <div>
-          <div class="font-bold">Read</div>
-          <ul class="mt-3 space-y-2 text-mute">
-            <li><a class="hover:text-fg" href="/case.html">The case</a></li>
-            <li><a class="hover:text-fg" href="/reports/minister-summary.html">Summary for the Minister</a></li>
-            <li><a class="hover:text-fg" href="/reports/appraisal.html">Screening appraisal</a></li>
-            <li><a class="hover:text-fg" href="/articles/about.html">Why Maytró</a></li>
+          <h2 class="font-bold">Read</h2>
+          <ul class="mt-3 space-y-2">
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="/case.html">The case</a></li>
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="/reports/minister-summary.html">Summary for the Minister</a></li>
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="/reports/appraisal.html">Screening appraisal</a></li>
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="/articles/about.html">Why Maytró</a></li>
           </ul>
         </div>
         <div>
-          <div class="font-bold">Check the work</div>
-          <ul class="mt-3 space-y-2 text-mute">
-            <li><a class="hover:text-fg" href="/articles/how-it-works.html">How the timetables are made</a></li>
-            <li><a class="hover:text-fg" href="https://github.com/seocahill/maightro">Timetable model on GitHub</a></li>
-            <li><a class="hover:text-fg" href="https://github.com/seocahill/maightro-site">This website on GitHub</a></li>
+          <h2 class="font-bold">Check the work</h2>
+          <ul class="mt-3 space-y-2">
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="/data.html">Timetable data</a></li>
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="/articles/how-it-works.html">How the timetables are made</a></li>
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="https://github.com/seocahill/maightro">Timetable model on GitHub</a></li>
+            <li><a class="text-white/90 underline decoration-white/40 underline-offset-2 hover:decoration-white" href="https://github.com/seocahill/maightro-site">This website on GitHub</a></li>
           </ul>
         </div>
       </div>
@@ -82,6 +82,10 @@
       document.getElementById("theme").addEventListener("click", function () {
         var dark = document.documentElement.classList.toggle("dark");
         localStorage.setItem("theme", dark ? "dark" : "light");
+      });
+      document.getElementById("menu").addEventListener("click", function () {
+        var open = document.getElementById("nav").classList.toggle("hidden") === false;
+        this.setAttribute("aria-expanded", open);
       });
     </script>
   </body>

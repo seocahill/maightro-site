@@ -1,0 +1,143 @@
+option,option_name,train,kind,stop,station,arrive,depart
+2,Direct to Westport,ballina_railcar-01,railcar,1,Ballina,,05:06
+2,Direct to Westport,ballina_railcar-01,railcar,2,Foxford,05:17,05:17
+2,Direct to Westport,ballina_railcar-01,railcar,3,Manulla Junction,05:33,
+2,Direct to Westport,1_305_0_80_23112023,main,1,Westport,,05:15
+2,Direct to Westport,1_305_0_80_23112023,main,2,Castlebar,05:28,05:28
+2,Direct to Westport,1_305_0_80_23112023,main,3,Manulla Junction,05:34,05:35
+2,Direct to Westport,1_305_0_80_23112023,main,4,Claremorris,05:47,05:47
+2,Direct to Westport,1_305_0_80_23112023,main,5,Ballyhaunis,05:59,
+2,Direct to Westport,ballina_railcar-02,railcar,1,Manulla Junction,,06:23
+2,Direct to Westport,ballina_railcar-02,railcar,2,Foxford,06:37,06:37
+2,Direct to Westport,ballina_railcar-02,railcar,3,Ballina,06:50,
+2,Direct to Westport,ballina_railcar-03,railcar,1,Ballina,,07:06
+2,Direct to Westport,ballina_railcar-03,railcar,2,Foxford,07:17,07:17
+2,Direct to Westport,ballina_railcar-03,railcar,3,Manulla Junction,07:33,
+2,Direct to Westport,1_308_0_80_23112023,main,1,Westport,,07:15
+2,Direct to Westport,1_308_0_80_23112023,main,2,Castlebar,07:28,07:29
+2,Direct to Westport,1_308_0_80_23112023,main,3,Manulla Junction,07:35,07:35
+2,Direct to Westport,1_308_0_80_23112023,main,4,Claremorris,07:48,07:49
+2,Direct to Westport,1_308_0_80_23112023,main,5,Ballyhaunis,08:02,
+2,Direct to Westport,ballina_railcar-04,railcar,1,Manulla Junction,,07:38
+2,Direct to Westport,ballina_railcar-04,railcar,2,Foxford,07:52,07:52
+2,Direct to Westport,ballina_railcar-04,railcar,3,Ballina,08:05,
+2,Direct to Westport,1_304_0_80_23112023,main,1,Ballyhaunis,,08:03
+2,Direct to Westport,1_304_0_80_23112023,main,2,Claremorris,08:17,08:18
+2,Direct to Westport,1_304_0_80_23112023,main,3,Manulla Junction,08:31,08:32
+2,Direct to Westport,1_304_0_80_23112023,main,4,Castlebar,08:38,08:38
+2,Direct to Westport,1_304_0_80_23112023,main,5,Westport,08:55,
+2,Direct to Westport,ballina_railcar-05,railcar,1,Ballina,,08:10
+2,Direct to Westport,ballina_railcar-05,railcar,2,Foxford,08:21,08:21
+2,Direct to Westport,ballina_railcar-05,railcar,3,Manulla Junction,08:37,
+2,Direct to Westport,ballina_railcar-06,railcar,1,Manulla Junction,,08:42
+2,Direct to Westport,ballina_railcar-06,railcar,2,Foxford,08:56,08:56
+2,Direct to Westport,ballina_railcar-06,railcar,3,Ballina,09:09,
+2,Direct to Westport,ballina_railcar-07,railcar,1,Ballina,,09:36
+2,Direct to Westport,ballina_railcar-07,railcar,2,Foxford,09:47,09:47
+2,Direct to Westport,ballina_railcar-07,railcar,3,Manulla Junction,10:03,
+2,Direct to Westport,1_310_0_80_23112023,main,1,Westport,,09:45
+2,Direct to Westport,1_310_0_80_23112023,main,2,Castlebar,09:58,09:58
+2,Direct to Westport,1_310_0_80_23112023,main,3,Manulla Junction,10:04,10:05
+2,Direct to Westport,1_310_0_80_23112023,main,4,Claremorris,10:19,10:21
+2,Direct to Westport,1_310_0_80_23112023,main,5,Ballyhaunis,10:33,
+2,Direct to Westport,1_307_0_80_23112023,main,1,Ballyhaunis,,10:02
+2,Direct to Westport,1_307_0_80_23112023,main,2,Claremorris,10:17,10:19
+2,Direct to Westport,1_307_0_80_23112023,main,3,Manulla Junction,10:32,10:33
+2,Direct to Westport,1_307_0_80_23112023,main,4,Castlebar,10:39,10:39
+2,Direct to Westport,1_307_0_80_23112023,main,5,Westport,10:56,
+2,Direct to Westport,ballina_railcar-08,railcar,1,Manulla Junction,,10:34
+2,Direct to Westport,ballina_railcar-08,railcar,2,Foxford,10:48,10:48
+2,Direct to Westport,ballina_railcar-08,railcar,3,Ballina,11:01,
+2,Direct to Westport,ballina_railcar-09,railcar,1,Ballina,,11:10
+2,Direct to Westport,ballina_railcar-09,railcar,2,Foxford,11:21,11:21
+2,Direct to Westport,ballina_railcar-09,railcar,3,Manulla Junction,11:37,11:37
+2,Direct to Westport,ballina_railcar-09,railcar,4,Manulla Junction,11:37,11:38
+2,Direct to Westport,ballina_railcar-09,railcar,5,Castlebar,11:44,11:45
+2,Direct to Westport,ballina_railcar-09,railcar,6,Westport,12:02,
+2,Direct to Westport,ballina_railcar-10,railcar,1,Westport,,12:07
+2,Direct to Westport,ballina_railcar-10,railcar,2,Castlebar,12:20,12:21
+2,Direct to Westport,ballina_railcar-10,railcar,3,Manulla Junction,12:27,12:28
+2,Direct to Westport,ballina_railcar-10,railcar,4,Manulla Junction,12:28,12:28
+2,Direct to Westport,ballina_railcar-10,railcar,5,Foxford,12:42,12:42
+2,Direct to Westport,ballina_railcar-10,railcar,6,Ballina,12:55,
+2,Direct to Westport,ballina_railcar-11,railcar,1,Ballina,,13:01
+2,Direct to Westport,ballina_railcar-11,railcar,2,Foxford,13:12,13:12
+2,Direct to Westport,ballina_railcar-11,railcar,3,Manulla Junction,13:28,
+2,Direct to Westport,1_312_0_80_23112023,main,1,Westport,,13:10
+2,Direct to Westport,1_312_0_80_23112023,main,2,Castlebar,13:23,13:23
+2,Direct to Westport,1_312_0_80_23112023,main,3,Manulla Junction,13:29,13:30
+2,Direct to Westport,1_312_0_80_23112023,main,4,Claremorris,13:43,13:44
+2,Direct to Westport,1_312_0_80_23112023,main,5,Ballyhaunis,13:56,
+2,Direct to Westport,ballina_railcar-12,railcar,1,Manulla Junction,,13:43
+2,Direct to Westport,ballina_railcar-12,railcar,2,Manulla Junction,13:43,13:44
+2,Direct to Westport,ballina_railcar-12,railcar,3,Castlebar,13:50,13:51
+2,Direct to Westport,ballina_railcar-12,railcar,4,Westport,14:08,
+2,Direct to Westport,ballina_railcar-13,railcar,1,Westport,,14:13
+2,Direct to Westport,ballina_railcar-13,railcar,2,Castlebar,14:26,14:27
+2,Direct to Westport,ballina_railcar-13,railcar,3,Manulla Junction,14:33,14:34
+2,Direct to Westport,ballina_railcar-13,railcar,4,Manulla Junction,14:34,14:34
+2,Direct to Westport,ballina_railcar-13,railcar,5,Foxford,14:48,14:48
+2,Direct to Westport,ballina_railcar-13,railcar,6,Ballina,15:01,
+2,Direct to Westport,1_309_0_80_23112023,main,1,Ballyhaunis,,15:06
+2,Direct to Westport,1_309_0_80_23112023,main,2,Claremorris,15:21,15:21
+2,Direct to Westport,1_309_0_80_23112023,main,3,Manulla Junction,15:34,15:35
+2,Direct to Westport,1_309_0_80_23112023,main,4,Castlebar,15:41,15:41
+2,Direct to Westport,1_309_0_80_23112023,main,5,Westport,15:58,
+2,Direct to Westport,ballina_railcar-14,railcar,1,Ballina,,15:06
+2,Direct to Westport,ballina_railcar-14,railcar,2,Foxford,15:17,15:17
+2,Direct to Westport,ballina_railcar-14,railcar,3,Manulla Junction,15:33,
+2,Direct to Westport,ballina_railcar-15,railcar,1,Manulla Junction,,15:38
+2,Direct to Westport,ballina_railcar-15,railcar,2,Foxford,15:52,15:52
+2,Direct to Westport,ballina_railcar-15,railcar,3,Ballina,16:05,
+2,Direct to Westport,ballina_railcar-16,railcar,1,Ballina,,17:02
+2,Direct to Westport,ballina_railcar-16,railcar,2,Foxford,17:13,17:13
+2,Direct to Westport,ballina_railcar-16,railcar,3,Manulla Junction,17:29,
+2,Direct to Westport,1_311_0_80_23112023,main,1,Ballyhaunis,,17:03
+2,Direct to Westport,1_311_0_80_23112023,main,2,Claremorris,17:18,17:19
+2,Direct to Westport,1_311_0_80_23112023,main,3,Manulla Junction,17:32,17:33
+2,Direct to Westport,1_311_0_80_23112023,main,4,Castlebar,17:39,17:39
+2,Direct to Westport,1_311_0_80_23112023,main,5,Westport,17:56,
+2,Direct to Westport,ballina_railcar-17,railcar,1,Manulla Junction,,17:34
+2,Direct to Westport,ballina_railcar-17,railcar,2,Foxford,17:48,17:48
+2,Direct to Westport,ballina_railcar-17,railcar,3,Ballina,18:01,
+2,Direct to Westport,ballina_railcar-18,railcar,1,Ballina,,18:10
+2,Direct to Westport,ballina_railcar-18,railcar,2,Foxford,18:21,18:21
+2,Direct to Westport,ballina_railcar-18,railcar,3,Manulla Junction,18:37,
+2,Direct to Westport,1_314_0_80_23112023,main,1,Westport,,18:20
+2,Direct to Westport,1_314_0_80_23112023,main,2,Castlebar,18:33,18:33
+2,Direct to Westport,1_314_0_80_23112023,main,3,Manulla Junction,18:39,18:39
+2,Direct to Westport,1_314_0_80_23112023,main,4,Claremorris,18:52,18:53
+2,Direct to Westport,1_314_0_80_23112023,main,5,Ballyhaunis,19:05,
+2,Direct to Westport,ballina_railcar-19,railcar,1,Manulla Junction,,18:44
+2,Direct to Westport,ballina_railcar-19,railcar,2,Foxford,18:58,18:58
+2,Direct to Westport,ballina_railcar-19,railcar,3,Ballina,19:11,
+2,Direct to Westport,ballina_railcar-20,railcar,1,Ballina,,19:27
+2,Direct to Westport,ballina_railcar-20,railcar,2,Foxford,19:38,19:38
+2,Direct to Westport,ballina_railcar-20,railcar,3,Manulla Junction,19:54,19:54
+2,Direct to Westport,ballina_railcar-20,railcar,4,Manulla Junction,19:54,19:55
+2,Direct to Westport,ballina_railcar-20,railcar,5,Castlebar,20:01,20:02
+2,Direct to Westport,ballina_railcar-20,railcar,6,Westport,20:19,
+2,Direct to Westport,ballina_railcar-21,railcar,1,Westport,,20:26
+2,Direct to Westport,ballina_railcar-21,railcar,2,Castlebar,20:39,20:40
+2,Direct to Westport,ballina_railcar-21,railcar,3,Manulla Junction,20:46,20:47
+2,Direct to Westport,ballina_railcar-21,railcar,4,Manulla Junction,20:47,
+2,Direct to Westport,1_313_0_80_23112023,main,1,Ballyhaunis,,20:33
+2,Direct to Westport,1_313_0_80_23112023,main,2,Claremorris,20:48,20:49
+2,Direct to Westport,1_313_0_80_23112023,main,3,Manulla Junction,21:02,21:03
+2,Direct to Westport,1_313_0_80_23112023,main,4,Castlebar,21:09,21:09
+2,Direct to Westport,1_313_0_80_23112023,main,5,Westport,21:26,
+2,Direct to Westport,ballina_railcar-22,railcar,1,Manulla Junction,,21:04
+2,Direct to Westport,ballina_railcar-22,railcar,2,Foxford,21:18,21:18
+2,Direct to Westport,ballina_railcar-22,railcar,3,Ballina,21:31,
+2,Direct to Westport,ballina_railcar-23,railcar,1,Ballina,,21:59
+2,Direct to Westport,ballina_railcar-23,railcar,2,Foxford,22:10,22:10
+2,Direct to Westport,ballina_railcar-23,railcar,3,Manulla Junction,22:26,22:26
+2,Direct to Westport,ballina_railcar-23,railcar,4,Manulla Junction,22:26,22:27
+2,Direct to Westport,ballina_railcar-23,railcar,5,Castlebar,22:33,22:34
+2,Direct to Westport,ballina_railcar-23,railcar,6,Westport,22:51,
+2,Direct to Westport,ballina_railcar-24,railcar,1,Westport,,22:58
+2,Direct to Westport,ballina_railcar-24,railcar,2,Castlebar,23:11,23:12
+2,Direct to Westport,ballina_railcar-24,railcar,3,Manulla Junction,23:18,23:19
+2,Direct to Westport,ballina_railcar-24,railcar,4,Manulla Junction,23:19,23:19
+2,Direct to Westport,ballina_railcar-24,railcar,5,Foxford,23:33,23:33
+2,Direct to Westport,ballina_railcar-24,railcar,6,Ballina,23:46,

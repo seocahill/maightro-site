@@ -1,8 +1,9 @@
 <% wrap_layout :layout do %>
   <%= partial "partials/page_hero" %>
-  <article class="wrap py-10 sm:py-12">
-    <div class="mx-auto max-w-3xl longform">
+  <div class="wrap grid gap-10 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16">
+    <%= partial "partials/doc_aside" %>
+    <article class="longform min-w-0 max-w-3xl lg:order-1">
       <%= yield %>
-    </div>
-  </article>
+    </article>
+  </div>
 <% end %>
