@@ -1,0 +1,59 @@
+---
+title: Timetable data
+kicker: Open data
+description: Every timetable on this site, today's and each Maytró option, to download as CSV or JSON. The data is rebuilt every Monday from Irish Rail's latest published timetable.
+---
+<% require "json"; require "time" %>
+<% tt = JSON.parse(File.read(File.expand_path("source/data/timetables.json"))) %>
+<% fmt = ->(d) { Date.parse(d).strftime("%-d %B %Y") } %>
+<%= partial "partials/page_hero" %>
+
+<div class="wrap grid gap-10 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16">
+  <%= partial "partials/doc_aside" %>
+  <article class="longform min-w-0 max-w-3xl lg:order-1">
+    <h2 id="current">This week's data</h2>
+    <p>Built from Irish Rail's published timetable feed <code><%= tt["gtfs"] %></code>, for trains running on <%= Date.parse(tt["date"]).strftime("%A %-d %B %Y") %>. Exported <%= fmt.(tt["generated"]) %>.</p>
+    <div class="not-prose overflow-x-auto">
+      <table class="tbl">
+        <thead><tr><th>Option</th><th class="num">Trains</th><th class="num">Railcar hours a day</th><th class="num">Main line trains moved</th><th>Download</th></tr></thead>
+        <tbody>
+          <% tt["options"].each do |o| %>
+            <tr>
+              <td><strong><%= o["label"] %></strong><% unless o["key"] == "today" %> <span class="text-mute">(option <%= o["key"] %>)</span><% end %></td>
+              <td class="num"><%= o["trains"].size %></td>
+              <td class="num"><%= (o["railcar_minutes"] / 60.0).round(1) %></td>
+              <td class="num"><%= (o["moved"] || []).size %></td>
+              <td><a class="lnk" href="/data/csv/<%= o["key"] %>.csv" download>CSV</a></td>
+            </tr>
+          <% end %>
+          <tr>
+            <td><strong>Everything</strong></td><td></td><td></td><td></td>
+            <td class="whitespace-nowrap"><a class="lnk" href="/data/csv/all.csv" download>CSV</a> · <a class="lnk" href="/data/timetables.json" download>JSON</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>"Today" is Irish Rail's published timetable for the Mayo lines. Each option is a timetable the Maytró model found that keeps every Dublin connection Irish Rail guarantees today, under the single-track rules. They are proposals, not a real service.</p>
+
+    <h2 id="columns">What's in the CSV files</h2>
+    <p>One row per train per station, in order of each train's first departure.</p>
+    <table>
+      <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><code>option</code>, <code>option_name</code></td><td>Which timetable the row belongs to, such as <code>today</code> or <code>1a</code>.</td></tr>
+        <tr><td><code>train</code></td><td>The train's id. Main line trains keep their Irish Rail trip id. Railcar trips are numbered.</td></tr>
+        <tr><td><code>kind</code></td><td><code>main</code> for Dublin–Westport trains, <code>railcar</code> for the Ballina railcar and any second railcar.</td></tr>
+        <tr><td><code>stop</code></td><td>The stop's number along the trip, from 1.</td></tr>
+        <tr><td><code>station</code></td><td>The station's name.</td></tr>
+        <tr><td><code>arrive</code>, <code>depart</code></td><td>Times as HH:MM. Empty at the first and last stop.</td></tr>
+      </tbody>
+    </table>
+    <p>The JSON file holds the same timetables, plus each option's description and the main line trains it moves, with times in minutes after midnight.</p>
+
+    <h2 id="refresh">How it's kept up to date</h2>
+    <p>Every Monday a <a href="https://github.com/seocahill/maightro-site/blob/main/.github/workflows/timetables.yml">GitHub workflow</a> downloads Irish Rail's latest timetable feed, runs the <a href="https://github.com/seocahill/maightro">Maytró model</a> for each option, and publishes the result here when anything has changed. <a href="/articles/how-it-works.html">How the timetables are made</a> explains the model.</p>
+
+    <h2 id="source">Source</h2>
+    <p>Today's timetable comes from the General Transit Feed Specification (GTFS) data that the National Transport Authority publishes through <a href="https://www.transportforireland.ie/transitData/PT_Data.html">Transport for Ireland</a>. The Maytró options are derived from it. If you reuse the data, please credit Transport for Ireland for the timetable and Maytró for the options.</p>
+  </article>
+</div>

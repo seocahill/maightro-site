@@ -1,9 +1,9 @@
 ---
 
-title: 2023-draft-timetable
+title: "2023 draft timetable submission"
 date: 2023-09-27 10:49 UTC
 tags:
-
+kicker: "Earlier work · 2023"
 ---
 
 

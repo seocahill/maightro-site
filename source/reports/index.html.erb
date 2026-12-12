@@ -1,0 +1,23 @@
+---
+title: Reports
+kicker: Reports
+description: Every figure comes from Irish Rail's published timetable run through the open-source Maytró model, or from the published sources each report lists. Read them here or download a PDF to share.
+---
+<%= partial "partials/page_hero" %>
+<div class="wrap grid gap-10 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-16">
+  <div class="max-w-3xl">
+    <h2 class="h-sect">Current</h2>
+    <%= partial "partials/report_list" %>
+    <h2 class="h-sect mt-12">Earlier work</h2>
+    <ul class="mt-2 divide-y divide-rule border-y border-rule">
+      <li class="py-4"><a class="text-lg font-bold text-accent hover:underline" href="/articles/2023-draft-timetable.html">2023 draft timetable submission</a><p class="mt-1 text-mute">The first Maytró timetable, submitted to the 2023 consultation.</p></li>
+      <li class="py-4"><a class="text-lg font-bold text-accent hover:underline" href="/articles/history.html">From Mayolink to Maytró</a><p class="mt-1 text-mute">How the idea of a local Mayo rail service started, and what happened to it.</p></li>
+    </ul>
+  </div>
+  <aside class="space-y-3 lg:pt-1">
+    <h2 class="text-lg font-bold">The data behind them</h2>
+    <p class="text-mute">The timetables in these reports are open data, refreshed every week from Irish Rail's feed.</p>
+    <p><a class="lnk font-semibold" href="/data.html">Download the timetable data</a></p>
+    <p><a class="lnk font-semibold" href="/articles/how-it-works.html">How the timetables are made</a></p>
+  </aside>
+</div>

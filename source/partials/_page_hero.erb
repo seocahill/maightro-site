@@ -1,0 +1,7 @@
+<section class="print-plain border-b border-rule bg-field">
+  <div class="wrap py-8 sm:py-10">
+    <p class="kicker"><%= current_page.data.kicker || "Maytró" %></p>
+    <h1 class="h-page mt-2 max-w-4xl"><%= current_page.data.title %></h1>
+    <% if current_page.data.description %><p class="mt-3 max-w-3xl text-lg text-mute"><%= current_page.data.description %></p><% end %>
+  </div>
+</section>

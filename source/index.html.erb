@@ -1,126 +1,101 @@
 ---
-title: Maightro
+title: Journeys
 ---
+<section class="border-b border-rule bg-field">
+  <div class="wrap py-8 sm:py-10">
+    <h1 class="h-page max-w-3xl">Trains between Mayo's towns, today and with a better timetable</h1>
+    <p class="mt-3 max-w-3xl text-lg text-mute">Pick a journey to compare Irish Rail's current timetable with what the same railcar, crew and track could run if the Ballina train were re-timed.</p>
 
-<div class="bg-white">
-  <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-    <!-- Hero section -->
-    <div class="text-center mb-8">
-      <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-        Plan Your Journey
-      </h1>
-      <p class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
-        Explore how Mayo's rail service could work with different timetable options.
-      </p>
-    </div>
-
-    <!-- Map visualization - near top -->
-    <div class="mb-8 flex justify-center">
-      <div class="max-w-3xl w-full">
-        <img src="images/map.svg" alt="Mayo rail network map" class="w-full h-auto rounded-lg shadow-md">
+    <form id="planner" class="box mt-6 p-4 sm:p-5" onsubmit="return false">
+      <div class="grid items-end gap-3 md:grid-cols-[1fr_auto_1fr] lg:grid-cols-[1fr_auto_1fr_1.15fr] lg:gap-4">
+        <div>
+          <label for="from" class="field-label">From</label>
+          <select id="from" class="field-select"></select>
+        </div>
+        <button type="button" id="swap" class="btn-line h-12 w-full md:w-12 md:px-0" title="Swap towns" aria-label="Swap towns">
+          <svg class="h-5 w-5 md:rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>
+          <span class="md:hidden">Swap</span>
+        </button>
+        <div>
+          <label for="to" class="field-label">To</label>
+          <select id="to" class="field-select"></select>
+        </div>
+        <div class="md:col-span-3 lg:col-span-1">
+          <label for="option" class="field-label">Compare today with</label>
+          <select id="option" class="field-select"></select>
+        </div>
       </div>
+      <p id="option-desc" class="mt-3 text-[15px] text-mute"></p>
+    </form>
+  </div>
+</section>
+
+<section class="wrap py-8 sm:py-10" aria-live="polite">
+  <h2 id="route" class="h-sect"></h2>
+  <p id="headline" class="mt-2 max-w-3xl text-lg"></p>
+
+  <div class="mt-6 grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+    <div class="min-w-0">
+      <div class="flex border-b border-rule md:hidden" role="tablist" aria-label="Timetable">
+        <button type="button" role="tab" id="tab-today" class="-mb-px flex-1 border-b-4 px-3 py-3 font-semibold">Today</button>
+        <button type="button" role="tab" id="tab-option" class="-mb-px flex-1 border-b-4 px-3 py-3 font-semibold">With Maytró</button>
+      </div>
+      <div class="grid gap-8 md:grid-cols-2">
+        <div id="col-today" class="min-w-0">
+          <h3 class="hidden text-lg font-bold md:block">Today</h3>
+          <p id="note-today" class="mt-3 text-sm text-mute md:mt-0.5"></p>
+          <table class="tbl mt-2"><thead><tr><th>Depart</th><th>Arrive</th><th>Journey</th></tr></thead><tbody id="list-today"></tbody></table>
+        </div>
+        <div id="col-option" class="min-w-0">
+          <h3 class="hidden text-lg font-bold md:block" id="title-option">With Maytró</h3>
+          <p id="note-option" class="mt-3 text-sm text-mute md:mt-0.5"></p>
+          <table class="tbl mt-2"><thead><tr><th>Depart</th><th>Arrive</th><th>Journey</th></tr></thead><tbody id="list-option"></tbody></table>
+        </div>
+      </div>
+      <div id="moved" class="mt-8"></div>
     </div>
 
-    <!-- Landing page form - simplified -->
-    <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8 max-w-3xl mx-auto">
-      <form method="GET" action="//<%= ENV.fetch('API_DOMAIN', 'localhost:9292') %>/timetable">
-        
-        <!-- Travel Details -->
-        <div class="mb-6">
-          <h2 class="text-lg font-semibold text-gray-900 mb-4">Travel Details</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div>
-              <label class="block text-sm font-medium text-gray-700 mb-2">Date</label>
-              <input type="date" id="date" name="date" 
-                     class="w-full rounded-md border-gray-300 shadow-sm focus:border-green-500 focus:ring-green-500">
-            </div>
-            <div>
-              <label class="block text-sm font-medium text-gray-700 mb-2">From</label>
-              <select id="from" name="from" class="w-full rounded-md border-gray-300 shadow-sm focus:border-green-500 focus:ring-green-500">
-                <option value="Ballina" selected>Ballina</option>
-                <option value="Foxford">Foxford</option>
-                <option value="Castlebar">Castlebar</option>
-                <option value="Westport">Westport</option>
-                <option value="Claremorris">Claremorris</option>
-                <option value="Ballyhaunis">Ballyhaunis</option>
-              </select>
-            </div>
-            <div>
-              <label class="block text-sm font-medium text-gray-700 mb-2">To</label>
-              <select id="to" name="to" class="w-full rounded-md border-gray-300 shadow-sm focus:border-green-500 focus:ring-green-500">
-                <option value="Ballina">Ballina</option>
-                <option value="Foxford">Foxford</option>
-                <option value="Castlebar">Castlebar</option>
-                <option value="Westport" selected>Westport</option>
-                <option value="Claremorris">Claremorris</option>
-                <option value="Ballyhaunis">Ballyhaunis</option>
-              </select>
-            </div>
-          </div>
-        </div>
+    <aside class="space-y-8">
+      <div>
+        <h3 class="text-lg font-bold">At a glance</h3>
+        <table class="tbl mt-2"><thead><tr><th></th><th class="num">Today</th><th class="num">Maytró</th></tr></thead><tbody id="summary"></tbody></table>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold">Hours with a train</h3>
+        <p class="text-sm text-mute">Departures each hour, 06:00 to 22:00</p>
+        <div id="hours" class="mt-3 space-y-2"></div>
+      </div>
+      <figure>
+        <%= partial "partials/network", locals: { key: false } %>
+        <figcaption class="mt-1 text-sm text-mute">The towns you pick are marked in red.</figcaption>
+      </figure>
+    </aside>
+  </div>
 
-        <!-- Timetable Options -->
-        <div class="mb-6">
-          <h2 class="text-lg font-semibold text-gray-900 mb-3">
-            Timetable Options
-            <span class="text-sm font-normal text-gray-500 ml-2">(Policy Suggestions)</span>
-          </h2>
-          <p class="text-sm text-gray-600 mb-4">
-            Choose a scenario to see how the service could be improved.
-            <a href="articles/about.html" class="text-green-600 hover:underline">Learn more</a>
-          </p>
-          
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            <label class="relative cursor-pointer">
-              <input type="radio" name="scenario" value="Option1" checked class="peer sr-only">
-              <div class="rounded-lg border-2 p-3 transition-all peer-checked:border-green-600 peer-checked:bg-green-50 hover:border-green-400">
-                <h3 class="font-semibold text-gray-900 text-sm">Current Service</h3>
-                <p class="text-xs text-gray-600 mt-1">Real timetable as it exists today</p>
-              </div>
-            </label>
+  <p id="data-note" class="mt-10 max-w-3xl border-t border-rule pt-4 text-sm text-mute"></p>
+</section>
 
-            <label class="relative cursor-pointer">
-              <input type="radio" name="scenario" value="Option1a" class="peer sr-only">
-              <div class="rounded-lg border-2 p-3 transition-all peer-checked:border-green-600 peer-checked:bg-green-50 hover:border-green-400">
-                <h3 class="font-semibold text-gray-900 text-sm">Improved</h3>
-                <p class="text-xs text-gray-600 mt-1">Current + Better connections</p>
-              </div>
-            </label>
-
-            <label class="relative cursor-pointer">
-              <input type="radio" name="scenario" value="Option2" class="peer sr-only">
-              <div class="rounded-lg border-2 p-3 transition-all peer-checked:border-green-600 peer-checked:bg-green-50 hover:border-green-400">
-                <h3 class="font-semibold text-gray-900 text-sm">Direct</h3>
-                <p class="text-xs text-gray-600 mt-1">No changes needed, direct trains</p>
-              </div>
-            </label>
-
-            <label class="relative cursor-pointer">
-              <input type="radio" name="scenario" value="Option3" class="peer sr-only">
-              <div class="rounded-lg border-2 p-3 transition-all peer-checked:border-green-600 peer-checked:bg-green-50 hover:border-green-400">
-                <h3 class="font-semibold text-gray-900 text-sm">Claremorris</h3>
-                <p class="text-xs text-gray-600 mt-1">Adds Claremorris line</p>
-              </div>
-            </label>
-
-            <label class="relative cursor-pointer">
-              <input type="radio" name="scenario" value="Option3b" class="peer sr-only">
-              <div class="rounded-lg border-2 p-3 transition-all peer-checked:border-green-600 peer-checked:bg-green-50 hover:border-green-400">
-                <h3 class="font-semibold text-gray-900 text-sm">Ballyhaunis</h3>
-                <p class="text-xs text-gray-600 mt-1">Extended to Ballyhaunis</p>
-              </div>
-            </label>
-          </div>
-        </div>
-
-        <!-- Submit button -->
-        <div class="flex justify-center">
-          <button type="submit" 
-                  class="px-8 py-3 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition-colors">
-            View Timetable
-          </button>
-        </div>
-      </form>
+<section class="-mb-16 border-t border-rule bg-field">
+  <div class="wrap grid gap-10 py-10 lg:grid-cols-3">
+    <div>
+      <h2 class="h-sect">Why this matters</h2>
+      <p class="mt-3 text-mute">Five of Mayo's six biggest towns sit on one railway, but its trains are timed around Dublin. Today the first train from Castlebar or Dublin reaches Ballina at 09:07. Re-timing the Ballina railcar would connect every Dublin–Westport train at Manulla with Ballina, both ways, with no new trains or track.</p>
+      <p class="mt-4"><a class="lnk font-semibold" href="/case.html">Read the case for Maytró</a></p>
+    </div>
+    <div>
+      <h2 class="h-sect">Reports</h2>
+      <%= partial "partials/report_list", locals: { compact: true } %>
+      <p class="mt-4"><a class="lnk font-semibold" href="/reports/">All reports</a></p>
+    </div>
+    <div>
+      <h2 class="h-sect">Open data</h2>
+      <p class="mt-3 text-mute">Every timetable on this page comes from Irish Rail's published GTFS feed and an open-source scheduling model. Download the timetables, check the model's code, or run it yourself.</p>
+      <ul class="mt-4 space-y-2">
+        <li><a class="lnk font-semibold" href="/data.html">Download the timetable data</a></li>
+        <li><a class="lnk font-semibold" href="/articles/how-it-works.html">How the timetables are made</a></li>
+      </ul>
     </div>
   </div>
-</div>
+</section>
+
+<script src="/javascripts/planner.js" defer></script>

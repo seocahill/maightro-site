@@ -1,35 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!-- Use the title from a page's frontmatter if it has one -->
-    <title><%= current_page.data.title || "Maytró" %></title>
-    <%= stylesheet_link_tag "site" %>
-    <%= javascript_include_tag "site" %>
-    <script src="https://unpkg.com/htmx.org@1.8.4"></script>
-  </head>
-  <body class="pt-20">
-    <header class="fixed top-0 left-0 w-full bg-green-500 py-4 z-10">
-      <div class="container mx-auto flex justify-between items-center px-4">
-        <a href="/" class="text-white font-bold text-xl">Maytró</a>
-        <nav>
-          <ul class="flex space-x-4">
-            <li><a href="/articles/about.html" class="text-white hover:text-gray-300">About</a></li>
-            <li><a href="/articles/history.html" class="text-white hover:text-gray-300">History</a></li>
-            <li><a href="/articles/analysis.html" class="text-white hover:text-gray-300">Analysis</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <main class="container mx-auto px-4">
-      <div class="mx-auto max-w-7xl py-8 sm:px-6 lg:flex lg:items-center lg:justify-center lg:py-16 lg:px-8">
-        <div class="prose lg:prose-xl">
-          <%= yield %>
-        </div>
-      </div>
-    </main>
-  </body>
-</html>
+<% wrap_layout :layout do %>
+  <%= partial "partials/page_hero" %>
+  <div class="wrap grid gap-10 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16">
+    <%= partial "partials/doc_aside" %>
+    <article class="longform min-w-0 max-w-3xl lg:order-1">
+      <%= yield %>
+    </article>
+  </div>
+<% end %>

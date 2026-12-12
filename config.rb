@@ -47,7 +47,7 @@ page '/*.txt', layout: false
 #   activate :minify_javascript
 # end
 set :markdown_engine, :redcarpet
-set :markdown, :fenced_code_blocks => true, :smartypants => true, :tables => true
+set :markdown, :fenced_code_blocks => true, :smartypants => true, :tables => true, :with_toc_data => true
 
 activate :external_pipeline,
   name: :tailwind,
