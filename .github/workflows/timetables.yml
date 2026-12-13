@@ -11,7 +11,7 @@ on:
         description: "Branch or tag of seocahill/maightro to run the engine from"
         default: "main"
       date:
-        description: "Service date to model (YYYY-MM-DD). Blank uses the engine's default."
+        description: "Service date to model (YYYY-MM-DD). Blank uses the next Thursday in the feed."
         default: ""
   # One-off: rebuild the data on this pull request's branch from the current feed.
   # Remove once the engine (maightro PR 23) is merged to main.
@@ -42,7 +42,7 @@ jobs:
       - name: Export timetables
         working-directory: maightro/engine
         env:
-          DATE: ${{ inputs.date || (github.event_name == 'push' && '2026-12-10') || '' }}
+          DATE: ${{ inputs.date || '' }}
         run: |
           PYTHONPATH=. python "$GITHUB_WORKSPACE/scripts/export_timetables.py" --out "$GITHUB_WORKSPACE/source/data/timetables.json" --time-limit 120 ${DATE:+--date "$DATE"}
           python -c "import json; d = json.load(open('$GITHUB_WORKSPACE/source/data/timetables.json')); print('EXPORTED', d['gtfs'], d['date'], [o.get('id', o.get('name')) for o in d['options']])"
