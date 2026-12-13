@@ -6,11 +6,10 @@ description: Every timetable on this site, today's and each Maytró option, to d
 <% require "json"; require "time" %>
 <% tt = JSON.parse(File.read(File.expand_path("source/data/timetables.json"))) %>
 <% fmt = ->(d) { Date.parse(d).strftime("%-d %B %Y") } %>
+<div class="wrap">
 <%= partial "partials/page_hero" %>
-
-<div class="wrap grid gap-10 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16">
-  <%= partial "partials/doc_aside" %>
-  <article class="longform min-w-0 max-w-3xl lg:order-1">
+<div class="mt-6 grid gap-10 lg:grid-cols-[minmax(0,680px)_minmax(0,260px)] lg:gap-16">
+  <article class="longform no-drop min-w-0">
     <h2 id="current">This week's data</h2>
     <p>Built from Irish Rail's published timetable feed <code><%= tt["gtfs"] %></code>, for trains running on <%= Date.parse(tt["date"]).strftime("%A %-d %B %Y") %>. Exported <%= fmt.(tt["generated"]) %>.</p>
     <div class="not-prose overflow-x-auto">
@@ -56,4 +55,6 @@ description: Every timetable on this site, today's and each Maytró option, to d
     <h2 id="source">Source</h2>
     <p>Today's timetable comes from the General Transit Feed Specification (GTFS) data that the National Transport Authority publishes through <a href="https://www.transportforireland.ie/transitData/PT_Data.html">Transport for Ireland</a>. The Maytró options are derived from it. If you reuse the data, please credit Transport for Ireland for the timetable and Maytró for the options.</p>
   </article>
+  <%= partial "partials/doc_aside" %>
+</div>
 </div>

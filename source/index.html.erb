@@ -1,101 +1,69 @@
 ---
 title: Journeys
 ---
-<section class="border-b border-rule bg-field">
-  <div class="wrap py-8 sm:py-10">
-    <h1 class="h-page max-w-3xl">Trains between Mayo's towns, today and with a better timetable</h1>
-    <p class="mt-3 max-w-3xl text-lg text-mute">Pick a journey to compare Irish Rail's current timetable with what the same railcar, crew and track could run if the Ballina train were re-timed.</p>
+<div class="wrap">
+  <section class="grid items-end gap-6 pb-2 pt-8 sm:pt-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-14">
+    <h1 class="h-hero">Mayo's trains are timed for Dublin. Re-timing one railcar would make them work for Mayo.</h1>
+    <div>
+      <p class="text-lg text-mute">Today a trip from Ballina to Castlebar has a usable train in only a few hours of the day. With the same railcar, crew and track, every Dublin–Westport train at Manulla could connect with Ballina, both ways.</p>
+      <p class="mt-3 text-sm text-mute">An independent proposal · Timetables from Irish Rail's published data</p>
+    </div>
+  </section>
 
-    <form id="planner" class="box mt-6 p-4 sm:p-5" onsubmit="return false">
-      <div class="grid items-end gap-3 md:grid-cols-[1fr_auto_1fr] lg:grid-cols-[1fr_auto_1fr_1.15fr] lg:gap-4">
-        <div>
-          <label for="from" class="field-label">From</label>
-          <select id="from" class="field-select"></select>
-        </div>
-        <button type="button" id="swap" class="btn-line h-12 w-full md:w-12 md:px-0" title="Swap towns" aria-label="Swap towns">
-          <svg class="h-5 w-5 md:rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>
-          <span class="md:hidden">Swap</span>
-        </button>
-        <div>
-          <label for="to" class="field-label">To</label>
-          <select id="to" class="field-select"></select>
-        </div>
-        <div class="md:col-span-3 lg:col-span-1">
-          <label for="option" class="field-label">Compare today with</label>
-          <select id="option" class="field-select"></select>
-        </div>
+  <figure class="mt-7">
+    <div class="grid gap-8 md:grid-cols-2">
+      <div>
+        <h2 class="flex justify-between font-sans text-[15px] font-semibold">Today <span id="paths-today" class="font-medium text-mute"></span></h2>
+        <svg id="marey-today" class="chart mt-1.5 block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of today's trains between Ballina and Westport"></svg>
       </div>
+      <div>
+        <h2 class="flex justify-between font-sans text-[15px] font-semibold">With Maytró <span id="paths-option" class="font-medium text-mute"></span></h2>
+        <svg id="marey-option" class="chart mt-1.5 block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of the Maytró timetable between Ballina and Westport"></svg>
+      </div>
+    </div>
+    <figcaption class="mt-2 max-w-[70ch] text-sm text-mute">Every train between Ballina and Westport across one weekday. Each line is a train: lines meeting at Manulla are connections. <span class="text-green">Green</span> is the Ballina railcar, <span class="text-blue">blue</span> the Dublin–Westport trains, and <span class="text-accent">red</span> marks new railcar trips.</figcaption>
+  </figure>
+
+  <div id="figs" class="figs mt-7"></div>
+
+  <section id="planner" class="mt-12 grid gap-10 lg:grid-cols-[320px_minmax(0,1fr)]">
+    <div>
+      <h2 class="h-sect">Try your journey</h2>
+      <p class="mt-2 text-mute">Compare today's trains with each Maytró option.</p>
+      <form class="mt-4 grid gap-3" onsubmit="return false">
+        <div><label for="from" class="label mb-1 block">From</label><select id="from" class="sel"></select></div>
+        <div><label for="to" class="label mb-1 block">To</label><select id="to" class="sel"></select></div>
+        <button type="button" id="swap" class="btn-line w-full">Swap towns</button>
+        <div><label for="option" class="label mb-1 block">Option</label><select id="option" class="sel"></select></div>
+      </form>
       <p id="option-desc" class="mt-3 text-[15px] text-mute"></p>
-    </form>
-  </div>
-</section>
-
-<section class="wrap py-8 sm:py-10" aria-live="polite">
-  <h2 id="route" class="h-sect"></h2>
-  <p id="headline" class="mt-2 max-w-3xl text-lg"></p>
-
-  <div class="mt-6 grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_320px]">
-    <div class="min-w-0">
-      <div class="flex border-b border-rule md:hidden" role="tablist" aria-label="Timetable">
-        <button type="button" role="tab" id="tab-today" class="-mb-px flex-1 border-b-4 px-3 py-3 font-semibold">Today</button>
-        <button type="button" role="tab" id="tab-option" class="-mb-px flex-1 border-b-4 px-3 py-3 font-semibold">With Maytró</button>
-      </div>
-      <div class="grid gap-8 md:grid-cols-2">
-        <div id="col-today" class="min-w-0">
-          <h3 class="hidden text-lg font-bold md:block">Today</h3>
-          <p id="note-today" class="mt-3 text-sm text-mute md:mt-0.5"></p>
-          <table class="tbl mt-2"><thead><tr><th>Depart</th><th>Arrive</th><th>Journey</th></tr></thead><tbody id="list-today"></tbody></table>
+    </div>
+    <div aria-live="polite">
+      <h3 id="route" class="font-serif text-2xl font-medium"></h3>
+      <p id="headline" class="mt-1 text-mute"></p>
+      <div class="mt-5 grid gap-8 md:grid-cols-2">
+        <div class="min-w-0">
+          <h4 class="border-b border-fg pb-2 text-[15px] font-semibold">Today <span id="note-today" class="font-normal text-mute"></span></h4>
+          <ol id="list-today"></ol>
         </div>
-        <div id="col-option" class="min-w-0">
-          <h3 class="hidden text-lg font-bold md:block" id="title-option">With Maytró</h3>
-          <p id="note-option" class="mt-3 text-sm text-mute md:mt-0.5"></p>
-          <table class="tbl mt-2"><thead><tr><th>Depart</th><th>Arrive</th><th>Journey</th></tr></thead><tbody id="list-option"></tbody></table>
+        <div class="min-w-0">
+          <h4 class="border-b border-fg pb-2 text-[15px] font-semibold"><span id="title-option">With Maytró</span> <span id="note-option" class="font-normal text-mute"></span></h4>
+          <ol id="list-option"></ol>
         </div>
       </div>
-      <div id="moved" class="mt-8"></div>
+      <div id="moved" class="mt-6"></div>
+      <p class="mt-4 text-[15px]"><a class="lnk" id="tt-link" href="/timetable.html">See every train in the full timetable</a></p>
     </div>
+  </section>
 
-    <aside class="space-y-8">
-      <div>
-        <h3 class="text-lg font-bold">At a glance</h3>
-        <table class="tbl mt-2"><thead><tr><th></th><th class="num">Today</th><th class="num">Maytró</th></tr></thead><tbody id="summary"></tbody></table>
-      </div>
-      <div>
-        <h3 class="text-lg font-bold">Hours with a train</h3>
-        <p class="text-sm text-mute">Departures each hour, 06:00 to 22:00</p>
-        <div id="hours" class="mt-3 space-y-2"></div>
-      </div>
-      <figure>
-        <%= partial "partials/network", locals: { key: false } %>
-        <figcaption class="mt-1 text-sm text-mute">The towns you pick are marked in red.</figcaption>
-      </figure>
-    </aside>
-  </div>
+  <p id="data-note" class="mt-10 max-w-3xl text-sm text-mute"></p>
 
-  <p id="data-note" class="mt-10 max-w-3xl border-t border-rule pt-4 text-sm text-mute"></p>
-</section>
+  <section class="mt-12 grid gap-8 border-t border-fg pt-6 md:grid-cols-3">
+    <a href="/reports/appraisal.html" class="group block no-underline"><span class="kick">Appraisal · Draft</span><h3 class="mt-1.5 text-2xl leading-tight group-hover:underline">Ballina–Westport rail connections: screening appraisal</h3><p class="mt-1.5 text-[15px] text-mute">Options, running costs, demand and the risks Irish Rail must check.</p></a>
+    <a href="/reports/minister-summary.html" class="group block no-underline"><span class="kick">Summary</span><h3 class="mt-1.5 text-2xl leading-tight group-hover:underline">A no-cost timetable fix, for the Minister</h3><p class="mt-1.5 text-[15px] text-mute">The problem, the re-timed railcar and what we're asking.</p></a>
+    <a href="/data.html" class="group block no-underline"><span class="kick">Data</span><h3 class="mt-1.5 text-2xl leading-tight group-hover:underline">Every timetable, as open data</h3><p class="mt-1.5 text-[15px] text-mute">CSV and JSON, rebuilt every week from Irish Rail's feed.</p></a>
+  </section>
+</div>
 
-<section class="-mb-16 border-t border-rule bg-field">
-  <div class="wrap grid gap-10 py-10 lg:grid-cols-3">
-    <div>
-      <h2 class="h-sect">Why this matters</h2>
-      <p class="mt-3 text-mute">Five of Mayo's six biggest towns sit on one railway, but its trains are timed around Dublin. Today the first train from Castlebar or Dublin reaches Ballina at 09:07. Re-timing the Ballina railcar would connect every Dublin–Westport train at Manulla with Ballina, both ways, with no new trains or track.</p>
-      <p class="mt-4"><a class="lnk font-semibold" href="/case.html">Read the case for Maytró</a></p>
-    </div>
-    <div>
-      <h2 class="h-sect">Reports</h2>
-      <%= partial "partials/report_list", locals: { compact: true } %>
-      <p class="mt-4"><a class="lnk font-semibold" href="/reports/">All reports</a></p>
-    </div>
-    <div>
-      <h2 class="h-sect">Open data</h2>
-      <p class="mt-3 text-mute">Every timetable on this page comes from Irish Rail's published GTFS feed and an open-source scheduling model. Download the timetables, check the model's code, or run it yourself.</p>
-      <ul class="mt-4 space-y-2">
-        <li><a class="lnk font-semibold" href="/data.html">Download the timetable data</a></li>
-        <li><a class="lnk font-semibold" href="/articles/how-it-works.html">How the timetables are made</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
+<script src="/javascripts/maytro.js" defer></script>
 <script src="/javascripts/planner.js" defer></script>

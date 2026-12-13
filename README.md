@@ -40,21 +40,24 @@ node scripts/make_pdfs.js
 
 ## Design
 
-A plain public-information site in Mayo green and red: a white header with the
-name "Maytró" and the subheading "Ballina · Castlebar · Westport railway" (no
-logo), a green navigation bar with a red marker on the current page, and a red
-stripe along the top. Timetables are real tables, long documents have a
-contents sidebar, and reports and data are listed like publications. Type is
-Public Sans (self-hosted, SIL Open Font License).
+Reads like a newspaper data story: white and ink, Spectral for headings and
+long reading, Inter for everything else (both self-hosted, SIL Open Font
+License), and Mayo red for emphasis and anything new. No logo: the name
+"Maytró" with the subheading "Ballina · Castlebar · Westport railway".
+
+The home page leads with the finding and two time-distance charts of every
+train between Ballina and Westport (today and Option 1a), then key figures and
+the journey planner. Reports and articles have a contents list and notes in
+the margin. `/timetable.html` shows every Ballina–Westport journey station by
+station.
 
 Colours are CSS variables in `source/stylesheets/site.css` (RGB triplets used
-by Tailwind as `bg`, `band`, `card`, `field`, `fg`, `mute`, `rule`, `accent`,
-`hoop`, `newbg`/`newfg`), with a `.dark` set. The page follows the system
-theme until someone uses the moon button, which is remembered in localStorage.
+by Tailwind as `bg`, `field`, `fg`, `mute`, `rule`, `accent`, `green`, `blue`,
+`today`), with a `.dark` set. The page follows the system theme until someone
+uses the moon button, which is remembered in localStorage.
 
-Every map uses the same schematic style through the `.schematic` classes:
-round stations, Nephin green, Covey red and Costello blue lines. The towns
-picked in the journey planner turn red. They recolour for dark mode on their own.
+Journey logic lives in `source/javascripts/maytro.js`, shared by the planner
+and the timetable page.
 
 ## Open data
 

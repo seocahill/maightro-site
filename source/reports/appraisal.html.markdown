@@ -4,6 +4,13 @@ layout: report_layout
 kicker: "Screening appraisal · 10 December 2026"
 status: Draft, demand estimates being updated
 pdf: /downloads/maytro-screening-appraisal.pdf
+notes:
+  - title: Running cost
+    text: "€0.6m to €2.9m a year, €2.1m central. Nothing up front."
+  - title: What this is
+    text: "Screening evidence for a timetable change, not a business case under the Transport Appraisal Framework."
+  - title: Source
+    text: "Timetables from an open scheduling model run on Irish Rail's published GTFS feed."
 description: Options, costs, demand and risks for improving rail journeys within Mayo, as a screening appraisal ahead of an Irish Rail timetable check.
 ---
 

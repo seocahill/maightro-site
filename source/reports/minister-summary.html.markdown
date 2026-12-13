@@ -3,6 +3,11 @@ title: "Ballina–Westport–Dublin connections: a no-cost timetable fix"
 layout: report_layout
 kicker: "Summary for the Minister and Irish Rail · 10 December 2026"
 pdf: /downloads/maytro-minister-summary.pdf
+notes:
+  - title: The ask
+    text: "Irish Rail to check the re-timed railcar schedule, and the NTA to support it in the next timetable consultation."
+  - title: Full detail
+    text: "The screening appraisal sets out every option, cost and risk."
 description: Every Dublin–Westport train at Manulla can connect with Ballina in both directions, using the existing railcar, re-timed.
 ---
 
