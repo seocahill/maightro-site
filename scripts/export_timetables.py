@@ -76,6 +76,9 @@ def main(argv=None):
             "railcar_minutes": sum(v["running_minutes"] for v in ev.vehicles),
             "trains": rows,
         })
+    today = next((o for o in out["options"] if o["key"] == "today"), None)
+    if today and not any(t["kind"] == "main" for t in today["trains"]):
+        sys.exit(f"no main line trains on {out.get('date')} in {out.get('gtfs')}: is the date inside the feed?")
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w") as fh:
         json.dump(out, fh, separators=(",", ":"))
