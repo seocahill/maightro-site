@@ -1711,10 +1711,6 @@ a {
   margin-top: 1.5rem;
 }
 
-.mt-8 {
-  margin-top: 2rem;
-}
-
 .mt-3 {
   margin-top: 0.75rem;
 }
@@ -1753,6 +1749,10 @@ a {
 
 .mt-10 {
   margin-top: 2.5rem;
+}
+
+.mt-8 {
+  margin-top: 2rem;
 }
 
 .-mb-px {
@@ -2153,11 +2153,6 @@ a {
   line-height: 1;
 }
 
-.text-accent {
-  --tw-text-opacity: 1;
-  color: rgb(var(--accent) / var(--tw-text-opacity));
-}
-
 .text-mute {
   --tw-text-opacity: 1;
   color: rgb(var(--mute) / var(--tw-text-opacity));
@@ -2171,6 +2166,11 @@ a {
 .text-blue {
   --tw-text-opacity: 1;
   color: rgb(var(--blue) / var(--tw-text-opacity));
+}
+
+.text-accent {
+  --tw-text-opacity: 1;
+  color: rgb(var(--accent) / var(--tw-text-opacity));
 }
 
 .text-fg {

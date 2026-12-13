@@ -62,3 +62,7 @@ activate :blog do |blog|
   blog.sources = "{title}.html"
   blog.permalink = "{title}.html"
 end
+
+# Old addresses that were shared before the pages were renamed
+redirect "case.html", to: "/proposal.html"
+redirect "reports/minister-summary.html", to: "/reports/summary.html"

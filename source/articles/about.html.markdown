@@ -31,7 +31,7 @@ Leaving with our tail between our legs we passed the building site of the new by
 
 Perhaps this was the final motivation required to build the Maytró site, that is to raise awareness of alternative approaches to solving Mayo's transport problems, solutions that leverage existing, under-utilised infrastructure.
 
-The [journey planner](/) shows today's trains next to each Maytró option, and [the case](/case.html) sets out the proposal and what it needs.
+The [journey planner](/) shows today's trains next to each Maytró option, and [the proposal](/proposal.html) sets out the proposal and what it needs.
 
 ### Policy
 

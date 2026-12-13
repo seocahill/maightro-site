@@ -1,17 +1,17 @@
 ---
-title: "Ballina–Westport–Dublin connections: a no-cost timetable fix"
+title: "Ballina–Westport–Dublin connections: improving the timetable with existing trains"
 layout: report_layout
-kicker: "Summary for the Minister and Irish Rail · 10 December 2026"
-pdf: /downloads/maytro-minister-summary.pdf
+kicker: "Summary for decision makers · 10 December 2026"
+pdf: /downloads/maytro-summary.pdf
 notes:
-  - title: The ask
+  - title: Next steps
     text: "Irish Rail to check the re-timed railcar schedule, and the NTA to support it in the next timetable consultation."
   - title: Full detail
     text: "The screening appraisal sets out every option, cost and risk."
 description: Every Dublin–Westport train at Manulla can connect with Ballina in both directions, using the existing railcar, re-timed.
 ---
 
-# Ballina–Westport–Dublin connections: a no-cost timetable fix
+# Ballina–Westport–Dublin connections: improving the timetable with existing trains
 
 ## Summary
 
@@ -19,7 +19,7 @@ Every Dublin–Westport train at Manulla Junction can connect with Ballina in bo
 
 Two Dublin–Westport trains would run later in Mayo, by 4 and 29 minutes. Ballina–Westport journeys would then take 48 to 59 minutes, and there would be 6 a day outbound and 5 back. Every Dublin connection Irish Rail guarantees today is kept.
 
-## The problem today
+## Rail in Mayo today
 
 The Ballina railcar is timed for Dublin connections only, so most journeys within Mayo don't work. On the current timetable (Thursday 10 December 2026):
 
@@ -27,7 +27,7 @@ The Ballina railcar is timed for Dublin connections only, so most journeys withi
 - Castlebar or Westport to Ballina has a usable train in only 2 of those hours.
 - The first connection from Dublin or Castlebar reaches Ballina at 09:07, too late for school or a 9am start. Deputy Paul Lawless [raised this with the Minister](https://www.con-telegraph.ie/2026/04/04/mayo-commuters-late-for-work-and-school-due-to-irish-rail-timetable/) in April 2026, together with the hour-long waits at Manulla.
 
-The railcar, its crew and the track are already paid for. The problem is when the railcar runs, not whether it runs.
+The railcar, its crew and the track are already in place. The opportunity lies in when the railcar runs.
 
 ## The proposal
 

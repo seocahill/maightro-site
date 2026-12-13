@@ -1,7 +1,8 @@
 <%# Publication list. Page counts and sizes are read from the PDFs at build time. %>
 <% compact = locals.fetch(:compact, false) %>
 <% reports = [
-  ["/reports/minister-summary.html", "maytro-minister-summary.pdf", "Summary for the Minister and Irish Rail", "The problem, the re-timed railcar and what we're asking, on a few pages.", "10 December 2026", nil],
+  ["/reports/nta-submission.html", "maytro-nta-submission.pdf", "Submission to the NTA Draft Integrated Implementation Plan 2027–2032", "Asks the NTA to include the Westport and Ballina lines in the plan's early interventions: a re-timed Ballina railcar, passing loops, and Mayo services planned with the Western Rail Corridor.", "13 December 2026", "Draft"],
+  ["/reports/summary.html", "maytro-summary.pdf", "Summary for decision makers", "The current timetable, the re-timed railcar and the next steps, in a few pages.", "10 December 2026", nil],
   ["/reports/appraisal.html", "maytro-screening-appraisal.pdf", "Screening appraisal", "Options, running costs, demand, wider effects and the risks Irish Rail must check.", "10 December 2026", "Draft"],
 ] %>
 <ul class="<%= compact ? 'mt-3' : 'mt-2' %> border-t border-fg">

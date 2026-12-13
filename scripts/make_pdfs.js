@@ -3,7 +3,8 @@
 const { chromium } = require("playwright");
 const base = process.env.BASE || "http://localhost:8765";
 const reports = [
-  ["/reports/minister-summary.html", "source/downloads/maytro-minister-summary.pdf"],
+  ["/reports/summary.html", "source/downloads/maytro-summary.pdf"],
+  ["/reports/nta-submission.html", "source/downloads/maytro-nta-submission.pdf"],
   ["/reports/appraisal.html", "source/downloads/maytro-screening-appraisal.pdf"],
 ];
 (async () => {

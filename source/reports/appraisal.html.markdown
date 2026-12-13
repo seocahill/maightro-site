@@ -28,7 +28,7 @@ This paper sets out the options for improving rail journeys within Mayo, using t
 
 ## Problem and objectives
 
-The Ballina railcar is timed for Dublin connections, so rail barely works for travel within Mayo. On today's timetable:
+The Ballina railcar is timed for Dublin connections, so it is of limited use for travel within Mayo. On today's timetable:
 
 - Ballina to Castlebar or Westport has a usable train in 3 of the 17 hours from 06:00 to 23:00. The return has one in 2 of those hours. None of them suits a working day.
 - 6 of the 11 main line trains at Manulla have a Ballina connection in both directions. Every Dublin connection Irish Rail guarantees is kept, but the other side often means a long wait or no train.
@@ -95,7 +95,7 @@ How the journeys are built:
 - **Dublin connections:** journeys scale with the number of guaranteed connections. Option 1a keeps all 11, so it adds nothing here.
 - **Cost per journey:** the low end pairs the low cost with high demand, and the high end the reverse.
 
-For scale, the national PSO rail subsidy works out at about €4.25 per journey (€215.3m over 50.7m journeys in 2024). On commuting alone, Option 1a costs more per journey than that average unless the extra trips cost close to fuel and wear. The figures leave out fares, school and leisure trips within Mayo, journeys to Westport and Claremorris, shorter waits for Dublin passengers, and car and carbon savings. Counting those is the next step in building the case.
+For scale, the national PSO rail subsidy works out at about €4.25 per journey (€215.3m over 50.7m journeys in 2024). On commuting alone, Option 1a costs more per journey than that average unless the extra trips cost close to fuel and wear. The figures leave out fares, school and leisure trips within Mayo, journeys to Westport and Claremorris, shorter waits for Dublin passengers, and car and carbon savings. Counting those would be the next step.
 
 ## Wider assessment
 

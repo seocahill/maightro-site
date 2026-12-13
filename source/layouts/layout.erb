@@ -18,7 +18,7 @@
   </head>
   <body class="flex min-h-screen flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-bg focus:p-2">Skip to main content</a>
-    <% nav = [["/", "Journeys"], ["/case.html", "The case"], ["/reports/", "Reports"], ["/timetable.html", "Timetable"], ["/data.html", "Data"], ["/articles/how-it-works.html", "How it works"], ["/articles/about.html", "About"]] %>
+    <% nav = [["/", "Journeys"], ["/proposal.html", "The proposal"], ["/reports/", "Reports"], ["/timetable.html", "Timetable"], ["/data.html", "Data"], ["/articles/how-it-works.html", "How it works"], ["/articles/about.html", "About"]] %>
     <% here = "/" + current_page.path.sub(/index\.html$/, "") %>
     <header class="site border-b border-rule">
       <div class="wrap flex min-h-[60px] flex-wrap items-center gap-x-6">
@@ -58,8 +58,9 @@
         <div>
           <h2 class="font-sans text-[15px] font-semibold">Read</h2>
           <ul class="mt-3 space-y-2 text-mute">
-            <li><a class="hover:text-fg" href="/case.html">The case</a></li>
-            <li><a class="hover:text-fg" href="/reports/minister-summary.html">Summary for the Minister</a></li>
+            <li><a class="hover:text-fg" href="/proposal.html">The proposal</a></li>
+            <li><a class="hover:text-fg" href="/reports/summary.html">Summary for decision makers</a></li>
+            <li><a class="hover:text-fg" href="/reports/nta-submission.html">Submission to the NTA</a></li>
             <li><a class="hover:text-fg" href="/reports/appraisal.html">Screening appraisal</a></li>
             <li><a class="hover:text-fg" href="/articles/history.html">From Mayolink to Maytró</a></li>
           </ul>
