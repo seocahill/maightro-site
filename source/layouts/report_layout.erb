@@ -1,11 +1,10 @@
 <% wrap_layout :layout do %>
   <div class="wrap">
     <%= partial "partials/page_hero" %>
-    <div class="mt-6 grid gap-10 lg:grid-cols-[minmax(0,680px)_minmax(0,260px)] lg:gap-16">
-      <article class="longform min-w-0">
-        <%= yield %>
-      </article>
-      <%= partial "partials/doc_aside" %>
-    </div>
+    <%= partial "partials/doc_aside" %>
+    <article class="longform mt-6">
+      <%= yield %>
+    </article>
+    <% if current_page.data.layout == "report_layout" %><p class="no-print mt-10"><a href="/reports/">All reports</a></p><% end %>
   </div>
 <% end %>

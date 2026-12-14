@@ -3,7 +3,6 @@
 title: "Why Maytró"
 date: 2023-04-12 09:00 UTC
 tags: articles
-kicker: "Essay"
 ---
 
 # Why Maytró

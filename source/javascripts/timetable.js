@@ -29,11 +29,11 @@
     stops.forEach((p, i) => {
       h += `<tr><td class="${first} border-b border-rule py-2 font-semibold whitespace-nowrap">${M.esc(label(p, i))}</td>` + js.map(j => {
         const t = at(j, p, i);
-        return `<td class="border-b border-rule px-3 py-2 text-right ${t == null ? "text-rule" : isNew(j) ? "font-semibold text-accent" : ""}">${t == null ? "|" : M.hhmm(t)}</td>`;
+        return `<td class="border-b border-rule px-3 py-2 text-right ${t == null ? "text-rule" : isNew(j) ? "new" : ""}">${t == null ? "|" : M.hhmm(t)}</td>`;
       }).join("") + "</tr>";
     });
     $("tt").innerHTML = h + "</tbody>";
-    document.querySelectorAll("#tt-dir button").forEach(x => x.className = "-mb-px min-h-[44px] border-b-2 px-4 font-semibold " + (+x.dataset.d === S.dir ? "border-accent text-fg" : "border-transparent text-mute"));
+    document.querySelectorAll("#tt-dir button").forEach(x => x.className = "-mb-px min-h-[44px] border-b-2 px-4 font-semibold " + (+x.dataset.d === S.dir ? "border-link text-fg" : "border-transparent text-mute"));
     $("tt-note").textContent = `${js.length} journeys. ${opt.key === "today" ? "Irish Rail's published timetable." : opt.description} Where a column says Change, change trains at Manulla Junction.`;
     history.replaceState(null, "", "?option=" + opt.key);
   }

@@ -5,10 +5,10 @@ module.exports = {
   content: ["./source/**/*.{html,erb,js,markdown,md,svg}"],
   theme: {
     extend: {
-      fontFamily: { sans: ["Inter", "system-ui", "sans-serif"], serif: ["Spectral", "Georgia", "serif"] },
+      fontFamily: { sans: ["Arial", "Helvetica Neue", "Helvetica", "sans-serif"], serif: ["Arial", "Helvetica Neue", "Helvetica", "sans-serif"] },
       colors: {
         bg: v("bg"), field: v("field"), fg: v("fg"), mute: v("mute"), rule: v("rule"),
-        accent: v("accent"), onaccent: v("onaccent"), green: v("green"), blue: v("blue"), today: v("today"),
+        accent: v("accent"), link: v("link"), onaccent: v("onaccent"), green: v("green"), blue: v("blue"), today: v("today"),
         nephin: v("nephin"), covey: v("covey"), costello: v("costello"),
       },
     },

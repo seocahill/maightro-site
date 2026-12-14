@@ -1,16 +1,10 @@
-<%# Article header: kicker, title, standfirst, and for reports the date, status and PDF. %>
-<header class="print-plain pb-2 pt-8 sm:pt-10">
-  <p class="kick"><%= current_page.data.kicker || "Maytró" %></p>
-  <h1 class="h-hero mt-2 max-w-[22ch]"><%= current_page.data.title %></h1>
-  <% if current_page.data.description %><p class="dek mt-4 max-w-[60ch]"><%= current_page.data.description %></p><% end %>
-  <% if current_page.data.pdf || current_page.data.status %>
-    <div class="no-print mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-mute">
-      <% if current_page.data.status %><span><%= current_page.data.status %></span><% end %>
-      <% if current_page.data.pdf %>
-        <% bytes = File.binread(File.expand_path("source#{current_page.data.pdf}")) %>
-        <a class="btn-ink" href="<%= current_page.data.pdf %>" download>Download PDF</a>
-        <span><%= bytes.scan(%r{/Type\s*/Page[^s]}).size %> pages, <%= (bytes.size / 1024.0).round %> KB</span>
-      <% end %>
-    </div>
+<%# Page header: title, short description, and for reports the date, status and PDF. %>
+<header class="print-plain pt-9">
+  <% if current_page.data.kicker %><p class="kick mb-1"><%= current_page.data.kicker %></p><% end %>
+  <h1 class="h-hero col"><%= current_page.data.title %></h1>
+  <% if current_page.data.description %><p class="dek col mt-3"><%= current_page.data.description %></p><% end %>
+  <% if current_page.data.pdf %>
+    <% bytes = File.binread(File.expand_path("source#{current_page.data.pdf}")) %>
+    <p class="no-print mt-4 text-[15px]"><a href="<%= current_page.data.pdf %>" download>Download PDF</a> <span class="text-mute">(<%= bytes.scan(%r{/Type\s*/Page[^s]}).size %> pages, <%= (bytes.size / 1024.0).round %> KB)</span><% if current_page.data.status %> <span class="text-mute">· <%= current_page.data.status %></span><% end %></p>
   <% end %>
 </header>

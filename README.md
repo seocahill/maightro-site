@@ -40,24 +40,12 @@ node scripts/make_pdfs.js
 
 ## Design
 
-Reads like a newspaper data story: white and ink, Spectral for headings and
-long reading, Inter for everything else (both self-hosted, SIL Open Font
-License), and Mayo red for emphasis and anything new. No logo: the name
-"Maytró" with the subheading "Ballina · Castlebar · Westport railway".
+Plain public-information style, like a council or community notice: one sans-serif font (Arial), near-black text on white, Mayo green for links and the header rule, and red only for new trains. Single 680px reading column, no stat callouts or decorative type. Works on phones and has a dark mode.
 
-The home page leads with the finding and two time-distance charts of every
-train between Ballina and Westport (today and Option 1a), then key figures and
-the journey planner. Reports and articles have a contents list and notes in
-the margin. `/timetable.html` shows every Ballina–Westport journey station by
-station.
-
-Colours are CSS variables in `source/stylesheets/site.css` (RGB triplets used
-by Tailwind as `bg`, `field`, `fg`, `mute`, `rule`, `accent`, `green`, `blue`,
-`today`), with a `.dark` set. The page follows the system theme until someone
-uses the moon button, which is remembered in localStorage.
-
-Journey logic lives in `source/javascripts/maytro.js`, shared by the planner
-and the timetable page.
+- Front page: what the proposal is, a simple line map, and a Ballina–Castlebar example table worked out from the live data (`home.js`).
+- Journey times: compare any two towns (`planner.js`). Timetable: every train station by station (`timetable.js`).
+- How it works: the time-distance charts (`charts.js`) with a plain explanation of how to read them.
+- Journey logic for all three lives in `maytro.js`.
 
 ## Open data
 

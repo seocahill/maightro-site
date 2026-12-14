@@ -3,7 +3,6 @@
 title: "History"
 date: 2023-04-12 09:00 UTC
 tags: articles
-kicker: "From Mayolink to Maytró"
 ---
 
 # History of Maytró
