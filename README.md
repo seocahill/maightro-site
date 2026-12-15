@@ -11,6 +11,10 @@ trains next to each Maytró option. It runs entirely in the browser from
 - [Middleman](https://middlemanapp.com/) and Tailwind, no JavaScript framework
 - `bundle exec middleman build` builds the site into `build/`
 
+## Scope
+
+This version of the site covers Ballina, Foxford, Castlebar and Westport: a re-timed Ballina railcar (Option 1a) and through running once there is a loop at Manulla (Option 2). The original Maytró study also looked at a second railcar between Claremorris and Westport and an extension to Ballyhaunis. Those were left out to keep the proposal narrow. They are still in the engine's `scenarios.yaml` (`claremorris`, `ballyhaunis`) and can be added back to `scripts/export_timetables.py`. Claremorris and Ballyhaunis stay in the journey planner, because the Dublin–Westport trains serve them.
+
 ## Timetable data
 
 `source/data/timetables.json` is exported from the timetable engine in
