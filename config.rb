@@ -47,7 +47,7 @@ page '/*.txt', layout: false
 #   activate :minify_javascript
 # end
 set :markdown_engine, :redcarpet
-set :markdown, :fenced_code_blocks => true, :smartypants => true, :tables => true
+set :markdown, :fenced_code_blocks => true, :smartypants => true, :tables => true, :with_toc_data => true
 
 activate :external_pipeline,
   name: :tailwind,
@@ -62,3 +62,7 @@ activate :blog do |blog|
   blog.sources = "{title}.html"
   blog.permalink = "{title}.html"
 end
+
+# Old addresses that were shared before the pages were renamed
+redirect "case.html", to: "/proposal.html"
+redirect "reports/minister-summary.html", to: "/reports/summary.html"

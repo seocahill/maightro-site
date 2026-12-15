@@ -1,0 +1,28 @@
+<%# Simple line map: across on wide screens, down on phones. %>
+<div class="linemap my-4 max-w-[680px]">
+  <svg class="hidden h-auto w-full sm:block" viewBox="0 0 680 170" role="img" aria-label="Map of the line. Ballina and Foxford are on a branch that joins the Dublin to Westport line at Manulla Junction. Castlebar and Westport are west of Manulla, and Claremorris and Dublin are to the east.">
+    <g class="t" fill="none" stroke-width="4" stroke-linecap="round"><path d="M60 130 H620"/><path d="M330 130 L330 30"/></g>
+    <path class="t" d="M620 130 H660" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle class="s" cx="60" cy="130" r="8"/><circle class="s" cx="190" cy="130" r="8"/><circle class="s" cx="330" cy="130" r="10"/><circle class="s" cx="520" cy="130" r="8"/><circle class="s" cx="330" cy="80" r="8"/><circle class="s" cx="330" cy="30" r="8"/>
+    <g font-size="16">
+      <text x="60" y="160" text-anchor="middle" font-weight="700">Westport</text>
+      <text x="190" y="160" text-anchor="middle" font-weight="700">Castlebar</text>
+      <text x="330" y="160" text-anchor="middle">Manulla Junction</text>
+      <text x="520" y="160" text-anchor="middle">Claremorris</text>
+      <text x="345" y="85">Foxford</text>
+      <text x="345" y="35" font-weight="700">Ballina</text>
+      <text class="m" x="640" y="118" text-anchor="end" font-size="14">to Dublin</text>
+    </g>
+  </svg>
+  <svg class="block h-auto w-full max-w-[320px] sm:hidden" viewBox="0 0 320 300" role="img" aria-label="Map of the line. Ballina and Foxford are on a branch that joins the Dublin to Westport line at Manulla Junction. Castlebar and Westport are west of Manulla, and Claremorris and Dublin are to the east.">
+    <g class="t" fill="none" stroke-width="4" stroke-linecap="round"><path d="M40 30 V250"/><path d="M40 150 H180"/></g>
+    <path class="t" d="M40 250 V285" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle class="s" cx="40" cy="30" r="8"/><circle class="s" cx="40" cy="90" r="8"/><circle class="s" cx="40" cy="150" r="10"/><circle class="s" cx="40" cy="220" r="8"/><circle class="s" cx="110" cy="150" r="8"/><circle class="s" cx="180" cy="150" r="8"/>
+    <g font-size="17">
+      <text x="58" y="36" font-weight="700">Westport</text><text x="58" y="96" font-weight="700">Castlebar</text>
+      <text x="58" y="138">Manulla Junction</text><text x="58" y="226">Claremorris</text>
+      <text x="100" y="180">Foxford</text><text x="196" y="156" font-weight="700">Ballina</text>
+      <text class="m" x="58" y="290" font-size="15">to Dublin</text>
+    </g>
+  </svg>
+</div>

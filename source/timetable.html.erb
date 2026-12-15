@@ -1,0 +1,20 @@
+---
+title: Ballina and Westport, every train
+description: Every journey between Ballina and Westport across one weekday, station by station, today or with a Maytró option. Trains in red are new.
+---
+<div class="wrap">
+  <%= partial "partials/page_hero" %>
+  <div class="mt-6 flex flex-wrap items-end gap-4">
+    <div class="w-full sm:w-80"><label for="tt-option" class="label mb-1 block">Timetable</label><select id="tt-option" class="sel"></select></div>
+    <div class="flex border-b border-rule" role="group" aria-label="Direction" id="tt-dir">
+      <button type="button" data-d="0" class="-mb-px min-h-[44px] border-b-2 px-4 font-semibold">Ballina to Westport</button>
+      <button type="button" data-d="1" class="-mb-px min-h-[44px] border-b-2 px-4 font-semibold">Westport to Ballina</button>
+    </div>
+  </div>
+  <div class="mt-6 overflow-x-auto">
+    <table id="tt" class="border-collapse text-[15px] tabular-nums"></table>
+  </div>
+  <p id="tt-note" class="mt-4 max-w-3xl text-sm text-mute"></p>
+</div>
+<script src="/javascripts/maytro.js" defer></script>
+<script src="/javascripts/timetable.js" defer></script>

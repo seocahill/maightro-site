@@ -2,37 +2,83 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Theme tokens (RGB triplets). Plain public-information style: white and near-black,
+   Mayo green for links and rules, red only for new trains. .dark switches. */
+@layer base {
+  :root {
+    --bg: 255 255 255; --field: 243 242 241; --fg: 27 27 27; --mute: 80 90 95; --rule: 177 180 182;
+    --link: 0 102 74; --accent: 177 14 30; --onaccent: 255 255 255; --green: 0 112 74; --blue: 29 78 216; --today: 154 149 143;
+    --nephin: 0 112 74; --covey: 177 14 30; --costello: 29 78 216;
+    color-scheme: light;
+  }
+  .dark {
+    --bg: 18 20 20; --field: 28 32 33; --fg: 236 236 234; --mute: 167 174 177; --rule: 61 66 69;
+    --link: 95 209 165; --accent: 255 122 133; --onaccent: 18 20 20; --green: 52 201 138; --blue: 122 162 255; --today: 109 106 102;
+    --nephin: 52 201 138; --covey: 255 122 133; --costello: 122 162 255;
+    color-scheme: dark;
+  }
+  html { background: rgb(var(--bg)); }
+  body { @apply bg-bg font-sans text-fg; font-size: 17px; line-height: 1.55; }
+  h1, h2, h3, h4 { @apply font-bold; }
+  :focus-visible { outline: 3px solid #fd0; outline-offset: 0; }
+  a { color: rgb(var(--link)); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+}
+
 @layer components {
-  /* Custom radio button styling for peer-checked states */
-  input[type="radio"]:checked + div {
-    @apply border-green-600 bg-green-50 shadow-md;
-  }
-  
-  input[type="radio"]:checked + div .radio-dot {
-    @apply border-green-600 bg-green-600;
-  }
+  .wrap { @apply mx-auto max-w-[960px] px-5; }
+  .col { max-width: 680px; }
+  .h-hero { @apply font-bold; font-size: clamp(28px, 4vw, 34px); line-height: 1.2; }
+  .h-sect { @apply mt-11 text-2xl font-bold leading-tight; }
+  .lead { @apply text-xl leading-normal; }
+  .dek { @apply text-xl leading-normal; }
+  .meta { @apply text-[15px] text-mute; }
+  .cap { @apply max-w-[680px] text-[15px] text-mute; }
+  .label { @apply text-[15px] font-bold; }
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 px-4 text-base font-bold no-underline; }
+  .btn-ink { @apply btn bg-link text-onaccent hover:opacity-90; color: rgb(var(--bg)); }
+  .btn-line { @apply btn border-2 border-fg text-fg; }
+  .lnk { color: rgb(var(--link)); @apply underline; }
+  .kick { @apply text-[15px] text-mute; }
+  .sel { @apply block h-[44px] w-full rounded-none border-2 border-fg bg-bg text-base text-fg focus:border-fg focus:ring-0; }
+  .box { @apply my-5 max-w-[680px] border-l-[5px] border-link bg-field px-5 py-4; }
+  .box p:last-child { margin-bottom: 0; }
+  .new { color: rgb(var(--accent)); @apply font-bold; }
+
+  /* Plain data tables */
+  .tbl { @apply w-full border-collapse text-base; font-variant-numeric: tabular-nums; }
+  .tbl caption { @apply pb-1.5 text-left font-bold; }
+  .tbl th { @apply border-b border-rule py-2 pr-3 text-left text-[15px] font-bold; }
+  .tbl td { @apply border-b border-rule py-2 pr-3 align-top; }
+  .tbl .num { @apply text-right; }
+
+  /* Long reading */
+  .longform { @apply prose max-w-[680px]; font-size: 17px; line-height: 1.6; --tw-prose-body: rgb(var(--fg)); --tw-prose-headings: rgb(var(--fg)); --tw-prose-links: rgb(var(--link)); --tw-prose-bold: rgb(var(--fg)); --tw-prose-counters: rgb(var(--fg)); --tw-prose-bullets: rgb(var(--fg)); --tw-prose-hr: rgb(var(--rule)); --tw-prose-quotes: rgb(var(--fg)); --tw-prose-quote-borders: rgb(var(--link)); --tw-prose-captions: rgb(var(--mute)); --tw-prose-code: rgb(var(--fg)); --tw-prose-th-borders: rgb(var(--rule)); --tw-prose-td-borders: rgb(var(--rule)); }
+  .longform li p { margin: 0.3em 0; }
+  .longform a { @apply font-normal; }
+  .longform h2 { @apply mb-2.5 mt-10 scroll-mt-6 text-2xl font-bold leading-tight; }
+  .longform h3 { @apply mt-7 text-[19px] font-bold; }
+  .longform > h1:first-child { display: none; }
+  .longform blockquote { @apply font-normal not-italic; }
+  .longform code { @apply bg-field px-1 py-0.5 text-[0.85em] font-normal; }
+  .longform code::before, .longform code::after { content: none; }
+  .longform table { @apply block overflow-x-auto text-base sm:table; font-variant-numeric: tabular-nums; }
+  .longform thead th { @apply text-[15px] font-bold; }
+  .longform td, .longform th { @apply px-2 py-2 align-top; }
+
+  /* Charts and the line map, both themes */
+  .chart text { font: 12px Arial, Helvetica, sans-serif; fill: rgb(var(--mute)); }
+  .linemap text { font-family: Arial, Helvetica, sans-serif; fill: rgb(var(--fg)); }
+  .linemap .m { fill: rgb(var(--mute)); }
+  .linemap .t { stroke: rgb(var(--fg)); }
+  .linemap .s { fill: rgb(var(--bg)); stroke: rgb(var(--fg)); stroke-width: 3; }
 }
 
-.submit-button {
-  position: relative;
-}
-
-.loading-text {
-  display: none;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.htmx-request .loading-text {
-  display: block;
-}
-
-.default-text {
-  visibility: visible;
-}
-
-.htmx-request .default-text {
-  visibility: hidden;
+@media print {
+  :root, .dark { --bg: 255 255 255; --field: 255 255 255; --fg: 27 27 27; --mute: 80 90 95; --rule: 200 200 200; --link: 0 102 74; --accent: 177 14 30; }
+  header.site, footer.site, .no-print { display: none !important; }
+  .print-plain { padding-top: 0 !important; border: 0 !important; }
+  .longform { font-size: 11pt; }
+  .longform h2 { break-after: avoid; margin-top: 1.4em; }
+  .longform table, .longform figure { break-inside: avoid; }
 }

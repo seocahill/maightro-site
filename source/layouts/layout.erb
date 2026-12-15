@@ -1,52 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IE">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!-- Use the title from a page's frontmatter if it has one -->
-    <title><%= current_page.data.title || "Maytró" %></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= current_page.data.title ? "#{current_page.data.title} · Maytró" : "Maytró · Ballina, Castlebar and Westport railway" %></title>
+    <meta name="description" content="<%= current_page.data.description || "Every train between Ballina, Foxford, Castlebar, Westport, Claremorris and Ballyhaunis, today and with the Maytró timetable." %>">
+    <meta name="theme-color" content="#ffffff">
+    <script>
+      // Follow the device's light or dark setting unless the visitor picked one.
+      (function () {
+        var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        if (t === "dark") document.documentElement.classList.add("dark");
+      })();
+    </script>
     <%= stylesheet_link_tag "site" %>
-    <%= javascript_include_tag "site" %>
-    <script src="https://unpkg.com/htmx.org@1.8.4"></script>
   </head>
-  <body class="bg-gray-50">
-    <!-- Header with green theme and red accent for Mayo -->
-    <header class="bg-gradient-to-r from-green-700 to-green-800 shadow-lg border-b-2 border-red-600">
-      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="flex h-20 items-center justify-between">
-          <div class="flex items-center">
-            <div class="flex-shrink-0">
-              <a href="/" class="block">
-                <h1 class="text-2xl font-bold text-white">
-                  <span class="ml-2">Maightró</span>
-                  <span class="ml-2 text-red-400">Mayo</span>
-                </h1>
-                <p class="text-xs text-green-200 mt-0.5">Local Rail Service</p>
-              </a>
-            </div>
-          </div>
-          <div class="hidden md:block">
-            <div class="ml-10 flex items-baseline space-x-4">
-              <a href="/" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
-              <a href="articles/about.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
-              <a href="articles/history.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">History</a>
-              <a href="articles/analysis.html" class="text-green-200 hover:bg-green-800 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Analysis</a>
-            </div>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-bg focus:p-2">Skip to main content</a>
+    <% nav = [["/proposal.html", "Proposal"], ["/journeys.html", "Journey times"], ["/timetable.html", "Timetable"], ["/reports/", "Reports"], ["/articles/how-it-works.html", "How it works"], ["/articles/about.html", "About"]] %>
+    <% here = "/" + current_page.path.sub(/index\.html$/, "") %>
+    <header class="site border-b-4 border-link">
+      <div class="wrap">
+        <div class="flex items-center gap-x-4">
+          <a href="/" class="flex flex-wrap items-baseline gap-x-4 gap-y-0.5 py-3.5 text-fg no-underline">
+            <span class="text-[22px] font-bold leading-tight">Maytró</span>
+            <span class="text-[15px] text-mute">Ballina, Castlebar and Westport railway</span>
+          </a>
+          <div class="ml-auto flex items-center">
+            <button id="theme" type="button" class="grid h-11 w-11 place-items-center text-mute hover:text-fg" aria-label="Switch between light and dark mode">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+            <button id="menu" type="button" class="flex min-h-[44px] items-center gap-1 px-1 font-bold text-fg sm:hidden" aria-expanded="false" aria-controls="nav">Menu</button>
           </div>
         </div>
-      </nav>
+        <nav id="nav" class="hidden pb-3 sm:block" aria-label="Main">
+          <ul class="flex flex-col gap-y-1 text-base sm:flex-row sm:flex-wrap sm:gap-x-5">
+            <% nav.each do |href, label| %>
+              <% on = here.start_with?(href.sub(/\.html$/, "")) %>
+              <li><a href="<%= href %>" <%= 'aria-current="page"' if on %> class="block py-1.5 text-fg <%= on ? 'font-bold no-underline' : '' %>"><%= label %></a></li>
+            <% end %>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main class="min-h-screen">
+    <main id="main" class="flex-1 pb-6">
       <%= yield %>
     </main>
 
-    <footer class="bg-gray-800 text-gray-300 py-8 mt-12">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p class="text-center text-sm">Maightró - Imagining better rail service for Mayo</p>
+    <footer class="site mt-10 border-t border-rule">
+      <div class="wrap py-6 text-[15px] text-mute">
+        <ul class="flex flex-wrap gap-x-5 gap-y-1">
+          <li><a href="/reports/nta-submission.html">Submission to the NTA</a></li>
+          <li><a href="/reports/summary.html">Summary for decision makers</a></li>
+          <li><a href="/reports/appraisal.html">Screening appraisal</a></li>
+          <li><a href="/data.html">Timetable data</a></li>
+          <li><a href="/articles/history.html">From Mayolink to Maytró</a></li>
+          <li><a href="https://github.com/seocahill/maightro">Code on GitHub</a></li>
+        </ul>
+        <p class="mt-4">Maytró is an independent, voluntary project. It is not connected with Irish Rail, the NTA or Mayo County Council. <span lang="ga">Maigh Eo agus méitreo.</span></p>
       </div>
     </footer>
+    <script>
+      document.getElementById("theme").addEventListener("click", function () {
+        var dark = document.documentElement.classList.toggle("dark");
+        localStorage.setItem("theme", dark ? "dark" : "light");
+      });
+      document.getElementById("menu").addEventListener("click", function () {
+        var open = document.getElementById("nav").classList.toggle("hidden") === false;
+        this.setAttribute("aria-expanded", open);
+      });
+    </script>
   </body>
 </html>

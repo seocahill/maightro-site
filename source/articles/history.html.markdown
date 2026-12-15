@@ -1,13 +1,11 @@
 ---
 
-title: History
+title: "History"
 date: 2023-04-12 09:00 UTC
 tags: articles
-
 ---
 
-History of Maytró
--------
+# History of Maytró
 
 "Maytró" is a reboot of “Mayolink”, an idea developed by Frank Dawson, a native of Claremorris and the former CEO of Roscommon County Council.
 

@@ -1,0 +1,10 @@
+<% wrap_layout :layout do %>
+  <div class="wrap">
+    <%= partial "partials/page_hero" %>
+    <%= partial "partials/doc_aside" %>
+    <article class="longform mt-6">
+      <%= yield %>
+    </article>
+    <% if current_page.data.layout == "report_layout" %><p class="no-print mt-10"><a href="/reports/">All reports</a></p><% end %>
+  </div>
+<% end %>

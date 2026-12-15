@@ -1,0 +1,36 @@
+---
+title: Journey times
+description: Compare the trains between any two Mayo towns today with the trains under each Maytró option.
+---
+<div class="wrap">
+  <%= partial "partials/page_hero" %>
+  <form class="col mt-6 grid gap-4 sm:grid-cols-[1fr_auto_1fr] sm:items-end" onsubmit="return false">
+    <div><label for="from" class="label mb-1 block">From</label><select id="from" class="sel"></select></div>
+    <button type="button" id="swap" class="btn-line" aria-label="Swap towns">⇄ Swap</button>
+    <div><label for="to" class="label mb-1 block">To</label><select id="to" class="sel"></select></div>
+    <div class="sm:col-span-3"><label for="option" class="label mb-1 block">Compare today with</label><select id="option" class="sel"></select></div>
+  </form>
+  <p id="option-desc" class="col mt-3"></p>
+
+  <div aria-live="polite" class="mt-8">
+    <h2 id="route" class="text-2xl font-bold"></h2>
+    <p id="headline" class="col mt-1"></p>
+    <div class="col mt-5 grid gap-8 sm:grid-cols-2">
+      <div class="min-w-0">
+        <h3 class="border-b-2 border-fg pb-1.5 font-bold">Today <span id="note-today" class="font-normal text-mute"></span></h3>
+        <ol id="list-today"></ol>
+      </div>
+      <div class="min-w-0">
+        <h3 class="border-b-2 border-fg pb-1.5 font-bold"><span id="title-option">Proposed</span> <span id="note-option" class="font-normal text-mute"></span></h3>
+        <ol id="list-option"></ol>
+      </div>
+    </div>
+    <div id="moved" class="col mt-6"></div>
+    <p class="mt-4"><a id="tt-link" href="/timetable.html">See every train in the full timetable</a></p>
+  </div>
+
+  <p id="data-note" class="cap mt-10"></p>
+</div>
+
+<script src="/javascripts/maytro.js" defer></script>
+<script src="/javascripts/planner.js" defer></script>
