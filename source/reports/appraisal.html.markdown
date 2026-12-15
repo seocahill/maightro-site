@@ -56,9 +56,8 @@ Option 1a is the only option that connects every main line train both ways with 
 | **Option 1a, 5-minute turns** | Re-timed, 4 extra trips. The 07:15 Westport to Dublin leaves 6 min earlier, and the 10:07 from Ballyhaunis runs 31 min later | **6 (54–55)** | **5 (48–50)** | **11 of 11** | **22** |
 | Option 1a, 3-minute turns | As above, but the two moves are the 08:05 from Ballyhaunis 4 min later and the 10:07 29 min later | 6 (53–55) | 5 (48–49) | 11 of 11 | 22 |
 | Through running | The railcar may also run to Westport | 5 (52–78) | 4 (48–63) | 5 of 11 | 26 |
-| Second railcar | Adds a Claremorris–Westport railcar | 8 (55–81) | 6 (62–77) | 6 of 11 | 38 (two railcars) |
 
-A connection counts if the change at Manulla takes 2 to 30 minutes, or 2 to 10 minutes for Option 1a. Through running and the second railcar are the best timetables found in 90 seconds, not proven best, and they need passing loops to do better. Option 1a matches the original Maytró study's Option 1a (2023), which was produced by a different method.
+A connection counts if the change at Manulla takes 2 to 30 minutes, or 2 to 10 minutes for Option 1a. Through running is the best timetable found in 90 seconds, not proven best, and it needs a passing loop to do better. Option 1a matches the original Maytró study's Option 1a (2023), which was produced by a different method.
 
 Irish Rail's shortest turnaround for this railcar today is 5 minutes, so the 5-minute version is the base case. Both versions move two main line trains, which Irish Rail would need to assess east of Ballyhaunis.
 
@@ -133,7 +132,7 @@ Take Option 1a with 5-minute turnarounds forward to an Irish Rail timetable chec
 1. **Irish Rail:** check the two main line moves east of Ballyhaunis, the Westport unit diagrams, branch freight paths and the crew roster.
 2. **NTA and the Department of Transport:** agree the extra running for about €0.6m to €2.9m a year, subject to that check, and support a trial.
 3. **Mayo County Council:** confirm the fit with Objective MTO 18, and help count demand from schools and employers in Ballina and Castlebar.
-4. **Before any wider option:** through running and a second railcar do not beat Option 1a on today's track. Revisit them when the passing loops under the Rail Project Prioritisation Strategy are designed.
+4. **Before any wider option:** through running does not beat Option 1a on today's track. Revisit it when the passing loops under the Rail Project Prioritisation Strategy are designed.
 
 ## Sources
 

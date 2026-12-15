@@ -28,10 +28,6 @@ OPTIONS = [
     ("through", "2", "Direct to Westport",
      "Option 2. The Ballina railcar may also run through to Castlebar and Westport, so there's no "
      "change at Manulla."),
-    ("claremorris", "3", "Second railcar",
-     "Option 3. As Option 2, plus a second railcar shuttling between Claremorris and Westport."),
-    ("ballyhaunis", "3b", "Second railcar to Ballyhaunis",
-     "Option 3b. As Option 3, with the second railcar extended to Ballyhaunis."),
 ]
 
 
