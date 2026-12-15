@@ -65,5 +65,5 @@
     }).filter(t => t.pts.length > 1);
   }
 
-  window.Maytro = { load: () => fetch("/data/timetables.json").then(r => r.json()), TOWNS, AXIS, hhmm, esc, journeys, compare, how, corridor, MAX_CHANGE };
+  window.Maytro = { load: () => fetch("/data/timetables.json", { cache: "no-cache" }).then(r => r.json()), TOWNS, AXIS, hhmm, esc, journeys, compare, how, corridor, MAX_CHANGE };
 }
