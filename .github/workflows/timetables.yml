@@ -13,11 +13,6 @@ on:
       date:
         description: "Service date to model (YYYY-MM-DD). Blank uses the next Thursday in the feed."
         default: ""
-  # One-off: rebuild the data on this pull request's branch from the current feed.
-  # Remove once the engine (maightro PR 23) is merged to main.
-  push:
-    branches: [claude/project-thread-jca591]
-    paths: [.github/workflows/timetables.yml]
 
 permissions:
   contents: write
@@ -30,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: seocahill/maightro
-          ref: ${{ inputs.engine_ref || (github.event_name == 'push' && 'claude/project-thread-yv2qa6') || 'main' }}
+          ref: ${{ inputs.engine_ref || 'main' }}
           path: maightro
       - uses: actions/setup-python@v5
         with:
