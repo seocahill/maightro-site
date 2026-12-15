@@ -75,6 +75,8 @@ Resulting journeys, changing at Manulla:
 
 ### B. Manulla loop: Ballina railcar running through (measure 2)
 
+The loop would restore what Manulla had until the 1960s: two platforms, joined to the main line at both ends. The Ballina platform track is extended past today's buffer stop and under the two-track road bridge to rejoin the main line, and a second crossover is added at the Westport end. Trains on the main line can then pass at Manulla, and the Ballina railcar can leave its platform in either direction. A loop at Balla would split the Claremorris–Castlebar section more evenly, but it would not help Ballina. A track diagram and the reasoning are on the [proposal page](/proposal.html#manulla). Arch clearance and loop length need a site survey.
+
 With a loop at Manulla, the railcar runs through to Castlebar and Westport on some trips. Times on the 10 December 2026 timetable:
 
 | Ballina to Westport | Westport to Ballina |
