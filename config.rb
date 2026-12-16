@@ -66,3 +66,18 @@ end
 # Old addresses that were shared before the pages were renamed
 redirect "case.html", to: "/proposal.html"
 redirect "reports/minister-summary.html", to: "/reports/summary.html"
+
+# Old article addresses. These can't use `redirect`, which runs before the blog
+# extension and so would be read as blog posts; this runs after it.
+class ArticleRedirects
+  OLD = { "articles/about.html" => "/articles/motivation.html" }
+
+  def initialize(app)
+    @app = app
+  end
+
+  def manipulate_resource_list(resources)
+    resources + OLD.map { |from, to| Middleman::Sitemap::Extensions::RedirectResource.new(@app.sitemap, from, to) }
+  end
+end
+app.sitemap.register_resource_list_manipulator(:article_redirects, ArticleRedirects.new(app), 90)
