@@ -33,11 +33,12 @@ The Mayo timetable is built around Dublin. Today Ballina has a usable train to C
 | --- | --- | --- | --- | --- |
 | Ballina to Westport | 3 | 5 | 6 | 6 |
 | Westport to Ballina | 3 | 5 | 5 | 7 |
-| Ballina to Castlebar | 3 | 5 | 6 | 8 |
-| Castlebar to Westport | 6 | 6 | 6 | 11 |
-| Dublin trains meeting the Ballina railcar both ways | 6 of 11 | 10 of 11 | 11 of 11 | 3 of 11 |
+| Ballina to Castlebar | 3 | 5 | 6 | 7 |
+| Castlebar to Westport | 6 | 6 | 6 | 12 |
+| Dublin connections kept (into every train to Dublin, out of every train from Dublin) | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 |
+| Main line trains also meeting Ballina the other way, for travel within Mayo | 6 of 11 | 10 of 11 | 11 of 11 | 2 of 11 |
 
-Every Dublin connection Irish Rail guarantees today is kept. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. Fares on the new journeys would bring back about €0.36m a year (central estimate), so the central net cost is about €1.8m. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run direct to Castlebar and Westport, which almost doubles Castlebar–Westport trains but meets fewer Dublin trains both ways. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+Every Dublin connection Irish Rail guarantees today is kept. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. Fares on the new journeys would bring back about €0.36m a year (central estimate), so the central net cost is about €1.8m. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run direct to Castlebar and Westport. That doubles Castlebar–Westport trains and still keeps every Dublin connection, but it gives fewer connections for travel within Mayo. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
 
 ## Suggested wording for section 9.10
 
@@ -83,13 +84,15 @@ The loop also lets the railcar run direct to Castlebar and Westport, and turn sh
 
 | Ballina to Westport | Westport to Ballina |
 | --- | --- |
-| 05:06 to 06:03 | 06:08 to 07:00 |
-| 07:07 to 08:02 (direct) | 08:09 to 09:01 |
-| 13:41 to 14:36 (direct) | 09:45 to 11:05 |
-| 16:09 to 17:06 | 14:41 to 16:03 |
-| 19:31 to 20:49 | 17:15 to 18:06 (direct) |
-| 21:57 to 22:56 | 18:30 to 19:22 |
+| 05:06 to 06:01 (direct) | 06:06 to 07:00 (direct) |
+| 07:06 to 08:01 (direct) | 08:06 to 09:01 (direct) |
+| 13:00 to 13:55 (direct) | 09:45 to 11:06 |
+| 16:12 to 17:09 (direct) | 15:12 to 16:03 (direct) |
+| 19:27 to 20:48 | 17:15 to 18:06 (direct) |
+| 22:00 to 22:56 | 18:30 to 19:21 |
 |  | 20:54 to 21:45 (direct) |
+
+"Direct" means you stay on the railcar: it only reverses at Manulla. The others change there.
 
 British evidence puts the deterrent effect of a change of train at the equivalent of about 20 to 40 extra minutes of travel ([Wardman and Hine, 2000](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf); [Wheat and Wardman, 2017](https://eprints.whiterose.ac.uk/id/eprint/107059/)), so direct trains should attract more passengers than the same journeys with a change.
 
