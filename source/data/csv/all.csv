@@ -362,29 +362,26 @@ today,Today,6099_7759,railcar,3,Ballina,23:03,
 1a-loop,"Better connections, with a Manulla loop",ballina_railcar-22,railcar,1,Manulla Junction,,22:33
 1a-loop,"Better connections, with a Manulla loop",ballina_railcar-22,railcar,2,Foxford,22:47,22:47
 1a-loop,"Better connections, with a Manulla loop",ballina_railcar-22,railcar,3,Ballina,23:00,
-2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,1,Ballina,,05:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,2,Foxford,05:17,05:17
-2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,3,Manulla Junction,05:33,05:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,4,Manulla Junction,05:33,05:37
-2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,5,Castlebar,05:43,05:44
-2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,6,Westport,06:01,
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,1,Ballina,,05:05
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,2,Foxford,05:16,05:16
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,3,Manulla Junction,05:32,05:32
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,4,Manulla Junction,05:32,05:36
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,5,Castlebar,05:42,05:47
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,6,Manulla Junction,05:53,05:57
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,7,Manulla Junction,05:57,05:57
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,8,Foxford,06:11,06:11
+2,"Direct trains, with a Manulla loop",ballina_railcar-01,railcar,9,Ballina,06:24,
 2,"Direct trains, with a Manulla loop",6099_7599,main,1,Westport,,05:15
 2,"Direct trains, with a Manulla loop",6099_7599,main,2,Castlebar,05:28,05:28
 2,"Direct trains, with a Manulla loop",6099_7599,main,3,Manulla Junction,05:34,05:35
 2,"Direct trains, with a Manulla loop",6099_7599,main,4,Claremorris,05:48,05:48
 2,"Direct trains, with a Manulla loop",6099_7599,main,5,Ballyhaunis,06:01,
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,1,Westport,,06:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,2,Castlebar,06:19,06:20
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,3,Manulla Junction,06:26,06:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,4,Manulla Junction,06:33,06:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,5,Foxford,06:47,06:47
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,6,Ballina,07:00,
-2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,1,Ballina,,07:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,2,Foxford,07:17,07:17
-2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,3,Manulla Junction,07:33,07:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,4,Manulla Junction,07:33,07:37
-2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,5,Castlebar,07:43,07:44
-2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,6,Westport,08:01,
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,1,Ballina,,07:07
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,2,Foxford,07:18,07:18
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,3,Manulla Junction,07:34,07:34
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,4,Manulla Junction,07:34,07:40
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,5,Castlebar,07:46,07:47
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,6,Westport,08:04,
 2,"Direct trains, with a Manulla loop",6099_7607,main,1,Westport,,07:15
 2,"Direct trains, with a Manulla loop",6099_7607,main,2,Castlebar,07:28,07:28
 2,"Direct trains, with a Manulla loop",6099_7607,main,3,Manulla Junction,07:35,07:36
@@ -395,18 +392,16 @@ today,Today,6099_7759,railcar,3,Ballina,23:03,
 2,"Direct trains, with a Manulla loop",6099_7682,main,3,Manulla Junction,08:32,08:32
 2,"Direct trains, with a Manulla loop",6099_7682,main,4,Castlebar,08:39,08:39
 2,"Direct trains, with a Manulla loop",6099_7682,main,5,Westport,08:57,
-2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,1,Westport,,08:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,2,Castlebar,08:19,08:24
-2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,3,Manulla Junction,08:30,08:34
-2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,4,Manulla Junction,08:34,08:34
-2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,5,Foxford,08:48,08:48
-2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,6,Ballina,09:01,
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,1,Ballina,,09:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,2,Foxford,09:44,09:44
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,3,Manulla Junction,10:00,10:00
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,4,Manulla Junction,10:00,10:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,5,Manulla Junction,10:06,10:12
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,6,Manulla Junction,10:12,
+2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,1,Westport,,08:10
+2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,2,Castlebar,08:23,08:24
+2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,3,Manulla Junction,08:30,08:34
+2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,4,Manulla Junction,08:34,08:34
+2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,5,Foxford,08:48,08:48
+2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,6,Ballina,09:01,
+2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,1,Ballina,,09:35
+2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,2,Foxford,09:46,09:46
+2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,3,Manulla Junction,10:02,10:11
+2,"Direct trains, with a Manulla loop",ballina_railcar-05,railcar,4,Manulla Junction,10:11,
 2,"Direct trains, with a Manulla loop",6099_7621,main,1,Westport,,09:45
 2,"Direct trains, with a Manulla loop",6099_7621,main,2,Castlebar,09:58,09:58
 2,"Direct trains, with a Manulla loop",6099_7621,main,3,Manulla Junction,10:04,10:04
@@ -417,49 +412,54 @@ today,Today,6099_7759,railcar,3,Ballina,23:03,
 2,"Direct trains, with a Manulla loop",6099_7702,main,3,Manulla Junction,10:36,10:36
 2,"Direct trains, with a Manulla loop",6099_7702,main,4,Castlebar,10:42,10:42
 2,"Direct trains, with a Manulla loop",6099_7702,main,5,Westport,11:02,
-2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,1,Manulla Junction,,10:18
-2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,2,Castlebar,10:24,10:29
-2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,3,Manulla Junction,10:35,10:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,4,Manulla Junction,10:39,10:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,5,Foxford,10:53,10:53
-2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,6,Ballina,11:06,
-2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,1,Ballina,,11:45
-2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,2,Foxford,11:56,11:56
-2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,3,Manulla Junction,12:12,
-2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,1,Manulla Junction,,12:24
-2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,2,Foxford,12:38,12:38
-2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,3,Ballina,12:51,
-2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,1,Ballina,,13:00
-2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,2,Foxford,13:11,13:11
-2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,3,Manulla Junction,13:27,13:27
-2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,4,Manulla Junction,13:27,13:31
-2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,5,Castlebar,13:37,13:38
-2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,6,Westport,13:55,
+2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,1,Manulla Junction,,10:17
+2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,2,Castlebar,10:23,10:28
+2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,3,Manulla Junction,10:34,10:38
+2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,4,Manulla Junction,10:38,10:38
+2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,5,Foxford,10:52,10:52
+2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,6,Ballina,11:05,
+2,"Direct trains, with a Manulla loop",ballina_railcar-08,railcar,1,Ballina,,11:46
+2,"Direct trains, with a Manulla loop",ballina_railcar-08,railcar,2,Foxford,11:57,11:57
+2,"Direct trains, with a Manulla loop",ballina_railcar-08,railcar,3,Manulla Junction,12:13,12:13
+2,"Direct trains, with a Manulla loop",ballina_railcar-08,railcar,4,Manulla Junction,12:13,
+2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,1,Manulla Junction,,12:18
+2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,2,Manulla Junction,12:18,12:18
+2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,3,Foxford,12:32,12:32
+2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,4,Ballina,12:45,
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,1,Ballina,,13:00
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,2,Foxford,13:11,13:11
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,3,Manulla Junction,13:27,13:27
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,4,Manulla Junction,13:27,13:31
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,5,Castlebar,13:37,13:42
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,6,Manulla Junction,13:48,13:52
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,7,Manulla Junction,13:52,13:52
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,8,Foxford,14:06,14:06
+2,"Direct trains, with a Manulla loop",ballina_railcar-10,railcar,9,Ballina,14:19,
 2,"Direct trains, with a Manulla loop",6099_7629,main,1,Westport,,13:10
 2,"Direct trains, with a Manulla loop",6099_7629,main,2,Castlebar,13:23,13:23
 2,"Direct trains, with a Manulla loop",6099_7629,main,3,Manulla Junction,13:29,13:29
 2,"Direct trains, with a Manulla loop",6099_7629,main,4,Claremorris,13:44,13:44
 2,"Direct trains, with a Manulla loop",6099_7629,main,5,Ballyhaunis,13:58,
-2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,1,Westport,,14:21
-2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,2,Castlebar,14:34,14:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,3,Westport,14:56,
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,1,Ballina,,14:44
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,2,Foxford,14:55,14:55
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,3,Manulla Junction,15:11,15:11
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,4,Manulla Junction,15:11,15:15
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,5,Castlebar,15:21,15:26
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,6,Manulla Junction,15:32,15:36
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,7,Manulla Junction,15:36,15:36
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,8,Foxford,15:50,15:50
+2,"Direct trains, with a Manulla loop",ballina_railcar-11,railcar,9,Ballina,16:03,
 2,"Direct trains, with a Manulla loop",6099_7710,main,1,Ballyhaunis,,15:06
 2,"Direct trains, with a Manulla loop",6099_7710,main,2,Claremorris,15:21,15:21
 2,"Direct trains, with a Manulla loop",6099_7710,main,3,Manulla Junction,15:34,15:34
 2,"Direct trains, with a Manulla loop",6099_7710,main,4,Castlebar,15:40,15:40
 2,"Direct trains, with a Manulla loop",6099_7710,main,5,Westport,15:59,
-2,"Direct trains, with a Manulla loop",ballina_railcar-14,railcar,1,Westport,,15:12
-2,"Direct trains, with a Manulla loop",ballina_railcar-14,railcar,2,Castlebar,15:25,15:26
-2,"Direct trains, with a Manulla loop",ballina_railcar-14,railcar,3,Manulla Junction,15:32,15:36
-2,"Direct trains, with a Manulla loop",ballina_railcar-14,railcar,4,Manulla Junction,15:36,15:36
-2,"Direct trains, with a Manulla loop",ballina_railcar-14,railcar,5,Foxford,15:50,15:50
-2,"Direct trains, with a Manulla loop",ballina_railcar-14,railcar,6,Ballina,16:03,
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,1,Ballina,,16:12
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,2,Foxford,16:23,16:23
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,3,Manulla Junction,16:39,16:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,4,Manulla Junction,16:39,16:45
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,5,Castlebar,16:51,16:52
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,6,Westport,17:09,
+2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,1,Ballina,,16:11
+2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,2,Foxford,16:22,16:22
+2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,3,Manulla Junction,16:38,16:38
+2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,4,Manulla Junction,16:38,16:42
+2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,5,Castlebar,16:48,16:49
+2,"Direct trains, with a Manulla loop",ballina_railcar-12,railcar,6,Westport,17:06,
 2,"Direct trains, with a Manulla loop",6099_7657,main,1,Westport,,16:20
 2,"Direct trains, with a Manulla loop",6099_7657,main,2,Castlebar,16:33,16:33
 2,"Direct trains, with a Manulla loop",6099_7657,main,3,Claremorris,16:51,16:51
@@ -469,53 +469,47 @@ today,Today,6099_7759,railcar,3,Ballina,23:03,
 2,"Direct trains, with a Manulla loop",6099_7719,main,3,Manulla Junction,17:37,17:38
 2,"Direct trains, with a Manulla loop",6099_7719,main,4,Castlebar,17:43,17:43
 2,"Direct trains, with a Manulla loop",6099_7719,main,5,Westport,18:02,
-2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,1,Westport,,17:15
-2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,2,Castlebar,17:28,17:29
-2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,3,Manulla Junction,17:35,17:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,4,Manulla Junction,17:39,17:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,5,Foxford,17:53,17:53
-2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,6,Ballina,18:06,
-2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,1,Ballina,,18:21
-2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,2,Foxford,18:32,18:32
-2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,3,Manulla Junction,18:48,18:48
-2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,4,Manulla Junction,18:48,
+2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,1,Westport,,17:14
+2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,2,Castlebar,17:27,17:28
+2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,3,Manulla Junction,17:34,17:39
+2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,4,Manulla Junction,17:39,17:39
+2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,5,Foxford,17:53,17:53
+2,"Direct trains, with a Manulla loop",ballina_railcar-13,railcar,6,Ballina,18:06,
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,1,Ballina,,18:21
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,2,Foxford,18:32,18:32
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,3,Manulla Junction,18:48,18:48
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,4,Manulla Junction,18:48,18:52
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,5,Castlebar,18:58,19:03
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,6,Manulla Junction,19:09,19:13
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,7,Manulla Junction,19:13,19:13
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,8,Foxford,19:27,19:27
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,9,Ballina,19:40,
 2,"Direct trains, with a Manulla loop",6099_7668,main,1,Westport,,18:30
 2,"Direct trains, with a Manulla loop",6099_7668,main,2,Castlebar,18:43,18:43
 2,"Direct trains, with a Manulla loop",6099_7668,main,3,Manulla Junction,18:50,18:51
 2,"Direct trains, with a Manulla loop",6099_7668,main,4,Claremorris,19:05,19:05
 2,"Direct trains, with a Manulla loop",6099_7668,main,5,Ballyhaunis,19:19,
-2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,1,Manulla Junction,,18:54
-2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,2,Manulla Junction,18:54,18:54
-2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,3,Foxford,19:08,19:08
-2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,4,Ballina,19:21,
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,1,Ballina,,19:27
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,2,Foxford,19:38,19:38
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,3,Manulla Junction,19:54,19:54
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,4,Manulla Junction,19:54,20:00
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,5,Manulla Junction,20:00,20:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,6,Manulla Junction,20:06,
-2,"Direct trains, with a Manulla loop",ballina_railcar-23,railcar,1,Manulla Junction,,20:24
-2,"Direct trains, with a Manulla loop",ballina_railcar-23,railcar,2,Castlebar,20:30,20:31
-2,"Direct trains, with a Manulla loop",ballina_railcar-23,railcar,3,Westport,20:48,
+2,"Direct trains, with a Manulla loop",ballina_railcar-16,railcar,1,Ballina,,20:46
+2,"Direct trains, with a Manulla loop",ballina_railcar-16,railcar,2,Foxford,20:57,20:57
+2,"Direct trains, with a Manulla loop",ballina_railcar-16,railcar,3,Manulla Junction,21:13,
 2,"Direct trains, with a Manulla loop",6099_7738,main,1,Ballyhaunis,,20:48
 2,"Direct trains, with a Manulla loop",6099_7738,main,2,Claremorris,21:03,21:03
 2,"Direct trains, with a Manulla loop",6099_7738,main,3,Manulla Junction,21:16,21:16
 2,"Direct trains, with a Manulla loop",6099_7738,main,4,Castlebar,21:23,21:23
 2,"Direct trains, with a Manulla loop",6099_7738,main,5,Westport,21:41,
-2,"Direct trains, with a Manulla loop",ballina_railcar-24,railcar,1,Westport,,20:54
-2,"Direct trains, with a Manulla loop",ballina_railcar-24,railcar,2,Castlebar,21:07,21:08
-2,"Direct trains, with a Manulla loop",ballina_railcar-24,railcar,3,Manulla Junction,21:14,21:18
-2,"Direct trains, with a Manulla loop",ballina_railcar-24,railcar,4,Manulla Junction,21:18,21:18
-2,"Direct trains, with a Manulla loop",ballina_railcar-24,railcar,5,Foxford,21:32,21:32
-2,"Direct trains, with a Manulla loop",ballina_railcar-24,railcar,6,Ballina,21:45,
-2,"Direct trains, with a Manulla loop",ballina_railcar-25,railcar,1,Ballina,,22:00
-2,"Direct trains, with a Manulla loop",ballina_railcar-25,railcar,2,Foxford,22:11,22:11
-2,"Direct trains, with a Manulla loop",ballina_railcar-25,railcar,3,Manulla Junction,22:27,
+2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,1,Manulla Junction,,21:18
+2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,2,Foxford,21:32,21:32
+2,"Direct trains, with a Manulla loop",ballina_railcar-17,railcar,3,Ballina,21:45,
 2,"Direct trains, with a Manulla loop",6099_7750,main,1,Ballyhaunis,,22:01
 2,"Direct trains, with a Manulla loop",6099_7750,main,2,Claremorris,22:15,22:19
 2,"Direct trains, with a Manulla loop",6099_7750,main,3,Manulla Junction,22:31,22:32
 2,"Direct trains, with a Manulla loop",6099_7750,main,4,Castlebar,22:38,22:38
 2,"Direct trains, with a Manulla loop",6099_7750,main,5,Westport,22:56,
-2,"Direct trains, with a Manulla loop",ballina_railcar-26,railcar,1,Manulla Junction,,22:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-26,railcar,2,Foxford,22:47,22:47
-2,"Direct trains, with a Manulla loop",ballina_railcar-26,railcar,3,Ballina,23:00,
+2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,1,Ballina,,22:02
+2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,2,Foxford,22:13,22:13
+2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,3,Manulla Junction,22:29,22:29
+2,"Direct trains, with a Manulla loop",ballina_railcar-18,railcar,4,Manulla Junction,22:29,
+2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,1,Manulla Junction,,22:34
+2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,2,Manulla Junction,22:34,22:34
+2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,3,Foxford,22:48,22:48
+2,"Direct trains, with a Manulla loop",ballina_railcar-19,railcar,4,Ballina,23:01,
