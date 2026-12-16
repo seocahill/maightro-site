@@ -38,6 +38,8 @@ The proposal has two parts. The figures count main line trains at Manulla that h
 | 1 | Re-time the Ballina railcar and add 4 short trips (18 to 22 a day) | About 2 hours a day of extra railcar running | 8 of 11 |
 | 2 | Run two Dublin–Westport trains later in Mayo: the 08:05 from Ballyhaunis by 4 minutes (Manulla 08:36), and the 10:07 by 29 minutes (Manulla 11:05) | Two path changes east of Ballyhaunis, for Irish Rail to assess | 11 of 11 |
 
+**Update, 16 December 2026.** Re-run with the Thursday freight trains kept (the 11:10 XPO from Ballina and the timber train from Waterford), the 5-minute version meets 10 of the 11 main line trains both ways. A passing loop at Manulla brings it back to all 11. See the [appraisal update](/reports/appraisal.html) and the [proposal](/proposal.html#loop-benefits).
+
 The full result needs two 3-minute turnarounds at Ballina in the morning, at 08:04–08:07 and 10:33–10:36. Every other turnaround is 4 minutes or more. Irish Rail's shortest turnaround for this railcar today is 5 minutes, at Manulla. With 5-minute turnarounds throughout, all 11 trains still connect if a different pair of trains moves: the 07:15 Westport to Dublin leaves 6 minutes earlier (07:09), and the 10:07 from Ballyhaunis runs 31 minutes later. Journey times stay at 48 to 55 minutes.
 
 **Ballina to Westport**

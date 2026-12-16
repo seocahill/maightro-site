@@ -57,9 +57,27 @@ Option 1a is the only option that connects every main line train both ways with 
 | Option 1a, 3-minute turns | As above, but the two moves are the 08:05 from Ballyhaunis 4 min later and the 10:07 29 min later | 6 (53–55) | 5 (48–49) | 11 of 11 | 22 |
 | Through running | The railcar may also run to Westport | 5 (52–78) | 4 (48–63) | 5 of 11 | 26 |
 
-A connection counts if the change at Manulla takes 2 to 30 minutes, or 2 to 10 minutes for Option 1a. Through running is the best timetable found in 90 seconds, not proven best, and it needs a passing loop to do better. Option 1a matches the original Maytró study's Option 1a (2023), which was produced by a different method.
+A connection counts if the change at Manulla takes 2 to 30 minutes, or 2 to 10 minutes for Option 1a. Through running is the best timetable found in 90 seconds, not proven best. The section below re-tests the options with freight and a passing loop at Manulla. Option 1a matches the original Maytró study's Option 1a (2023), which was produced by a different method.
 
 Irish Rail's shortest turnaround for this railcar today is 5 minutes, so the 5-minute version is the base case. Both versions move two main line trains, which Irish Rail would need to assess east of Ballyhaunis.
+
+## Update: freight and a Manulla loop (16 December 2026)
+
+We re-ran the options on the timetable for Thursday 17 December 2026 with three things the first runs left out. The Thursday freight trains are now kept: the XPO container train from Ballina at 11:10 and the timber train from Waterford, from the [Irish Railway Record Society Journal](https://www.irrs.ie/) (June and October 2026), with their times in Mayo estimated. A Ballina–Westport train now takes 3 minutes to reverse at Manulla. And the railcar may run out to Castlebar and back, as in the original Maytró model.
+
+| Option | Ballina → Westport, trains a day (minutes) | Westport → Ballina | Ballina ↔ Castlebar, each way | Castlebar → Westport | Main line trains connecting both ways | Main line trains moved | Extra train-km a day |
+|---|---|---|---|---|---|---|---|
+| Today | 3 (54–58) | 3 (49–50) | 3 | 6 | 6 of 11 | none | 0 |
+| Option 1a, 5-minute turns | 5 (53–55) | 5 (48–51) | 5 | 6 | 10 of 11 | 2 | 133 |
+| **Option 1a with a Manulla loop** | **6 (53–55)** | **5 (49–51)** | **6 and 5** | **6** | **11 of 11** | **2** | **133** |
+| Option 2: direct trains with a Manulla loop | 6 (55–78), 2 direct | 7 (51–82), 2 direct | 8 | 11 | 3 of 11 | none | 308 |
+
+- **Freight costs Option 1a one connection** unless there is a loop at Manulla. With the loop it meets all 11 main line trains both ways, at the same running cost.
+- **Direct trains need the loop and trade connections for coverage.** Option 2 nearly doubles Castlebar–Westport and gives Ballina–Castlebar 8 trains each way without moving a main line train. But the railcar is away from Manulla when most main line trains call. It runs about €1.3m to €6.7m a year (€5.0m central) on the cost basis below.
+- **Changing trains deters passengers.** British evidence puts a rail-to-rail change at the equivalent of about 20 to 40 extra minutes of travel ([Wardman and Hine, 2000](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf)), and finds the standard industry allowance too low by about 75% ([Wheat and Wardman, 2017](https://eprints.whiterose.ac.uk/id/eprint/107059/)). The demand figures below don't include this, so they understate direct trains.
+- **The loop's capital cost** is not estimated here. It needs Irish Rail's survey of the site.
+
+Option 1a and Option 1a with the loop are proven best on the model's score. Option 2 is the best found in 5 minutes, not proven best; other runs found 5 to 7 trains each way between Ballina and Westport. Full timetables for every option are on the [journey planner](/journeys.html) and [timetable](/timetable.html) pages.
 
 ## Costs
 
@@ -117,7 +135,7 @@ The biggest risk is the two main line moves, because the model cannot see the ma
 |---|---|---|
 | Main line moves east of Ballyhaunis | Each version moves two trains, by up to 31 minutes. They may clash with other trains, crossings or the Dublin end. | Irish Rail path check on the Dublin–Westport line. |
 | Unit diagrams at Westport | A train arriving later may form a later departure from Westport. The model does not link them. | Check the rolling stock diagrams. |
-| Freight on the Ballina branch | Freight paths are not public, so none are reserved in the model. | Overlay the freight working timetable. |
+| Freight on the Ballina branch | The working timetable is not public. The Thursday freight trains are now kept, with their Mayo times estimated from the IRRS Journal. They cost Option 1a one connection without a Manulla loop. | Overlay the freight working timetable. |
 | Crew shifts | 108 more railcar minutes a day may need a longer or extra shift. That is the difference between the low and high cost. | Check the crew roster. |
 | Turnaround time | The 3-minute version needs turnarounds below today's 5-minute minimum. | Use the 5-minute version, which needs none. |
 | Reliability | With 2–10 minute changes, a late main line train can break a connection. | Agree how long the railcar waits for a late train, as it does today. |
@@ -132,7 +150,7 @@ Take Option 1a with 5-minute turnarounds forward to an Irish Rail timetable chec
 1. **Irish Rail:** check the two main line moves east of Ballyhaunis, the Westport unit diagrams, branch freight paths and the crew roster.
 2. **NTA and the Department of Transport:** agree the extra running for about €0.6m to €2.9m a year, subject to that check, and support a trial.
 3. **Mayo County Council:** confirm the fit with Objective MTO 18, and help count demand from schools and employers in Ballina and Castlebar.
-4. **Before any wider option:** through running does not beat Option 1a on today's track. Revisit it when the passing loops under the Rail Project Prioritisation Strategy are designed.
+4. **Irish Rail:** survey Manulla Junction for a passing loop. It secures every connection for Option 1a with freight running, makes direct Ballina–Castlebar–Westport trains possible, and lets main line trains cross at Manulla.
 
 ## Sources
 
@@ -143,4 +161,7 @@ Take Option 1a with 5-minute turnarounds forward to an Irish Rail timetable chec
 - [NTA summary of the Transport Appraisal Framework](https://www.nationaltransport.ie/wp-content/uploads/2024/08/New-TAF-NTA-summary-bulletin-Final_2024Update.pdf)
 - [Ballina branch line](https://en.wikipedia.org/wiki/Ballina_branch_line)
 - [Connaught Telegraph, 4 April 2026](https://www.con-telegraph.ie/2026/04/04/mayo-commuters-late-for-work-and-school-due-to-irish-rail-timetable/)
-- Timetables: Irish Rail GTFS feed via the NTA, Thursday 10 December 2026, run through the Maytró engine ([github.com/seocahill/maightro](https://github.com/seocahill/maightro))
+- [Wardman and Hine (2000), Costs of Interchange: A Review of the Literature](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf)
+- [Wheat and Wardman (2017), Effects of timetable related service quality on rail demand](https://eprints.whiterose.ac.uk/id/eprint/107059/)
+- Irish Railway Record Society Journal, freight notes, June 2026 and No. 221 (October 2026)
+- Timetables: Irish Rail GTFS feed via the NTA, Thursday 10 December 2026 (and 17 December 2026 for the update), run through the Maytró engine ([github.com/seocahill/maightro](https://github.com/seocahill/maightro))
