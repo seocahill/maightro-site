@@ -3,60 +3,49 @@
 title: "Motivation"
 date: 2023-04-12 09:00 UTC
 tags: articles
-description: "Why I built Maytró, and how a local rail service for Mayo fits national and county policy."
+description: "Why I built Maytró, why Mayo doesn't have a useful local train service yet, and how one fits national and county policy."
 ---
 
 # Motivation
 
-“Maytró” (this website) is conceived to be both practical and aspirational. At heart it’s a rail journey planner for Mayo. Its other purpose is to demonstrate concretely how easy it would be to provide significantly more useful local rail services than those currently offered.
+Maytró is a rail journey planner for Mayo, and a worked example of a better local service. It shows today's trains next to a timetable that uses the same railcar and track to connect Mayo's towns with each other, not only with Dublin.
 
-The name is a portmanteau of Mayo and metro with a fada thrown in for good measure! The original project, the inspiration for this proposal, was called "Mayolink".
-
-The actual service itself as mentioned [elsewhere](/articles/history.html) has been going since 2007. “Phase 1” (let’s hopefully call it!) covers a grand total of 15 miles between Foxford and Ballina. There are eight trains each way, the first one leaving Ballina at 5:05 and the last one arriving back in Ballina 21:32. The interval between each train in either direction is about 2 hours on average. This makes it a more frequent service than any available in Limerick, Galway or Waterford, numbers three to five of Ireland’s most populous cities. It’s a glimpse of what the service could really be like, if it was operated in a way that sought to maximize available resources.
-
-It is possible today to get as far as Westport but the service is an afterthought to say the least. There are a handful of viable connections each way, three in the evening from Ballina (none before 3pm) and a couple before lunch from Westport and one in the evening. The travel time is competitive but could be much better (50-55 mins or about 65 km/h on average), there is the penalty of a modal change (though the connection is guaranteed) and day returns are not really doable. It’s just about better than nothing but people do use it nevertheless. Even for something as simple as a Mayo match in Castlebar, it’s not really usable. (The [journey times](/journeys.html) page shows today's connections.)
+The name joins Mayo and metro, with a fada. It follows Mayolink, the campaign that won today's Ballina railcar service in 2007.
 
 ## Why I built this site
 
-It was probably the following (excellent) tweet I spotted some time ago that first got me thinking about a local Mayo rail service again:
+I was part of the group that campaigned for Mayolink in the early 2000s, and the [history page](/articles/history.html) tells that story. The service that began in 2007 was a start, but it was timed around Dublin trains rather than journeys within Mayo, and that has not changed.
+
+A 2021 post from 15-Minute Westport brought the idea back for me:
 
 > Something we're discussing locally is the creation of a frequent, reliable rail service for Mayo. Three shuttle trains, meeting in Manulla, could provide an hourly service linking six towns (1/3 of Mayo's population). Don't be fooled by the name - we're serious about this. [#MART](https://twitter.com/hashtag/MART?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/d1d7LW7rZu](https://t.co/d1d7LW7rZu)
 >
 > — 15-Minute Westport (@15minWestport) [April 2, 2021](https://twitter.com/15minWestport/status/1377996729006616580?ref_src=twsrc%5Etfw)
 
-Perhaps this was the final motivation required to build the Maytró site, that is to raise awareness of alternative approaches to solving Mayo's transport problems, solutions that leverage existing, under-utilised infrastructure. That and the fact that I have a [personal involvement](/articles/history.html) in the delivery of the current service, imperfect as it is.
+This site is my attempt to show, with real timetables, what Mayo's existing railway could do. The timetables come from an open scheduling model that anyone can check or re-run ([how it works](/articles/how-it-works.html)).
 
-## Policy
+## Mayo's railway today
 
-No public service will happen unless it is Government policy, and there is lots of relevant policy, past and present, squarely behind Maytró.
+Five of Mayo's six largest towns are on a railway that is open every day: Castlebar, Ballina, Westport, Claremorris and Ballyhaunis. With Foxford, the six railway towns are home to about 38,500 people, 28% of the county ([Census 2022](https://westerndevelopment.ie/insights/changing-town-populations-in-the-western-region-in-census-2022/)). Their surrounding areas add more.
 
-### The National Spatial Strategy
+But the timetable is built around Dublin. The Ballina railcar shuttles to Manulla Junction to meet Dublin–Westport trains, and its times follow theirs. Today Ballina has a usable train to Castlebar or Westport in 3 hours of the day. The first connection reaches Ballina at 09:07, too late for school or a 9am start. About 1,100 people commute between the Ballina and Castlebar areas, and public transport carries under 1% of them ([Western Development Commission](https://westerndevelopment.ie/wp-content/uploads/2024/09/Castlebar-labour-catchment.pdf)). The [journey times](/journeys.html) page shows today's connections.
 
-Starting with the recent past, [The National Spatial Strategy (2002 - 2022)](https://npf.ie/nss/) while by no means flawless, was the superior predecessor of the current National Planning Framework which will exacerbate already extreme centralization, to the benefit of no-one except the city rentiers. The NSS focused on redressing the imbalances of Dublin-centric unconstrained growth, fostering regional development by clustering smaller towns together to create something akin to city scale or a counter balance to prevailing centrifugal forces at least. Among the secondary ‘hubs’ identified was Ballina-Castlebar, a sociopolitical concept that sadly never got off the ground. As was the case with most of the putative hubs and gateways in the NSS, Dublin ate their lunch. Needless to say utilizing the idle railway between the two towns a bit better (or at all) might have helped to make a meaningful connection between the two something more than an aspiration. In conventional urban areas, after all, it is almost always the local genus of metro, that embodies both the real and symbolic nervous system connecting the disparate parts of the urban.
+## Why it hasn't happened
 
-### The Climate Action Plan
+If a better service is cheap and the plans support it, it's fair to ask why it doesn't exist. There are real reasons, though none of them is fixed:
 
-The [updated climate action plan](https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2023/) is a low detail document with plenty of big figures, most relevant being percentage cuts in private transport emissions. Vague references are made to increased rail “in the cities” with the headline scheme that’s not in Dublin, being in Cork. Schemes that require hardhats, juicy private tenders and will happen in the future, if they do at all. Why not make use of existing rail resources to cut emissions tomorrow instead of in five years? Why do regions have to wait for “the cities” to get their act together? Maytró is better than a shovel-ready project as no shovel is required! People who live outside "the cities" would be less cynical about climate action plans if existing services were run in a way that could enable them to drive less. Maytró would be climate policy made climate action, something that is sorely needed.
+- **No one plans journeys within Mayo.** The NTA funds the service and Irish Rail runs it, and the timetable is planned around the Dublin line. Mayo County Council supports more frequent trains but has no role in setting the timetable.
+- **Single track.** Trains can only pass each other at loops. Manulla Junction has had no loop since 2008, so the Ballina railcar can't run through to Castlebar and Westport without blocking Dublin trains.
+- **Extra trips cost money.** The railcar and track are already there, but more trips need more crew hours. The [screening appraisal](/reports/appraisal.html) puts the running cost at €0.6m to €2.9m a year, depending on crew shifts.
+- **Freight.** Freight trains to and from Ballina use the same single track, and any new timetable has to leave room for them.
 
-### The Mayo County Development Plan
+The [proposal](/proposal.html) works within these limits. Its first step re-times the existing railcar, adds four short trips a day and moves two main line trains a few minutes within Mayo. The railcar then meets every Dublin–Westport train at Manulla in both directions, and commuting between Ballina and Castlebar becomes possible for the first time. It needs no new trains or track. A passing loop at Manulla would come later, and the Department of Transport's [Rail Project Prioritisation Strategy](https://www.gov.ie/en/department-of-transport/press-releases/ministers-welcome-publication-of-rail-project-prioritisation-strategy/) (2025) already identifies passing loops on this route.
 
-Mayo county council is unequivocally in favour of Mayo commuter rail as outlined in [the Mayo County Development Plan 2022-2028](https://www.mayo.ie/planning/county-development-plans/2022-2028) which proposes, inter alia:
+## Why rail, and not only buses
 
-> To support and encourage the provision of a high-quality rail network and service (including commuter services) and ancillary works for passenger and freight carriage to, from and within the county, where it can be demonstrated that the development will not have significant adverse effects on the environment including the integrity of the Natura 2000 network.
-> -- <cite>Policy MTP 19, p121</cite>
+Buses matter, and most of Mayo will always rely on them. TFI Local Link [route 454](https://www.transportforireland.ie/news/tfi-local-link-mayo-launches-new-bus-service-connecting-ballina-to-castlebar/) has run between Ballina and Castlebar since 2023, with three return trips a day via Crossmolina and Pontoon. But the railway between Ballina, Castlebar and Westport is already built, signalled, staffed and running every day. Using it better costs running time, not construction.
 
-> To liaise with and encourage Iarnród Éireann to: (a) Continue investment in rail freight facilities at Ballina & Westport (existing) and Claremorris & Castlebar (as potential freight hubs). (b) Increase frequency of commuter services on the mainline rail network between Westport, Castlebar and Ballina.
-> -- <cite>Objective MTO 18 p122</cite>
-
-In this, their flagship policy document, Mayo county council accurately diagnose the problematic nature of the current service and prescribe a sensible and straightforward solution.
-
-> The low frequency of current rail services in Mayo, renders rail travel an unviable transport option for daily commuters. Increased frequency of rail services and a greater integration of bus and rail services would provide for enhanced services and would facilitate the transfer from private car to bus and rail.
-
-What a pity that in the hypercentralized, technocratically ruled society we live in today, there is no room for local politicians to directly deliver local services that would support national policy objectives.
-
-### Connecting Ireland
-
-The [Connecting Ireland Mobility Plan](https://www.nationaltransport.ie/connecting-ireland/) mandates local bus services for all towns with a population over 10,000. In countries with well functioning regional public transport, modes complement each other creating a network effect as opposed to ignoring or "competing" against each other. Maytró should therefore connect with local buses at Ballina and Castlebar, necessary given the natural hinterland of the former and the spread out topography of the latter.
+The two work best together. The Mayo County Development Plan calls for "a greater integration of bus and rail services". Local buses that meet trains at Ballina and Castlebar would carry the railway's reach into the towns' surrounding areas. These are two sketches of what that could look like.
 
 <div class="not-prose my-6">
 <figure class="linemap max-w-[520px]">
@@ -98,36 +87,56 @@ The [Connecting Ireland Mobility Plan](https://www.nationaltransport.ie/connecti
 </figure>
 </div>
 
-### The night-time economy
+## Policy
 
-Another aspect of Maytró is the ambition to run early and late. Citizens should be able to use the service not just for daytime appointments but also for leisure and nocturnal entertainment. This is also consistent with current Government policy. The recent report from the [Night Time Economy Taskforce](https://www.gov.ie/en/publication/c1ba7-report-of-the-night-time-economy-taskforce/) (which the current government has committed to implement) speaks about “Public transport as an essential support for the NTE” and recommends “Additional Night-Time Economy services in rural areas”. An interesting thought experiment is to consider the difference between jumping on a train to go from a bar in one part of Berlin or London to a bar in another, a trip that could take 45 minutes or longer. Is there any reason why one wouldn't do the same in Mayo assuming Maytró existed, was similarly affordable and ran at night?
+A local rail service needs public policy behind it before it can happen. Plenty of current policy points the same way.
 
-### The Economy of Mayo
+### Regional planning
 
-Which brings me onto the last policy document I want to refer to here: John Bradley’s excellent [“Economy of Mayo”](https://275314da-a8aa-42f3-b679-4f2bff339c95.filesusr.com/ugd/33065c_ab5dd92d603d4dac9b205634d153745e.pdf). EOM reflects on the intersection between the real economy in Mayo and the policy that frames it, challenging popular misconceptions with data based conclusions and offering insights into where improvements can be made. Chapter 8 “Towards a County Spatial & Economic Strategy”, is particularly salient in terms of some of the arguments I’ve made for Maytró. In it Dr. Bradley identifies public transport connectivity as...
+The [National Spatial Strategy](https://npf.ie/nss/) (2002) paired Ballina and Castlebar as a linked hub. That hub never really developed, but the idea has lasted. The [Northern and Western Regional Spatial and Economic Strategy](https://www.nwra.ie/rses/) (2020–2032) names Ballina and Castlebar as Key Towns, with Westport linked to Castlebar, and calls for Local Transport Plans for them. Mayo County Council has since completed plans for [Castlebar](https://www.mayo.ie/en-ie/your-council/services/road-services/transport-plans/castlebar-local-transport-plan) (2024), Ballina and Westport (2025).
 
-> …’the best way to encourage the evolution of a new enterprise sector in Mayo… to link its smaller towns in such a way that the grouping takes on some of the functional characteristics of larger “virtual” towns…improvements will require imaginative and flexible policies and are likely to be relatively low cost when compared to the construction costs of motorways”.
+The [revised National Planning Framework](https://cdn.npf.ie/wp-content/uploads/National-Planning-Framework-First-Revision-April-2025.pdf) (2025) reaffirms balanced regional development, with half of national growth planned for towns, villages and rural areas rather than the five cities. Towns that work together, linked by frequent trains, are one way to make that growth stick.
 
-There is much to say on this idea of a virtual city, or as I would think of it, the distributed urban, as a counterpoint to what I believe are anachronistic views on the benefits of urbanization and large cities, but I don’t want to digress from Maytró too much here. I’ll finish by mentioning a success marker Bradley highlights, namely “retaining existing young people in the county” and “attracting returning Mayo people to live and work in the county”. In other words people who migrate to the city. Cities are made up of villages and towns in the same way a county like Mayo is, and citizens love to find their village within the hive of the city. The difference between rural and urban villages is the level of connectivity and the convenience of it in particular, “the death of distance”, as Dr. Bradley refers to it.
+### The Mayo County Development Plan
 
-Imagine how much more interesting Mayo would become to young people if nights out were not confined to your own, dreary town. With a well functioning Maytró each town would in effect become a “neighbourhood” - as the more exciting parts of cities are nowadays marketed - and could be explored at will, cheaply and quickly. And what neighbourhoods they would be! These familiar yet distinctive clusters of homes, pubs, businesses, lanes, streets, squares and bridges. Situated on or separated by magnificent rivers, beaches, bays, lakes, forest and parkland. Quite a contrast from the unloved gray inbetweens of the ‘hip’ urban villages that city dwellers and easyjetters flock to. These built patterns that are truly alive if perhaps dormant, in sympathy with [_the timeless way of building_](https://en.wikipedia.org/wiki/The_Timeless_Way_of_Building), in juxtaposition to busy but dead places like Silicon Docks [and their ilk](https://waterfordnorthquays.ie/buildings/), the developer way of building.
+The [Mayo County Development Plan 2022–2028](https://www.mayo.ie/planning/county-development-plans/2022-2028) supports commuter rail within the county:
 
-Although this is purely an exercise in creative thinking the effect of imagining the same constitutive elements in a different context can be transformative in reality. As Bradley explains:
+> To support and encourage the provision of a high-quality rail network and service (including commuter services) and ancillary works for passenger and freight carriage to, from and within the county, where it can be demonstrated that the development will not have significant adverse effects on the environment including the integrity of the Natura 2000 network.
+> -- <cite>Policy MTP 19, p121</cite>
 
-> ‘The Wild Atlantic Way showed how better “framing” can produce extraordinary results without extraordinary expenditure.’
+> To liaise with and encourage Iarnród Éireann to: (a) Continue investment in rail freight facilities at Ballina & Westport (existing) and Claremorris & Castlebar (as potential freight hubs). (b) Increase frequency of commuter services on the mainline rail network between Westport, Castlebar and Ballina.
+> -- <cite>Objective MTO 18 p122</cite>
 
-I propose that Maytró could have a similar transformative effect on the perception of our towns.
+It also describes the problem plainly:
+
+> The low frequency of current rail services in Mayo, renders rail travel an unviable transport option for daily commuters. Increased frequency of rail services and a greater integration of bus and rail services would provide for enhanced services and would facilitate the transfer from private car to bus and rail.
+
+### Transport and climate
+
+The [National Sustainable Mobility Policy](https://assets.gov.ie/static/documents/sustainable-mobility-policy.pdf) (2022) has a goal for regional and rural areas: local routes integrated with better regional bus and rail services. The [Climate Action Plan](https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2023/) turned this into a target of 130% more daily public transport journeys by 2030. Most measures that could deliver it need years of construction. A better timetable could start at the next timetable change.
+
+On the railway itself, the [All-Island Strategic Rail Review](https://www.gov.ie/en/department-of-transport/publications/all-island-strategic-rail-review/) (2024) aims for at least one train every two hours between regional centres, and the Rail Project Prioritisation Strategy identifies passing loops on the Westport and Ballina lines.
+
+## Beyond commuting
+
+Commuting is the strongest case, but not the only one. In [Economy of Mayo](https://275314da-a8aa-42f3-b679-4f2bff339c95.filesusr.com/ugd/33065c_ab5dd92d603d4dac9b205634d153745e.pdf), the economist John Bradley argues that the best way to encourage new enterprise in Mayo is
+
+> to link its smaller towns in such a way that the grouping takes on some of the functional characteristics of larger "virtual" towns… improvements will require imaginative and flexible policies and are likely to be relatively low cost when compared to the construction costs of motorways.
+
+Planners sometimes call this "borrowed size": well-connected small towns can share some of the jobs, services and choice of a larger town while keeping their own character. Bradley's measures of success include "retaining existing young people in the county" and "attracting returning Mayo people to live and work in the county".
+
+Trains that run early and late would help with that, letting people use the railway for evenings out as well as for work and appointments. The [Night Time Economy Taskforce](https://www.gov.ie/en/publication/c1ba7-report-of-the-night-time-economy-taskforce/) calls public transport "an essential support for the NTE" and recommends "additional Night-Time Economy services in rural areas". With a frequent service, each town becomes something like a neighbourhood of a larger, spread-out place, with its own streets, pubs, rivers and shoreline, a short train ride from the others.
+
+Bradley also points to the Wild Atlantic Way:
+
+> The Wild Atlantic Way showed how better "framing" can produce extraordinary results without extraordinary expenditure.
+
+A local railway could do something similar for how Mayo's towns are seen, by visitors and by the people who live in them.
 
 ## Summing up
 
-Maytró is a simple idea that could be massively progressive for Mayo. Whether a matter of historical luck or perspicacious design, Mayo has been left with five of its six largest towns linked directly by rail. Up to half the county's population could be benefiting from high quality public transport. This would have a transformative effect on the collective perception of the county from within and without.
+Mayo has a railway linking five of its six largest towns, and a railcar that already runs all day. Re-timing it would connect every Dublin–Westport train with Ballina and make commuting between Ballina and Castlebar possible, with no new trains or track. A loop at Manulla would then allow through trains from Ballina to Castlebar and Westport.
 
-Maytró fits neatly into national and local policy frameworks both current and past. It requires little extra resourcing, it is rather about adopting a new mental model, defining new, heightened expectations around what level of service the Irish public can expect, outside Dublin.
+Regional strategy, the county plan and national transport and climate policy all support this. What's missing is a timetable planned for journeys within Mayo, and the [submission to the NTA](/reports/nta-submission.html) asks for exactly that.
 
-While other regional cities are starting to talk about implementing local rail services (and that is both welcome and overdue), there is no reason why Mayo should have to wait at the back of the line. Mayo is ready to lead, this project is ready to go. The first step, re-timing the Ballina railcar, needs no new trains or track.
-
-In my opinion it would be infinitely more beneficial for Mayo if its railways changed focus to knitting local urban settlements together into a whole (as happens in a traditional city) instead of delivering people to Dublin. The last number of decades has seen knowledge freed from physical centralization. This was followed during the pandemic by the distribution of the workplace, long delayed due to resistance from rentiers and the manager-worker power dynamic but finally born out of necessity. The dominance of a single location in Ireland is an anachronism historically and it makes no sense under our current social conditions, yet our thinking around public transport provision is still wired that way.
-
-There is no reasonable obstacle to implementation of Maytró, which could be done almost immediately, [as the hastily convened arrangements for the visit of Joe Biden amply demonstrate](https://www.irishrail.ie/en-ie/news/President-Joe-Biden-visits-Ballina). If there's a will, there's a way.
-
-Twenty years ago the original Mayo delegation comprising TDs, urban and county councillors, IRD members and others managed to win the grudging concession that is the current service today, a foot in the door, if you will. I’m sure if such a delegation could be put together today to push the project forward again it would find a much more favourable reception.
+In 2003 a Mayo delegation of TDs, councillors and campaigners won the service that runs today. The next step is a timetable change.

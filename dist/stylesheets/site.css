@@ -1524,6 +1524,10 @@ a:hover {
   border-width: 0;
 }
 
+.fixed {
+  position: fixed;
+}
+
 .sticky {
   position: sticky;
 }
