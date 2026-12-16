@@ -70,7 +70,7 @@ We re-ran the options on the timetable for Thursday 17 December 2026 with three 
 | Today | 3 (54–58) | 3 (49–50) | 3 | 6 | 11 of 11 | 6 of 11 | none | 0 |
 | Option 1a, 5-minute turns | 5 (53–55) | 5 (48–51) | 5 | 6 | 11 of 11 | 10 of 11 | 2 | 133 |
 | **Option 1a with a Manulla loop** | **6 (53–55)** | **5 (49–51)** | **6 and 5** | **6** | **11 of 11** | **11 of 11** | **2** | **133** |
-| Option 2: direct trains with a Manulla loop | 6 (55–81), 3 direct | 7 (51–81), 4 direct | 7 | 12 | 11 of 11 | 2 of 11 | none | 312 |
+| Option 2: direct trains with a Manulla loop | 6 (55–81), 4 direct | 7 (51–81), 5 direct | 7 | 12 | 11 of 11 | 2 of 11 | none | 312 |
 
 - **Freight costs Option 1a one connection** unless there is a loop at Manulla. With the loop it meets all 11 main line trains both ways, at the same running cost.
 - **Direct trains need the loop, and keep every Dublin connection.** Option 2 doubles Castlebar–Westport and gives Ballina–Castlebar 7 trains each way without moving a main line train. All 11 Dublin connections are kept with 2 to 4 minute waits. What it gives up is the other direction, connections for travel within Mayo, because the railcar is often away towards Westport when a main line train calls. It runs about €1.3m to €6.7m a year (€5.0m central) on the cost basis below.

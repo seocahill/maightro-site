@@ -42,6 +42,29 @@ WARM_FROM = {"through_castlebar": "through"}
 FREIGHT = os.path.join(DATA, "freight", "thursday_2026.yaml")
 
 
+BRANCH = {"ballina", "foxford"}
+
+
+def join_through(rows):
+    """Join a railcar trip that ends at Manulla to the same railcar's next trip when it
+    leaves within 10 minutes for the other side of the junction (Ballina branch to
+    Castlebar and Westport, or back). The railcar only reverses there, so passengers
+    stay on: one train, not a change."""
+    out = []
+    for r in rows:
+        p = out[-1] if out else None
+        if (p and r["kind"] == p["kind"] == "railcar"
+                and p["id"].rsplit("-", 1)[0] == r["id"].rsplit("-", 1)[0]
+                and p["stops"][-1][0] == "manulla" == r["stops"][0][0]
+                and p["stops"][-1][1] is not None and r["stops"][0][2] is not None
+                and 0 <= r["stops"][0][2] - p["stops"][-1][1] <= 10
+                and bool({s[0] for s in p["stops"]} & BRANCH) != bool({s[0] for s in r["stops"]} & BRANCH)):
+            p["stops"] = p["stops"][:-1] + [[ "manulla", p["stops"][-1][1], r["stops"][0][2]]] + r["stops"][1:]
+        else:
+            out.append({**r, "stops": [list(s) for s in r["stops"]]})
+    return out
+
+
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--out", required=True)
@@ -85,6 +108,9 @@ def main(argv=None):
                 "kind": "main" if t.kind == "main" else "railcar",
                 "stops": [[net.stations[s.station].place, s.arr, s.dep] for s in t.stops],
             })
+        rows = [r for r in rows if r["kind"] != "railcar"] + join_through(
+            sorted((r for r in rows if r["kind"] == "railcar"),
+                   key=lambda r: (r["id"].rsplit("-", 1)[0], r["stops"][0][2] if r["stops"][0][2] is not None else r["stops"][0][1])))
         out["options"].append({
             "key": key, "engine": engine_name, "loops": loops, "label": label, "description": desc,
             "moved": [{"from": m["from"], "published": m["published"], "shift": m["shift"]}

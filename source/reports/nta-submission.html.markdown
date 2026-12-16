@@ -84,13 +84,15 @@ The loop also lets the railcar run direct to Castlebar and Westport, and turn sh
 
 | Ballina to Westport | Westport to Ballina |
 | --- | --- |
-| 05:06 to 06:01 (direct) | 06:06 to 07:00 |
+| 05:06 to 06:01 (direct) | 06:06 to 07:00 (direct) |
 | 07:06 to 08:01 (direct) | 08:06 to 09:01 (direct) |
 | 13:00 to 13:55 (direct) | 09:45 to 11:06 |
-| 16:12 to 17:09 | 15:12 to 16:03 (direct) |
+| 16:12 to 17:09 (direct) | 15:12 to 16:03 (direct) |
 | 19:27 to 20:48 | 17:15 to 18:06 (direct) |
 | 22:00 to 22:56 | 18:30 to 19:21 |
 |  | 20:54 to 21:45 (direct) |
+
+"Direct" means you stay on the railcar: it only reverses at Manulla. The others change there.
 
 British evidence puts the deterrent effect of a change of train at the equivalent of about 20 to 40 extra minutes of travel ([Wardman and Hine, 2000](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf); [Wheat and Wardman, 2017](https://eprints.whiterose.ac.uk/id/eprint/107059/)), so direct trains should attract more passengers than the same journeys with a change.
 

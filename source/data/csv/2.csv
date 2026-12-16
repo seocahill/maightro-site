@@ -12,11 +12,10 @@ option,option_name,train,kind,stop,station,arrive,depart
 2,"Direct trains, with a Manulla loop",6099_7599,main,5,Ballyhaunis,06:01,
 2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,1,Westport,,06:06
 2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,2,Castlebar,06:19,06:20
-2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,3,Manulla Junction,06:26,
-2,"Direct trains, with a Manulla loop",ballina_railcar-03,railcar,1,Manulla Junction,,06:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-03,railcar,2,Manulla Junction,06:33,06:33
-2,"Direct trains, with a Manulla loop",ballina_railcar-03,railcar,3,Foxford,06:47,06:47
-2,"Direct trains, with a Manulla loop",ballina_railcar-03,railcar,4,Ballina,07:00,
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,3,Manulla Junction,06:26,06:33
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,4,Manulla Junction,06:33,06:33
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,5,Foxford,06:47,06:47
+2,"Direct trains, with a Manulla loop",ballina_railcar-02,railcar,6,Ballina,07:00,
 2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,1,Ballina,,07:06
 2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,2,Foxford,07:17,07:17
 2,"Direct trains, with a Manulla loop",ballina_railcar-04,railcar,3,Manulla Junction,07:33,07:33
@@ -42,21 +41,19 @@ option,option_name,train,kind,stop,station,arrive,depart
 2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,1,Ballina,,09:33
 2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,2,Foxford,09:44,09:44
 2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,3,Manulla Junction,10:00,10:00
-2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,4,Manulla Junction,10:00,
+2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,4,Manulla Junction,10:00,10:06
+2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,5,Manulla Junction,10:06,10:12
+2,"Direct trains, with a Manulla loop",ballina_railcar-06,railcar,6,Manulla Junction,10:12,
 2,"Direct trains, with a Manulla loop",6099_7621,main,1,Westport,,09:45
 2,"Direct trains, with a Manulla loop",6099_7621,main,2,Castlebar,09:58,09:58
 2,"Direct trains, with a Manulla loop",6099_7621,main,3,Manulla Junction,10:04,10:04
 2,"Direct trains, with a Manulla loop",6099_7621,main,4,Claremorris,10:19,10:22
 2,"Direct trains, with a Manulla loop",6099_7621,main,5,Ballyhaunis,10:34,
-2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,1,Manulla Junction,,10:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-07,railcar,2,Manulla Junction,10:06,
 2,"Direct trains, with a Manulla loop",6099_7702,main,1,Ballyhaunis,,10:07
 2,"Direct trains, with a Manulla loop",6099_7702,main,2,Claremorris,10:21,10:23
 2,"Direct trains, with a Manulla loop",6099_7702,main,3,Manulla Junction,10:36,10:36
 2,"Direct trains, with a Manulla loop",6099_7702,main,4,Castlebar,10:42,10:42
 2,"Direct trains, with a Manulla loop",6099_7702,main,5,Westport,11:02,
-2,"Direct trains, with a Manulla loop",ballina_railcar-08,railcar,1,Manulla Junction,,10:12
-2,"Direct trains, with a Manulla loop",ballina_railcar-08,railcar,2,Manulla Junction,10:12,
 2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,1,Manulla Junction,,10:18
 2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,2,Castlebar,10:24,10:29
 2,"Direct trains, with a Manulla loop",ballina_railcar-09,railcar,3,Manulla Junction,10:35,10:39
@@ -97,14 +94,13 @@ option,option_name,train,kind,stop,station,arrive,depart
 2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,1,Ballina,,16:12
 2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,2,Foxford,16:23,16:23
 2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,3,Manulla Junction,16:39,16:39
-2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,4,Manulla Junction,16:39,
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,4,Manulla Junction,16:39,16:45
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,5,Castlebar,16:51,16:52
+2,"Direct trains, with a Manulla loop",ballina_railcar-15,railcar,6,Westport,17:09,
 2,"Direct trains, with a Manulla loop",6099_7657,main,1,Westport,,16:20
 2,"Direct trains, with a Manulla loop",6099_7657,main,2,Castlebar,16:33,16:33
 2,"Direct trains, with a Manulla loop",6099_7657,main,3,Claremorris,16:51,16:51
 2,"Direct trains, with a Manulla loop",6099_7657,main,4,Ballyhaunis,17:06,
-2,"Direct trains, with a Manulla loop",ballina_railcar-16,railcar,1,Manulla Junction,,16:45
-2,"Direct trains, with a Manulla loop",ballina_railcar-16,railcar,2,Castlebar,16:51,16:52
-2,"Direct trains, with a Manulla loop",ballina_railcar-16,railcar,3,Westport,17:09,
 2,"Direct trains, with a Manulla loop",6099_7719,main,1,Ballyhaunis,,17:08
 2,"Direct trains, with a Manulla loop",6099_7719,main,2,Claremorris,17:23,17:23
 2,"Direct trains, with a Manulla loop",6099_7719,main,3,Manulla Junction,17:37,17:38
@@ -132,11 +128,9 @@ option,option_name,train,kind,stop,station,arrive,depart
 2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,1,Ballina,,19:27
 2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,2,Foxford,19:38,19:38
 2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,3,Manulla Junction,19:54,19:54
-2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,4,Manulla Junction,19:54,
-2,"Direct trains, with a Manulla loop",ballina_railcar-21,railcar,1,Manulla Junction,,20:00
-2,"Direct trains, with a Manulla loop",ballina_railcar-21,railcar,2,Manulla Junction,20:00,
-2,"Direct trains, with a Manulla loop",ballina_railcar-22,railcar,1,Manulla Junction,,20:06
-2,"Direct trains, with a Manulla loop",ballina_railcar-22,railcar,2,Manulla Junction,20:06,
+2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,4,Manulla Junction,19:54,20:00
+2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,5,Manulla Junction,20:00,20:06
+2,"Direct trains, with a Manulla loop",ballina_railcar-20,railcar,6,Manulla Junction,20:06,
 2,"Direct trains, with a Manulla loop",ballina_railcar-23,railcar,1,Manulla Junction,,20:24
 2,"Direct trains, with a Manulla loop",ballina_railcar-23,railcar,2,Castlebar,20:30,20:31
 2,"Direct trains, with a Manulla loop",ballina_railcar-23,railcar,3,Westport,20:48,
