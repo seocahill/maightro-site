@@ -9,7 +9,7 @@ tags: articles
 
 “Maytró” (this website) is conceived to be both practical and aspirational. At heart it’s a rail journey planner for Mayo. Its other purpose is to demonstrate concretely, how easy it would be to provide significantly more useful local rail services than those currently offered.
 
-The name (apologies if obvious) is a combination of Mayo and metro and Maigh Eo agus méitreo i nGaeilge - "Maightreo" mar a thugaim air. The original project, the inspiration for this proposal, was called "Mayolink".
+The name is portmanteau of Mayo and metro with a fada thrown in for good measure! The original project, the inspiration for this proposal, was called "Mayolink".
 
 The actual service itself as mentioned [elsewhere](/articles/history.html) has been going since 2007. “Phase 1” (let’s hopefully call it!) covers a grand total of 15 miles between Foxford and Ballina. There are eight trains each way, the first one leaving Ballina at 5:05 and the last one arriving back in Ballina 21:32. The interval between each train in either direction is about 2 hours on average. This makes it a more frequent service than any available in Limerick, Galway or Waterford, numbers three to five of Ireland’s most populous cities. It’s a glimpse of what the service could really be like, if it was operated in a way that sought to maximize available resources.
 
@@ -23,14 +23,7 @@ It was probably the following (excellent) tweet I spotted some time ago that fir
 >
 > — 15-Minute Westport (@15minWestport) [April 2, 2021](https://twitter.com/15minWestport/status/1377996729006616580?ref_src=twsrc%5Etfw)
 
-Then a few months after I attended the Ballina-Westport county football final, an incredibly frustrating day and not just because of the result! I witnessed hoards of people piling into town from both ends of the track in their cars (including myself and my uncle), clogging up Castlebar as happens on every match day, with the station lying idle and adjacent to McHale park. [The frustration of residents regarding the current arrangements is on record](https://www.mayonews.ie/news/38427-match-day-parking-a-nightmare-for-residents
-) but I also thought of all the lost business for Castlebar. How nice it would be to have a pint or two before or after the match, maybe a bite to eat, to mingle and chat with other fans on the train. Instead matchday is all about the car: the search for parking; the rush up; trying to beat the traffic out of town and finally the tiring drive home, sometimes in dangerous weather conditions. Stress and haste - not the day out it should be.
-
-Leaving with our tail between our legs we passed the building site of the new bypass of the original bypass of Castlebar, a motorway terminating in Westport. I struggled to find any logical reasoning for this project. What will happen to the extra traffic when it reaches Westport? Is a motorway build (current cost estimate 350m euro) really justified? What lessons have been learned from the previous, failed Castlebar bypass? Was a public transport option considered by the NTA before greenlighting? How will it contribute to the legally mandated reduction in private transport emmissions?
-
-Perhaps this was the final motivation required to build the Maytró site, that is to raise awareness of alternative approaches to solving Mayo's transport problems, solutions that leverage existing, under-utilised infrastructure.
-
-The [journey planner](/) shows today's trains next to each Maytró option, and [the proposal](/proposal.html) sets out the proposal and what it needs.
+Perhaps this was the final motivation required to build the Maytró site, that is to raise awareness of alternative approaches to solving Mayo's transport problems, solutions that leverage existing, under-utilised infrastructure. That and the fact that I have a [personal involvement](/history) in the delivery of the current service, imperfect as it is.
 
 ### Policy
 
