@@ -13,7 +13,7 @@
     const s = t.stops; let i, j;
     for (i = 0; i < s.length; i++) if (s[i][0] === a && s[i][2] != null) break;
     if (i >= s.length) return null;
-    for (j = i + 1; j < s.length; j++) if (s[j][0] === b && s[j][1] != null) return { train: t, from: a, to: b, dep: s[i][2], arr: s[j][1] };
+    for (j = i + 1; j < s.length; j++) if (s[j][0] === b && s[j][1] != null) return { train: t, from: a, to: b, dep: s[i][2], arr: s[j][1], i, j };
     return null;
   }
 
