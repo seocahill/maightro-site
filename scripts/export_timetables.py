@@ -19,16 +19,27 @@ import sys
 from maytro_engine.cli import DATA, run_one
 from maytro_engine.scenario import load_scenarios
 
-# Shown on the site, in this order. "today" is the published timetable.
+# Shown on the site, in this order: (engine scenario, loops, key, label, description).
+# "today" is the published timetable.
 OPTIONS = [
-    ("status_quo", "today", "Today", "The published Irish Rail timetable."),
-    ("option_1a_5min_turns", "1a", "Better connections",
-     "Option 1a. The same Ballina railcar, re-timed with four extra short trips a day so it meets every "
-     "Dublin–Westport train at Manulla in both directions. No new trains or track."),
-    ("through", "2", "Direct to Westport",
-     "Option 2. The Ballina railcar may also run through to Castlebar and Westport, so there's no "
-     "change at Manulla."),
+    ("status_quo", [], "today", "Today", "The published Irish Rail timetable."),
+    ("option_1a_5min_turns", [], "1a", "Better connections",
+     "Option 1a. The same Ballina railcar, re-timed with four extra short trips a day so it meets "
+     "Dublin–Westport trains at Manulla in both directions. Two main line trains move within Mayo. "
+     "No new trains or track."),
+    ("option_1a_5min_turns", ["manulla"], "1a-loop", "Better connections, with a Manulla loop",
+     "Option 1a with a passing loop at Manulla. The loop lets the railcar keep every connection both "
+     "ways alongside the Ballina freight trains."),
+    ("through_castlebar", ["manulla"], "2", "Direct trains, with a Manulla loop",
+     "Option 2. With a passing loop at Manulla, the Ballina railcar also runs through to Castlebar and "
+     "Westport with no change, and turns some trips at Castlebar. No main line train moves."),
 ]
+
+# Through running with the Castlebar turnback is a bigger search; warm start it
+# from plain through running.
+WARM_FROM = {"through_castlebar": "through"}
+
+FREIGHT = os.path.join(DATA, "freight", "thursday_2026.yaml")
 
 
 def main(argv=None):
@@ -38,20 +49,30 @@ def main(argv=None):
     p.add_argument("--date")
     p.add_argument("--time-limit", type=float, default=90)
     p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--freight", default=FREIGHT, help="freight paths to keep (empty for none)")
+    p.add_argument("--merge", help="existing timetables.json whose other options are kept (with --only)")
     p.add_argument("--only", default="", help="comma separated engine scenario names")
     a = p.parse_args(argv)
     args = argparse.Namespace(gtfs=a.gtfs, date=a.date, time_limit=a.time_limit, workers=a.workers,
                               step=1, warm_start=True, out=None,
-                              railway=os.path.join(DATA, "railway.yaml"))
+                              railway=os.path.join(DATA, "railway.yaml"),
+                              freight=a.freight)
     allsc = load_scenarios(os.path.join(DATA, "scenarios.yaml"))
     only = {x for x in a.only.split(",") if x}
     out = {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
            "places": {}, "options": []}
-    for engine_name, key, label, desc in OPTIONS:
+    for engine_name, loops, key, label, desc in OPTIONS:
         if only and engine_name not in only:
             continue
         print(f"... {engine_name}", file=sys.stderr, flush=True)
-        sc, net, ev, trains, meta, info = run_one(engine_name, allsc[engine_name], args, [])
+        hint = None
+        if engine_name in WARM_FROM:
+            # the solver doesn't prove these best in the time allowed, so start
+            # from a simpler scenario's answer, which is always a valid timetable here
+            w = WARM_FROM[engine_name]
+            print(f"... {w} (warm start)", file=sys.stderr, flush=True)
+            hint = [t for t in run_one(w, allsc[w], args, loops)[3] if t.kind == "planned"]
+        sc, net, ev, trains, meta, info = run_one(engine_name, allsc[engine_name], args, loops, hint)
         out["gtfs"], out["date"] = meta["gtfs"], meta["date"]
         for s in net.stations.values():
             out["places"].setdefault(s.place, net.stations[s.place].name if s.place in net.stations else s.name)
@@ -65,13 +86,24 @@ def main(argv=None):
                 "stops": [[net.stations[s.station].place, s.arr, s.dep] for s in t.stops],
             })
         out["options"].append({
-            "key": key, "engine": engine_name, "label": label, "description": desc,
+            "key": key, "engine": engine_name, "loops": loops, "label": label, "description": desc,
             "moved": [{"from": m["from"], "published": m["published"], "shift": m["shift"]}
                       for m in (meta.get("moved") or [])],
             "status": (info or {}).get("status", "published"),
             "railcar_minutes": sum(v["running_minutes"] for v in ev.vehicles),
             "trains": rows,
         })
+    if a.merge:
+        with open(a.merge) as fh:
+            old = json.load(fh)
+        new = {o["key"]: o for o in out["options"]}
+        keep = {o["key"]: o for o in old["options"]}
+        keep.update(new)
+        order = [key for _e, _l, key, _lb, _d in OPTIONS]
+        out["options"] = [keep[k] for k in order if k in keep]
+        out["places"] = {**old.get("places", {}), **out["places"]}
+        out.setdefault("gtfs", old.get("gtfs"))
+        out.setdefault("date", old.get("date"))
     today = next((o for o in out["options"] if o["key"] == "today"), None)
     if today and not any(t["kind"] == "main" for t in today["trains"]):
         sys.exit(f"no main line trains on {out.get('date')} in {out.get('gtfs')}: is the date inside the feed?")

@@ -29,14 +29,15 @@ The Mayo timetable is built around Dublin. Today Ballina has a usable train to C
 
 ## What it would deliver
 
-| Trains a day, on the 10 December 2026 timetable | Today | Re-timed railcar | With a loop at Manulla |
-| --- | --- | --- | --- |
-| Ballina to Westport | 3 | 6 | 8 |
-| Westport to Ballina | 3 | 5 | 7 |
-| Castlebar to Westport | 6 | 6 | 12 |
-| Dublin trains meeting the Ballina railcar both ways | 6 of 11 | 11 of 11 |  |
+| Trains a day, Thursday 17 December 2026, with freight running | Today | Re-timed railcar | Re-timed, with a loop at Manulla | Direct trains, with a loop at Manulla |
+| --- | --- | --- | --- | --- |
+| Ballina to Westport | 3 | 5 | 6 | 6 |
+| Westport to Ballina | 3 | 5 | 5 | 7 |
+| Ballina to Castlebar | 3 | 5 | 6 | 8 |
+| Castlebar to Westport | 6 | 6 | 6 | 11 |
+| Dublin trains meeting the Ballina railcar both ways | 6 of 11 | 10 of 11 | 11 of 11 | 3 of 11 |
 
-Every Dublin connection Irish Rail guarantees today is kept. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+Every Dublin connection Irish Rail guarantees today is kept. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. Fares on the new journeys would bring back about €0.36m a year (central estimate), so the central net cost is about €1.8m. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run direct to Castlebar and Westport, which almost doubles Castlebar–Westport trains but meets fewer Dublin trains both ways. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
 
 ## Suggested wording for section 9.10
 
@@ -46,56 +47,59 @@ Every Dublin connection Irish Rail guarantees today is kept. The re-timed railca
 
 ### A. Proposed Ballina railcar timetable (measure 1)
 
-The existing railcar, re-timed with 22 trips a day instead of 18 and a 5-minute turnaround, as Irish Rail uses for this railcar today. Two main line trains move: the 07:15 Westport to Dublin leaves at 07:09, and the 10:07 from Ballyhaunis to Westport runs 31 minutes later.
+The existing railcar, re-timed with 22 trips a day instead of 18 and a 5-minute turnaround, as Irish Rail uses for this railcar today. Two main line trains move: the 07:15 Westport to Dublin leaves at 07:08, and the 09:45 Westport to Dublin at 09:17.
 
 | Ballina dep | Manulla arr | Manulla dep | Ballina arr |
 | --- | --- | --- | --- |
 | 05:06 | 05:33 | 05:38 | 06:05 |
-| 06:59 | 07:26 | 07:31 | 07:58 |
-| 08:03 | 08:30 | 08:35 | 09:02 |
-| 09:34 | 10:01 | 10:06 | 10:33 |
-| 10:38 | 11:05 | 11:10 | 11:37 |
-| 13:00 | 13:27 | 13:32 | 13:59 |
+| 06:58 | 07:25 | 07:30 | 07:57 |
+| 08:02 | 08:29 | 08:34 | 09:01 |
+| 09:06 | 09:33 | 09:38 | 10:05 |
+| 10:10 | 10:37 | 10:42 | 11:09 |
+| 12:59 | 13:26 | 13:31 | 13:58 |
 | 15:04 | 15:31 | 15:36 | 16:03 |
 | 17:09 | 17:36 | 17:41 | 18:08 |
-| 18:20 | 18:47 | 18:52 | 19:19 |
+| 18:22 | 18:49 | 18:54 | 19:21 |
 | 20:47 | 21:14 | 21:19 | 21:46 |
-| 22:02 | 22:29 | 22:34 | 23:01 |
+| 22:01 | 22:28 | 22:33 | 23:00 |
 
 Resulting journeys, changing at Manulla:
 
 | Ballina to Westport | Westport to Ballina |
 | --- | --- |
-| 08:03 to 08:57 (new) | 05:15 to 06:05 |
-| 10:38 to 11:33 (new) | 07:09 to 07:58 (new) |
-| 15:04 to 15:59 | 09:45 to 10:33 (new) |
-| 17:09 to 18:02 (new) | 13:10 to 13:59 |
-| 20:47 to 21:41 | 18:30 to 19:19 |
-| 22:02 to 22:56 |  |
+| 08:02 to 08:57 (new) | 05:15 to 06:05 |
+| 15:04 to 15:59 | 07:08 to 07:57 (new) |
+| 17:09 to 18:02 (new) | 09:17 to 10:05 (new) |
+| 20:47 to 21:41 | 13:10 to 13:58 |
+| 22:01 to 22:56 | 18:30 to 19:21 |
 
 ### B. Manulla loop: Ballina railcar running through (measure 2)
 
 The loop would restore what Manulla had until the 1960s: two platforms, joined to the main line at both ends. The Ballina platform track is extended past today's buffer stop and under the two-track road bridge to rejoin the main line, and a second crossover is added at the Westport end. Trains on the main line can then pass at Manulla, and the Ballina railcar can leave its platform in either direction. A loop at Balla would split the Claremorris–Castlebar section more evenly, but it would not help Ballina. A track diagram and the reasoning are on the [proposal page](/proposal.html#manulla). Arch clearance and loop length need a site survey.
 
-With a loop at Manulla, the railcar runs through to Castlebar and Westport on some trips. Times on the 10 December 2026 timetable:
+With the loop, the re-timed railcar meets all 11 Dublin trains both ways with the freight trains running, and Ballina gets a sixth train to Westport. The two main line moves change to the 08:05 from Ballyhaunis running 6 minutes later and the 09:45 Westport to Dublin leaving at 10:17.
+
+The loop also lets the railcar run direct to Castlebar and Westport, and turn short trips at Castlebar, with no main line train moved. One timetable the model found:
 
 | Ballina to Westport | Westport to Ballina |
 | --- | --- |
-| 05:06 to 06:04 | 06:10 to 07:02 |
-| 07:07 to 07:59 (direct) | 08:04 to 09:01 |
-| 11:10 to 12:02 (direct) | 12:07 to 12:55 (direct) |
-| 13:00 to 13:58 | 14:08 to 14:56 (direct) |
-| 15:01 to 15:59 | 17:18 to 18:06 (direct) |
-| 16:09 to 17:12 | 18:30 to 19:46 |
-| 19:51 to 20:43 (direct) | 20:48 to 21:45 |
-| 21:59 to 22:56 |  |
+| 05:06 to 06:03 | 06:08 to 07:00 |
+| 07:07 to 08:02 (direct) | 08:09 to 09:01 |
+| 13:41 to 14:36 (direct) | 09:45 to 11:05 |
+| 16:09 to 17:06 | 14:41 to 16:03 |
+| 19:31 to 20:49 | 17:15 to 18:06 (direct) |
+| 21:57 to 22:56 | 18:30 to 19:22 |
+|  | 20:54 to 21:45 (direct) |
+
+British evidence puts the deterrent effect of a change of train at the equivalent of about 20 to 40 extra minutes of travel ([Wardman and Hine, 2000](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf); [Wheat and Wardman, 2017](https://eprints.whiterose.ac.uk/id/eprint/107059/)), so direct trains should attract more passengers than the same journeys with a change.
 
 ### C. Method
 
-- **Data:** Irish Rail's published GTFS timetable for Thursday 10 December 2026, from the NTA's open data feed.
+- **Data:** Irish Rail's published GTFS timetable for Thursday 17 December 2026, from the NTA's open data feed.
+- **Freight:** the Thursday XPO and timber trains from the Irish Railway Record Society Journal (June and October 2026). Their times in Mayo are estimated.
 - **Model:** a scheduling model that plans the Mayo section (Ballyhaunis to Westport and the Ballina branch). Only one train may occupy a single-track section at a time, and trains can pass only at loops. Running times are taken from the published timetable.
 - **Checks:** every result is checked independently against the same rules, and the current published timetable passes them with no conflicts. Every Dublin connection Irish Rail guarantees today is kept.
-- **Not covered:** the main line east of Ballyhaunis, freight paths (not public) and crew rosters. These are for Irish Rail to confirm.
+- **Not covered:** the main line east of Ballyhaunis, Irish Rail's freight working timetable and crew rosters. These are for Irish Rail to confirm.
 
 ### D. Further detail
 

@@ -1,6 +1,6 @@
 ---
 title: Better connections on Mayo's railway
-description: The Westport and Ballina lines are timed mainly around trains to and from Dublin, which leaves few useful journeys between Mayo's own towns. Re-timing the Ballina railcar, with four extra short trips a day, would connect every Dublin–Westport train at Manulla with Ballina in both directions.
+description: The Westport and Ballina lines are timed mainly around trains to and from Dublin, which leaves few useful journeys between Mayo's own towns. Re-timing the Ballina railcar, with four extra short trips a day, would connect 10 of the 11 Dublin–Westport trains at Manulla with Ballina in both directions, and a passing loop at Manulla would make it all 11.
 ---
 <div class="wrap">
 <%= partial "partials/page_hero" %>
@@ -18,8 +18,9 @@ description: The Westport and Ballina lines are timed mainly around trains to an
     <table>
       <thead><tr><th>Option</th><th>What changes</th><th>Result</th><th>When</th></tr></thead>
       <tbody>
-        <% [["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and move two main line trains a few minutes within Mayo.", "6 trains Ballina to Westport, 5 back. 11 of 11 connections.", "Preferred"],
-            ["2", "Direct to Westport", "The same railcar also runs through to Castlebar and Westport, with no change at Manulla.", "Needs a passing loop at Manulla to beat Option 1a.", "After the loops"]].each do |k, t, d, n, tag| %>
+        <% [["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and move two main line trains a few minutes within Mayo.", "5 trains Ballina to Westport, 5 back. 10 of 11 main line trains met both ways, alongside the Ballina freight trains.", "Now"],
+            ["1a + loop", "Better connections, with a Manulla loop", "As 1a, with a passing loop at Manulla.", "6 trains Ballina to Westport, 5 back. 11 of 11 main line trains met both ways.", "Preferred"],
+            ["2", "Direct trains, with a Manulla loop", "The railcar also runs through to Castlebar and Westport, and turns some trips at Castlebar. No main line train moves.", "6 trains Ballina to Westport, 7 back, some direct. Castlebar–Westport trains almost double. Only 3 of 11 main line trains met both ways.", "Alternative"]].each do |k, t, d, n, tag| %>
           <tr>
             <td class="whitespace-nowrap"><strong><%= k %></strong></td>
             <td><strong><%= t %>.</strong> <%= d %></td>
@@ -29,7 +30,7 @@ description: The Westport and Ballina lines are timed mainly around trains to an
         <% end %>
       </tbody>
     </table>
-    <p>The <a href="/journeys.html?from=ballina&to=castlebar&option=1a">journey times</a> page compares the options journey by journey.</p>
+    <p>Figures are for Thursday 17 December 2026, with the Ballina freight trains running (see <a href="#method">how we tested this</a>). The <a href="/journeys.html?from=ballina&to=castlebar&option=1a">journey times</a> and <a href="/timetable.html?option=2">timetable</a> pages show every option train by train.</p>
     <p><strong>A note on scope.</strong> The original Maytró study also looked at a wider local network, with a second railcar between Claremorris and Westport and an extension to Ballyhaunis. We felt that was too much scope for this proposal, so it now concentrates on Ballina, Foxford, Castlebar and Westport, where the gains come from trains and track already in place. Claremorris and Ballyhaunis are on the Dublin line and stay connected to the Ballina railcar through the main line trains. They are also likely to gain from wider plans for the Dublin–Westport line: the <a href="https://www.gov.ie/en/department-of-transport/publications/all-island-strategic-rail-review/">All-Island Strategic Rail Review</a> aims for at least one train every two hours between regional centres, and the passing loops and new InterCity carriages now planned would help make that possible. The wider options remain in the <a href="https://github.com/seocahill/maightro">model's code</a> for anyone who wants to revisit them.</p>
 
     <h2 id="manulla">The Manulla loop</h2>
@@ -38,20 +39,41 @@ description: The Westport and Ballina lines are timed mainly around trains to an
       <a href="/images/manulla-layout.svg"><img src="/images/manulla-layout.svg" alt="Track diagrams of Manulla Junction before 2008, today, and as proposed with a two-platform loop" class="w-full"></a>
       <figcaption class="mt-2 text-[15px] text-mute">Manulla Junction before 2008, today, and as proposed. Not to scale. Sources: OSI 25-inch map, OpenRailwayMap, Brian Solomon's 2006 and 2024 photos, and local knowledge.</figcaption>
     </figure>
-    <p>We propose turning Manulla back into a passing loop with two platforms, as it was until the 1960s:</p>
+    <figure class="not-prose my-6">
+      <a href="/images/manulla-osi-25inch.jpg"><img src="/images/manulla-osi-25inch.jpg" alt="Historic Ordnance Survey map of Manulla Junction showing two tracks through the station, the island platform, a footbridge, signal box and turntable" class="w-full max-w-xl"></a>
+      <figcaption class="mt-2 text-[15px] text-mute">Manulla Junction on the Ordnance Survey 25-inch map (surveyed about 1900). Two running lines pass either side of the island platform, with a footbridge and signal box. This is the layout the proposal returns to. Map © Tailte Éireann (Ordnance Survey Ireland).</figcaption>
+    </figure>
+    <p>We propose turning Manulla back into a passing loop with two platforms, as it was until the 1960s. The map above shows Manulla with two running lines through the station, so the loop returns to a layout that worked here for decades.</p>
     <ul>
       <li><strong>East end.</strong> Extend the Ballina platform track past today's buffer stop and join it to the main line beyond the road bridge. The bridge was built for two tracks. The main line moves into the half of the arch once used by the old south loop, and the Ballina track takes the half the main line uses now.</li>
       <li><strong>West end.</strong> Add a second crossover beside the existing one, so a train in the Ballina platform can leave towards Westport.</li>
     </ul>
     <p>Then Dublin–Westport trains can pass each other at Manulla. A Ballina train can wait in its own platform while a Dublin train stops opposite, so passengers change across the platform in both directions. Ballina–Westport trains reverse once, in the Ballina platform, and Ballina–Dublin trains and freight run straight through.</p>
+    <h3 id="loop-benefits">What the loop delivers</h3>
+    <ul>
+      <li><strong>Every connection, with freight running.</strong> The XPO container train leaves Ballina at 11:10 on Tuesdays and Thursdays, and a timber train comes up from Waterford on Thursday evenings. With those paths kept, re-timing the railcar alone meets 10 of the 11 main line trains in both directions. With the loop it meets all 11.</li>
+      <li><strong>Direct trains (Option 2).</strong> With the loop, the same railcar can run through to Castlebar and Westport with no change, and can turn short trips at Castlebar, as the original Maytró model did. Ballina–Castlebar rises from 3 trains a day each way to 8, and Castlebar–Westport from 6 to 11, without moving any main line train. The cost is that the railcar is then away from Manulla when most main line trains call, so only 3 of 11 are met both ways, against all 11 with Option 1a and the loop. Irish Rail could mix the two, using direct trains at the hours they matter most.</li>
+      <li><strong>Room on the main line.</strong> Dublin–Westport trains could cross at Manulla, which splits the long single-track section between Claremorris and Westport. That helps the All-Island Strategic Rail Review's aim of a train every two hours. The model keeps main line trains at today's times, so it gives the loop no credit for this.</li>
+    </ul>
+    <p><strong>Why direct trains matter.</strong> A change of train puts people off even when the journey is no slower. British studies put the penalty at the equivalent of about 20 to 40 extra minutes of travel for a rail-to-rail change (<a href="https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf">Wardman and Hine, 2000</a>). A later study of British ticket sales found the standard industry allowance too low by about 75%, and one of its models estimates that an extra change cuts demand by 13% at first and 37% in the long run (<a href="https://eprints.whiterose.ac.uk/id/eprint/107059/">Wheat and Wardman, 2017</a>). A direct train also can't miss its connection. So a direct Ballina–Castlebar train should carry more people than the same journey with a change at Manulla, though the model doesn't count that.</p>
     <p><strong>Balla as the alternative.</strong> A loop at Balla, on open ground between Claremorris and Manulla, would split the Claremorris–Castlebar section more evenly and could be long enough for a full freight train. But it does nothing for Ballina, so it can't support through trains from Ballina to Castlebar and Westport. A Manulla loop also brings the Claremorris–Castlebar section into line with the rest of the route, so we see Balla as a later addition rather than a substitute.</p>
+    <p><strong>Opening Manulla to passengers: a later, low-cost option.</strong> Manulla has been an interchange only since 1963: nobody can join or leave the railway there, and there is no road or path to the platform. Every Dublin–Westport train and every Ballina train already stops, so opening it would cost no train time. A path and a ramp from the road bridge to the east end of the platform, lighting, a ticket machine and a small car park could give the villages between Castlebar and Claremorris a station with trains to Dublin, Westport and Ballina. We have not counted demand for it, and the catchment is small, so we don't make it part of this proposal. But the loop works would rebuild the east end of the platform beside the bridge anyway, so they should leave room for step-free access later.</p>
     <p><strong>To be checked.</strong> Clearance for two tracks through the arch today, how far the island platform's east end must be cut back for the new curves, and how long the loop can be. These need a site survey.</p>
+
+    <h2 id="method">How we tested this</h2>
+    <ul>
+      <li><strong>Timetable.</strong> Irish Rail's published timetable for Thursday 17 December 2026, from its open data feed. The model plans the Mayo section only: Ballyhaunis to Westport and the Ballina branch. Only one train may be on a single-track section at a time, and trains pass only at stations with two tracks. An independent check confirms every option, and today's timetable, break none of these rules.</li>
+      <li><strong>Freight.</strong> The Thursday XPO train (Ballina 11:10) and timber train (from Waterford 11:30), from the Irish Railway Record Society Journal (June and October 2026). The Journal gives departure times only, so their times in Mayo are our estimates, placed where today's timetable leaves room. Irish Rail's working timetable would replace them.</li>
+      <li><strong>Turnarounds.</strong> 5 minutes at Ballina and Manulla, as Irish Rail times the railcar today. A Ballina–Westport train reverses at Manulla, which we allow 3 minutes for. A Castlebar short trip reverses in the platform and holds the single line while it does, which needs signals that allow it.</li>
+      <li><strong>Cost and fares.</strong> Option 1a's extra running costs €0.6m to €2.9m a year (€2.1m central). At today's average rail fare, the new journeys, from commuters, pupils, hospital appointments, matches and other trips, would bring back about €0.36m of that (central), so the central net cost is about €1.8m a year. The <a href="/reports/appraisal.html#demand-and-fare-revenue">appraisal</a> has the ranges and how they are built.</li>
+      <li><strong>Limits.</strong> Option 1a, with and without the loop, is proven the best timetable on the model's score under these rules. Option 2 is the best found in the time we gave it, not proven best: other runs found 5 to 7 trains each way between Ballina and Westport. The model can't see the main line east of Ballyhaunis, train crew rosters, or which train set forms which service at Westport.</li>
+    </ul>
 
     <h2 id="next">Next steps</h2>
     <p>We would welcome the following:</p>
     <ol>
       <li><strong>Irish Rail</strong> to check the re-timed railcar schedule against freight paths, crew rosters and unit diagrams, and confirm whether the two main line moves work east of Ballyhaunis.</li>
-      <li><strong>Irish Rail</strong> to survey Manulla Junction for the loop: arch clearance, platform changes and loop length.</li>
+      <li><strong>Irish Rail</strong> to survey Manulla Junction for the loop: arch clearance, platform changes and loop length, with room left for step-free access to the platform later.</li>
       <li><strong>The NTA and the Department of Transport</strong> to consider the change in the next timetable consultation, ideally as a 12-month trial with passenger counts.</li>
       <li><strong>Mayo County Council</strong> to confirm the fit with Objective MTO 18, and help count demand from schools and employers in Ballina and Castlebar.</li>
     </ol>
