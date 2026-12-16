@@ -70,14 +70,14 @@ We re-ran the options on the timetable for Thursday 17 December 2026 with three 
 | Today | 3 (54–58) | 3 (49–50) | 3 | 6 | 11 of 11 | 6 of 11 | none | 0 |
 | Option 1a, 5-minute turns | 5 (53–55) | 5 (48–51) | 5 | 6 | 11 of 11 | 10 of 11 | 2 | 133 |
 | **Option 1a with a Manulla loop** | **6 (53–55)** | **5 (49–51)** | **6 and 5** | **6** | **11 of 11** | **11 of 11** | **2** | **133** |
-| Option 2: direct trains with a Manulla loop | 6 (55–81), 4 direct | 7 (51–81), 5 direct | 7 | 12 | 11 of 11 | 2 of 11 | none | 312 |
+| Option 2: direct trains with a Manulla loop | 5 (54–75), 2 direct | 6 (51–80), 2 direct | 9 and 7 | 8 | 11 of 11 | 6 of 11 (all of today's) | none | 250 |
 
 - **Freight costs Option 1a one connection** unless there is a loop at Manulla. With the loop it meets all 11 main line trains both ways, at the same running cost.
-- **Direct trains need the loop, and keep every Dublin connection.** Option 2 doubles Castlebar–Westport and gives Ballina–Castlebar 7 trains each way without moving a main line train. All 11 Dublin connections are kept with 2 to 4 minute waits. What it gives up is the other direction, connections for travel within Mayo, because the railcar is often away towards Westport when a main line train calls. It runs about €1.3m to €6.7m a year (€5.0m central) on the cost basis below.
+- **Direct trains need the loop, and keep every connection made today.** Option 2 gives Ballina–Castlebar 9 trains out and 7 back, and Castlebar–Westport 8, without moving a main line train. It keeps every connection the Ballina train makes today in both directions. Because the railcar must be back at Manulla for those connections, only 2 trains a day each way run direct between Ballina and Westport. It runs about €1.1m to €5.4m a year (€4.0m central) on the cost basis below.
 - **Changing trains deters passengers.** British evidence puts a rail-to-rail change at the equivalent of about 20 to 40 extra minutes of travel ([Wardman and Hine, 2000](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf)), and finds the standard industry allowance too low by about 75% ([Wheat and Wardman, 2017](https://eprints.whiterose.ac.uk/id/eprint/107059/)). The demand figures below don't include this, so they understate direct trains.
 - **The loop's capital cost** is not estimated here. It needs Irish Rail's survey of the site.
 
-Option 1a and Option 1a with the loop are proven best on the model's score. Option 2 is the best found in 5 minutes, not proven best; other runs found 5 to 7 trains each way between Ballina and Westport. Every option, Option 2 included, must keep all 11 Dublin connections with a wait of no more than 10 minutes: the model treats that as a fixed rule. Full timetables for every option are on the [journey planner](/journeys.html) and [timetable](/timetable.html) pages.
+Option 1a and Option 1a with the loop are proven best on the model's score. Option 2 is the best found in the time allowed, not proven best. Every option must keep all 11 Dublin connections, and every connection the Ballina train makes today the other way, with a wait of no more than 10 minutes: the model treats both as fixed rules. An earlier version of Option 2 on this site broke the second rule and has been replaced. Full timetables for every option are on the [journey planner](/journeys.html) and [timetable](/timetable.html) pages.
 
 ## Costs
 
@@ -106,7 +106,7 @@ Option 1a could add 21,000 to 231,000 journeys a year, with about 85,000 central
 | Option | Extra journeys a year (low / central / high) | Fare revenue a year | Net cost a year | Cost per extra journey |
 |---|---|---|---|---|
 | Option 1a, with or without the Manulla loop | 21,200 / **84,600** / 231,200 | €0.06m / **€0.36m** / €1.62m | €1.0m surplus / **€1.78m** / €2.81m | €2.48 / **€25** / €135 |
-| Option 2, direct trains with the loop | 13,600 / **52,500** / 141,200 | €0.04m / **€0.22m** / €0.99m | €0.36m / **€4.81m** / €6.70m | €10 / **€96** / €497 |
+| Option 2, direct trains with the loop | 21,400 / **85,100** / 232,300 | €0.06m / **€0.36m** / €1.63m | €0.5m surplus / **€3.68m** / €5.35m | €4.66 / **€47** / €253 |
 
 Central extra journeys a year for Option 1a, by purpose:
 
@@ -125,7 +125,7 @@ How the figures are built:
 - **Fares:** €3.00 / €4.24 / €7.00 a journey. Central is the 2024 all-rail average: €214.8m of fare revenue, including Free Travel payments, over 50.7m journeys ([NTA PSO statistics 2024](https://www.nationaltransport.ie/wp-content/uploads/2025/11/PSO-Bus-and-Rail-Statistics-Bulletins-2024_18.11.25_WEB-FA-V2.pdf)). The low figure allows for more students and Free Travel pass holders. The high figure is our assumption for a full adult single of about 40 km. Irish Rail's actual Ballina–Castlebar fares would replace this range.
 - **Net cost and cost per journey:** the low end pairs low cost with high demand and fares, and the high end the reverse.
 
-Option 2 gives fewer new journeys than Option 1a, even though it runs more trains between Ballina and Castlebar. Its trains are at less useful times for commuters, with no train back to Ballina between 16:45 and 18:45. The figures also leave out any extra pull of a direct train over a change, which the [literature](#update-freight-and-a-manulla-loop-16-december-2026) puts at the equivalent of 20 to 40 minutes of journey time. They also leave out shorter waits for Dublin passengers, and car and carbon savings.
+Option 2 gives about the same new journeys as Option 1a, at about twice the running cost, because the markets counted here are the same ones Option 1a already serves. The figures also leave out any extra pull of a direct train over a change, which the [literature](#update-freight-and-a-manulla-loop-16-december-2026) puts at the equivalent of 20 to 40 minutes of journey time. They also leave out shorter waits for Dublin passengers, and car and carbon savings.
 
 ## Wider assessment
 
