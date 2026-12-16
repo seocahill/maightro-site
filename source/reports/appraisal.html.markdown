@@ -6,7 +6,7 @@ status: Draft, demand estimates being updated
 pdf: /downloads/maytro-screening-appraisal.pdf
 notes:
   - title: Running cost
-    text: "€0.6m to €2.9m a year, €2.1m central. Nothing up front."
+    text: "€0.6m to €2.9m a year, €2.1m central. Nothing up front. Fares would bring back about €0.36m of it (central)."
   - title: What this is
     text: "Screening evidence for a timetable change, not a business case under the Transport Appraisal Framework."
   - title: Source
@@ -16,7 +16,7 @@ description: Options, costs, demand and risks for improving rail journeys within
 
 # Ballina–Westport rail connections: screening appraisal
 
-Re-timing the existing Ballina railcar, with 4 extra short trips a day and two main line trains moved within Mayo, connects every Dublin–Westport train at Manulla with Ballina in both directions. Ballina–Castlebar commuting becomes possible for the first time. It needs no new trains or track. The running cost is about €0.6m to €2.9m a year, with €2.1m central. That is screening evidence for a timetable change, not a business case.
+Re-timing the existing Ballina railcar, with 4 extra short trips a day and two main line trains moved within Mayo, connects every Dublin–Westport train at Manulla with Ballina in both directions. Ballina–Castlebar commuting becomes possible for the first time. It needs no new trains or track. The running cost is about €0.6m to €2.9m a year, with €2.1m central, of which fares would bring back about €0.36m. That is screening evidence for a timetable change, not a business case.
 
 ## Purpose and status
 
@@ -97,26 +97,39 @@ How the cost is built: extra train-km × 2 carriages × 360 days × a cost per c
 
 No new trains, track or signalling are needed. The Ballina–Manulla distance is 33.2 km ([Ballina branch line](https://en.wikipedia.org/wiki/Ballina_branch_line)). Whether the extra running fits existing crew shifts is the main cost question for Irish Rail.
 
-## Demand
+## Demand and fare revenue
 
-Option 1a could add 11,000 to 55,000 journeys a year, with 28,000 central. That counts Ballina–Castlebar commuting only. Each extra journey would cost €10 to €259 to provide, with €77 central.
+*Updated 16 December 2026: more journey purposes, and a fare revenue offset.*
 
-| Option | Extra journeys a year, low | Central | High | Cost per extra journey, low | Central | High |
-|---|---|---|---|---|---|---|
-| Option 1a | 11,100 | 27,700 | 55,400 | €10 | €77 | €259 |
-| Through running | 5,200 | 13,000 | 26,000 | €50 | €375 | €1,257 |
+Option 1a could add 21,000 to 231,000 journeys a year, with about 85,000 central. At today's average rail fare that brings in about €0.36m a year, so fares would cover about a sixth of the central running cost, leaving a net cost of about €1.8m a year. Fares would cover the whole cost only in the most favourable case: extra trips that cost little more than fuel, high take-up and a full adult fare.
 
-How the journeys are built:
+| Option | Extra journeys a year (low / central / high) | Fare revenue a year | Net cost a year | Cost per extra journey |
+|---|---|---|---|---|
+| Option 1a, with or without the Manulla loop | 21,200 / **84,600** / 231,200 | €0.06m / **€0.36m** / €1.62m | €1.0m surplus / **€1.78m** / €2.81m | €2.48 / **€25** / €135 |
+| Option 2, direct trains with the loop | 13,600 / **52,600** / 141,500 | €0.04m / **€0.22m** / €0.99m | €0.34m / **€4.74m** / €6.61m | €9 / **€94** / €489 |
 
-- **Commuting:** Option 1a is the first option to give both Ballina–Castlebar directions a train in by 09:15 and one home after 16:45. The model assumes 2%, 5% or 10% of the 1,108 commuters between the two catchments switch to rail, travelling both ways on 250 days a year.
-- **Dublin connections:** journeys scale with the number of guaranteed connections. Option 1a keeps all 11, so it adds nothing here.
-- **Cost per journey:** the low end pairs the low cost with high demand, and the high end the reverse.
+Central extra journeys a year for Option 1a, by purpose:
 
-For scale, the national PSO rail subsidy works out at about €4.25 per journey (€215.3m over 50.7m journeys in 2024). On commuting alone, Option 1a costs more per journey than that average unless the extra trips cost close to fuel and wear. The figures leave out fares, school and leisure trips within Mayo, journeys to Westport and Claremorris, shorter waits for Dublin passengers, and car and carbon savings. Counting those would be the next step.
+| Commuting | Pupils | Hospital appointments | Other trips (shopping, leisure, visiting) | Matches and concerts | ATU Mayo students |
+|---|---|---|---|---|---|
+| 31,700 | 3,300 | 900 | 47,600 | 1,100 | 0 |
+
+How the figures are built:
+
+- **Commuting:** a market counts once a timetable gives it a train in by 09:15 and one home between 16:45 and 18:45. 2%, 5% or 10% of the 1,108 commuters between the Ballina and Castlebar catchments, and of an assumed 100 Foxford–Castlebar commuters, switch to rail, both ways on 250 days a year.
+- **Pupils:** Foxford pupils to Ballina and Castlebar schools, 167 school days. These are assumptions, as no figures are published.
+- **Hospital:** Mayo University Hospital had 61,758 outpatient appointments in 2024 ([Mayo News](https://www.mayonews.ie/news/local-news/1725220/mayo-university-hospital-makes-progress-on-waiting-lists-despite-high-attendances.html)). We assume 15% come from Ballina and Foxford, and 2% to 10% of those go by train. Visitors and staff are not counted.
+- **Other trips:** the CSO National Travel Survey 2024 puts work at about a quarter of all journeys, so we add 0.5, 1.5 or 2.5 other trips for every new commuting trip.
+- **Matches and concerts at MacHale Park** (about 28,000 capacity): 4 to 8 big events a year, 1,000 to 2,000 people from the Ballina line at each, and 10% to 20% by train, scaled by how many of the Ballina–Castlebar trains are new. Most are at weekends, which the Thursday timetable doesn't show.
+- **ATU Mayo students:** we assume 30 to 120 students along the Ballina line. Option 1a gets them to Castlebar by 10:00 but has no train home between 16:00 and 18:30, so it counts none. A later return train would add them.
+- **Fares:** €3.00 / €4.24 / €7.00 a journey. Central is the 2024 all-rail average: €214.8m of fare revenue, including Free Travel payments, over 50.7m journeys ([NTA PSO statistics 2024](https://www.nationaltransport.ie/wp-content/uploads/2025/11/PSO-Bus-and-Rail-Statistics-Bulletins-2024_18.11.25_WEB-FA-V2.pdf)). The low figure allows for more students and Free Travel pass holders. The high figure is our assumption for a full adult single of about 40 km. Irish Rail's actual Ballina–Castlebar fares would replace this range.
+- **Net cost and cost per journey:** the low end pairs low cost with high demand and fares, and the high end the reverse.
+
+Option 2 gives fewer new journeys than Option 1a, even though it runs more trains between Ballina and Castlebar. Its trains are at less useful times for commuters, with no train back to Ballina between 16:45 and 18:45. The figures also leave out any extra pull of a direct train over a change, which the [literature](#update-freight-and-a-manulla-loop-16-december-2026) puts at the equivalent of 20 to 40 minutes of journey time. They also leave out shorter waits for Dublin passengers, and car and carbon savings.
 
 ## Wider assessment
 
-Option 1a scores positively or neutrally on every heading, and its main uncertainty is cost per journey. The headings below are those long used in Irish transport appraisal. A formal appraisal would use the seven criteria in TAF Module 7.
+Option 1a scores positively or neutrally on every heading, and its main uncertainty is its net cost. The headings below are those long used in Irish transport appraisal. A formal appraisal would use the seven criteria in TAF Module 7.
 
 | Heading | Option 1a compared with today | Evidence |
 |---|---|---|
@@ -139,7 +152,7 @@ The biggest risk is the two main line moves, because the model cannot see the ma
 | Crew shifts | 108 more railcar minutes a day may need a longer or extra shift. That is the difference between the low and high cost. | Check the crew roster. |
 | Turnaround time | The 3-minute version needs turnarounds below today's 5-minute minimum. | Use the 5-minute version, which needs none. |
 | Reliability | With 2–10 minute changes, a late main line train can break a connection. | Agree how long the railcar waits for a late train, as it does today. |
-| Demand | The commuting take-up is an assumption, and other trip purposes are not counted. | A survey or a 12-month trial with passenger counts. |
+| Demand and fares | Take-up, the other-trip multiplier and the hospital, student and event figures are assumptions, and the fare is a national average. | A survey or a 12-month trial with passenger counts, and Irish Rail's Ballina–Castlebar fares. |
 
 The model's code and data are public at [github.com/seocahill/maightro](https://github.com/seocahill/maightro), and every result lists the assumptions behind it.
 

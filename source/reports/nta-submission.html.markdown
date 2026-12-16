@@ -37,7 +37,7 @@ The Mayo timetable is built around Dublin. Today Ballina has a usable train to C
 | Castlebar to Westport | 6 | 6 | 6 | 11 |
 | Dublin trains meeting the Ballina railcar both ways | 6 of 11 | 10 of 11 | 11 of 11 | 3 of 11 |
 
-Every Dublin connection Irish Rail guarantees today is kept. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run direct to Castlebar and Westport, which almost doubles Castlebar–Westport trains but meets fewer Dublin trains both ways. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+Every Dublin connection Irish Rail guarantees today is kept. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. Fares on the new journeys would bring back about €0.36m a year (central estimate), so the central net cost is about €1.8m. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run direct to Castlebar and Westport, which almost doubles Castlebar–Westport trains but meets fewer Dublin trains both ways. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
 
 ## Suggested wording for section 9.10
 
