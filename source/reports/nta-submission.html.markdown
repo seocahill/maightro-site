@@ -1,15 +1,14 @@
 ---
 title: "Submission to the NTA Draft Integrated Implementation Plan 2027–2032"
 layout: report_layout
-kicker: "Consultation submission · Draft · 13 December 2026"
-status: Draft, still being revised
+kicker: "Consultation submission · 17 December 2026"
 pdf: /downloads/maytro-nta-submission.pdf
 notes:
   - title: Consultation
     text: "The NTA's Draft Integrated Implementation Plan 2027–2032. Submissions close at 5pm on Friday 29 January 2027."
   - title: In short
     text: "Two measures for the Westport and Ballina lines under section 9.10: re-time the Ballina railcar, and build a passing loop at Manulla Junction."
-description: "Maytró's draft submission asks the NTA to include the Westport and Ballina lines in the plan's quick wins programme: a re-timed Ballina railcar and a passing loop at Manulla Junction."
+description: "Maytró's submission asks the NTA to include the Westport and Ballina lines in the plan's quick wins programme: a re-timed Ballina railcar and a passing loop at Manulla Junction."
 ---
 
 # Submission to the NTA Draft Integrated Implementation Plan 2027–2032
