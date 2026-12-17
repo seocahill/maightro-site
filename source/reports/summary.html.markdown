@@ -83,7 +83,7 @@ All journeys change at Manulla, with 2 to 10 minutes between trains. Castlebar g
 
 Foxford is served on every trip. This timetable is close to the one in the original Maytró study (Option 1a, 2023), which was produced by a different method.
 
-## Cost: close to paying for itself
+## Costings
 
 No new train, crew or capital spending is needed. The existing railcar and crew, already on duty from the first train to the last, run 106 more minutes a day in gaps where they now wait. So the extra cost is mainly fuel, maintenance and track wear: about €0.57m a year.
 
