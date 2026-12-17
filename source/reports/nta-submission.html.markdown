@@ -18,7 +18,7 @@ description: "Maytró's draft submission asks the NTA to include the Westport an
 
 We welcome the draft Plan and its quick wins programme for loops on single-track lines (section 9.10). We ask that it include the Westport and Ballina lines, with two measures:
 
-1. **Re-time the Ballina railcar** at the next timetable change. No capital cost.
+1. **Re-time the Ballina railcar** at the next timetable change. No capital cost, no new train or crew, and fares could cover most or all of the running cost.
 2. **Build a passing loop at Manulla Junction**, so the railcar can run through to Castlebar and Westport.
 
 The Rail Project Prioritisation Strategy (2025) already identifies passing loops on the Westport/Ballina route ([Department of Transport](https://www.gov.ie/en/department-of-transport/press-releases/ministers-welcome-publication-of-rail-project-prioritisation-strategy/)).
@@ -38,7 +38,21 @@ The Mayo timetable is built around Dublin. Today Ballina has a usable train to C
 | Dublin connections kept (into every train to Dublin, out of every train from Dublin) | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 |
 | Main line trains also meeting Ballina the other way, for travel within Mayo | 6 of 11 | 10 of 11 | 11 of 11 | 6 of 11 |
 
-Every Dublin connection Irish Rail guarantees today is kept, and so is every connection the Ballina train makes today the other way. The re-timed railcar would cost €0.6m to €2.9m a year to run, depending on crew shifts. Fares on the new journeys would bring back about €0.36m a year (central estimate), so the central net cost is about €1.8m. In the upside case, where the existing railcar and crew run the extra trips in gaps where they now wait, the extra cost is mainly fuel, maintenance and track wear (about €0.57m a year), fares cover about 63% of it, and the net cost is about €0.21m a year. With high demand, fares cover it all. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run some trains direct to Castlebar and Westport. Keeping every connection limits that to more Ballina–Castlebar trains and 2 direct Ballina–Westport trains each way. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+Every Dublin connection Irish Rail guarantees today is kept, and so is every connection the Ballina train makes today the other way. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run some trains direct to Castlebar and Westport. Keeping every connection limits that to more Ballina–Castlebar trains and 2 direct Ballina–Westport trains each way. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+
+## Close to paying for itself
+
+The re-timed railcar needs no new train, no new crew and no capital spending. The existing railcar and its crew are on duty from the first train of the day to the last, and the four extra trips fill 106 minutes of the gaps where they now wait. So the extra cost is mainly fuel, maintenance and track wear: about **€0.57m a year**, at €6 per carriage-km. Fuel is about €3.70 a train-km, from Irish Rail's 2024 energy use ([Annual Report 2024](https://www.irishrail.ie/getmedia/445a55b5-eb0c-4a62-a04b-97f39154208b/Iarnrod-Eireann-Annual-Report-2024.pdf)) and SEAI's October 2026 gas oil price ([SEAI](https://www.seai.ie/publications/Commercial-Fuel-Cost-Comparison.pdf)).
+
+At today's average rail fare of €4.24 ([NTA PSO statistics 2024](https://www.nationaltransport.ie/wp-content/uploads/2025/11/PSO-Bus-and-Rail-Statistics-Bulletins-2024_18.11.25_WEB-FA-V2.pdf)), the service **breaks even at about 135,000 extra journeys a year**:
+
+| Extra journeys a year | Fare revenue | Net cost |
+| --- | --- | --- |
+| 85,000 (our central estimate: commuters, pupils, hospital, students, matches and other trips) | €0.36m | €0.21m (fares cover 63%) |
+| **135,000 (break-even)** | **€0.57m** | **€0** |
+| 231,000 (our high estimate) | €0.98m | €0.41m surplus |
+
+A 12-month trial with passenger counts would show where it lands. This depends on Irish Rail confirming the extra running fits existing crew shifts. If it needs an extra shift, or is costed at Irish Rail's network average cost, it is €2.1m to €2.9m a year; the screening appraisal sets out every case.
 
 ## Suggested wording for section 9.10
 

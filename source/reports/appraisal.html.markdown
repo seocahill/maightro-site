@@ -16,7 +16,7 @@ description: Options, costs, demand and risks for improving rail journeys within
 
 # Ballina–Westport rail connections: screening appraisal
 
-Re-timing the existing Ballina railcar, with 4 extra short trips a day and two main line trains moved within Mayo, connects every Dublin–Westport train at Manulla with Ballina in both directions. Ballina–Castlebar commuting becomes possible for the first time. It needs no new trains or track. The running cost is about €0.6m to €2.9m a year, with €2.1m central, of which fares would bring back about €0.36m. That is screening evidence for a timetable change, not a business case.
+Re-timing the existing Ballina railcar, with 4 extra short trips a day and two main line trains moved within Mayo, connects every Dublin–Westport train at Manulla with Ballina in both directions. Ballina–Castlebar commuting becomes possible for the first time. It needs no new trains or track. With the existing railcar and crew running the extra trips in gaps where they now wait, the extra cost is mainly fuel, maintenance and track wear, about €0.57m a year, and at today's average fare it breaks even at about 135,000 extra journeys a year; our central estimate is 85,000 and our high estimate 231,000 (see the [upside case](#upside-case-fares-cover-most-of-the-cost)). Costed at Irish Rail's network average, the running cost is €2.1m a year central (range €0.6m to €2.9m), of which fares would bring back about €0.36m. That is screening evidence for a timetable change, not a business case.
 
 ## Purpose and status
 
@@ -140,6 +140,7 @@ The central cost uses Irish Rail's average cost per vehicle-km, which includes s
 | Fare revenue, central demand (84,600 journeys) at the central fare (€4.24) | €0.36m |
 | **Net cost** | **€0.21m** (fares cover about 63%) |
 | Net cost with the high demand (231,200 journeys) at the central fare | €0.41m surplus |
+| Break-even demand at the central fare | about 135,000 journeys a year |
 
 This is the case to test first in a trial: it only holds if Irish Rail confirms the extra running fits existing crew shifts, which is the first check in the next steps below. Option 2 needs more running, so its upside net cost is about €0.72m.
 
