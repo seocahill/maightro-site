@@ -45,10 +45,10 @@ description: Every timetable on this site, today's and each Maytró option, to d
         <tr><td><code>arrive</code>, <code>depart</code></td><td>Times as HH:MM. Empty at the first and last stop.</td></tr>
       </tbody>
     </table>
-    <p>The JSON file holds the same timetables, plus each option's description and the main line trains it moves, with times in minutes after midnight.</p>
+    <p>The JSON file holds the same timetables, plus each option's description, the main line trains it moves, and the freight paths every option keeps (for the train charts), with times in minutes after midnight.</p>
 
     <h2 id="refresh">How it's kept up to date</h2>
-    <p>Every Monday a <a href="https://github.com/seocahill/maightro-site/blob/main/.github/workflows/timetables.yml">GitHub workflow</a> downloads Irish Rail's latest timetable feed, runs the <a href="https://github.com/seocahill/maightro">Maytró model</a> for each option, and publishes the result here when anything has changed. <a href="/articles/how-it-works.html">How the timetables are made</a> explains the model.</p>
+    <p>Every Monday a <a href="https://github.com/seocahill/maightro-site/blob/master/.github/workflows/timetables.yml">GitHub workflow</a> downloads Irish Rail's latest timetable feed, runs the <a href="https://github.com/seocahill/maightro">Maytró model</a> for each option, and publishes the result here when anything has changed. <a href="/articles/how-it-works.html">How the timetables are made</a> explains the model.</p>
 
     <h2 id="source">Source</h2>
     <p>Today's timetable comes from the General Transit Feed Specification (GTFS) data that the National Transport Authority publishes through <a href="https://www.transportforireland.ie/transitData/PT_Data.html">Transport for Ireland</a>. The Maytró options are derived from it. If you reuse the data, please credit Transport for Ireland for the timetable and Maytró for the options.</p>

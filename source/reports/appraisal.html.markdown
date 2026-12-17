@@ -146,10 +146,10 @@ The biggest risk is the two main line moves, because the model cannot see the ma
 
 | Risk | Why it matters | How to check |
 |---|---|---|
-| Main line moves east of Ballyhaunis | Each version moves two trains, by up to 31 minutes. They may clash with other trains, crossings or the Dublin end. | Irish Rail path check on the Dublin–Westport line. |
+| Main line moves east of Ballyhaunis | Each version moves two trains, by up to 32 minutes. They may clash with other trains, crossings or the Dublin end. | Irish Rail path check on the Dublin–Westport line. |
 | Unit diagrams at Westport | A train arriving later may form a later departure from Westport. The model does not link them. | Check the rolling stock diagrams. |
 | Freight on the Ballina branch | The working timetable is not public. The Thursday freight trains are now kept, with their Mayo times estimated from the IRRS Journal. They cost Option 1a one connection without a Manulla loop. | Overlay the freight working timetable. |
-| Crew shifts | 108 more railcar minutes a day may need a longer or extra shift. That is the difference between the low and high cost. | Check the crew roster. |
+| Crew shifts | 106 more railcar minutes a day may need a longer or extra shift. That is the difference between the low and high cost. | Check the crew roster. |
 | Turnaround time | The 3-minute version needs turnarounds below today's 5-minute minimum. | Use the 5-minute version, which needs none. |
 | Reliability | With 2–10 minute changes, a late main line train can break a connection. | Agree how long the railcar waits for a late train, as it does today. |
 | Demand and fares | Take-up, the other-trip multiplier and the hospital, student and event figures are assumptions, and the fare is a national average. | A survey or a 12-month trial with passenger counts, and Irish Rail's Ballina–Castlebar fares. |

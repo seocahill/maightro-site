@@ -65,5 +65,30 @@
     }).filter(t => t.pts.length > 1);
   }
 
-  window.Maytro = { load: () => fetch("/data/timetables.json", { cache: "no-cache" }).then(r => r.json()), TOWNS, AXIS, hhmm, esc, journeys, compare, how, corridor, MAX_CHANGE };
+  // Time-distance (Marey) chart of every train between Ballina and Westport for one option.
+  // Blue: Dublin–Westport trains. Green: the Ballina railcar. Red: railcar trips that are new
+  // compared with today. Grey dashed: freight. Grey dots at Manulla mark the loop, where an option has one.
+  function marey(svg, D, opt, today) {
+    const W = 600, H = 300, L = 92, R = 8, T = 8, B = 26, t0 = 300, t1 = 1410;
+    const x = t => L + (t - t0) / (t1 - t0) * (W - L - R), y = km => T + km / 58 * (H - T - B);
+    const old = today && today !== opt ? corridor(today).filter(t => t.kind === "railcar").map(t => t.pts[0][0]) : null;
+    let s = "";
+    AXIS.forEach(([p, km]) => {
+      const loop = p === "manulla" && (opt.loops || []).includes("manulla");
+      s += `<line x1="${L}" x2="${W - R}" y1="${y(km)}" y2="${y(km)}" stroke="rgb(var(--rule))"${loop ? ' stroke-width="3"' : ""}/>` +
+        `<text x="${L - 8}" y="${y(km) + 4}" text-anchor="end">${p === "manulla" ? (loop ? "Manulla loop" : "Manulla") : esc(D.places[p])}</text>`;
+    });
+    for (let h = 6; h <= 22; h += 4) s += `<text x="${x(h * 60)}" y="${H - 6}" text-anchor="middle">${String(h).padStart(2, "0")}:00</text>`;
+    const line = (pts, attrs) => `<polyline fill="none" ${attrs} points="${pts.map(([a, k]) => x(a).toFixed(1) + "," + y(k).toFixed(1)).join(" ")}"/>`;
+    corridor({ trains: (D.freight || []).map(f => ({ ...f, kind: "freight" })) })
+      .forEach(t => s += line(t.pts, 'stroke="rgb(var(--mute))" stroke-width="1.6" stroke-dasharray="4 3"'));
+    corridor(opt).forEach(t => {
+      const isNew = old && t.kind === "railcar" && !old.some(o => Math.abs(o - t.pts[0][0]) <= 12);
+      const c = t.kind === "main" ? "var(--blue)" : isNew ? "var(--accent)" : "var(--green)";
+      s += line(t.pts, `stroke="rgb(${c})" stroke-width="${isNew ? 2.4 : 1.6}"`);
+    });
+    svg.innerHTML = s;
+  }
+
+  window.Maytro = { marey, load: () => fetch("/data/timetables.json", { cache: "no-cache" }).then(r => r.json()), TOWNS, AXIS, hhmm, esc, journeys, compare, how, corridor, MAX_CHANGE };
 }

@@ -56,6 +56,7 @@
     $("tt").innerHTML = h + "</tbody>";
     document.querySelectorAll("#tt-dir button").forEach(x => x.className = "-mb-px min-h-[44px] border-b-2 px-4 font-semibold " + (+x.dataset.d === S.dir ? "border-link text-fg" : "border-transparent text-mute"));
     $("tt-note").textContent = `${js.length} journeys. ${opt.key === "today" ? "Irish Rail's published timetable." : opt.description} Where a column says Change, change trains at Manulla Junction. A column with no Westport time runs only between Ballina and Castlebar.`;
+    M.marey($("tt-chart"), D, opt, today);
     history.replaceState(null, "", "?option=" + opt.key);
   }
 
