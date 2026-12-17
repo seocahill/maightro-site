@@ -83,6 +83,12 @@ All journeys change at Manulla, with 2 to 10 minutes between trains. Castlebar g
 
 Foxford is served on every trip. This timetable is close to the one in the original Maytró study (Option 1a, 2023), which was produced by a different method.
 
+## Cost
+
+The extra running costs about €2.1m a year on Irish Rail's average cost per vehicle-km (range €0.6m to €2.9m). Fares on the new journeys would bring back about €0.36m.
+
+**Upside case.** No new train or crew is needed: the existing railcar and crew run 106 more minutes a day in gaps where they now wait. If the extra cost is only fuel, maintenance and track wear (about €6 per vehicle-km, €0.57m a year), central fares cover about 63% of it and the net cost is about €0.21m a year. With the high demand estimate, fares cover it all. Irish Rail would need to confirm the extra running fits existing crew shifts. The sources are in the [screening appraisal](/reports/appraisal.html#upside-case-fares-cover-most-of-the-cost).
+
 ## How it was tested
 
 The timetables were produced by an open-source scheduling model. It works from Irish Rail's published GTFS timetable data and applies these operating rules:

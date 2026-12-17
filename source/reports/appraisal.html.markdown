@@ -81,7 +81,7 @@ Option 1a and Option 1a with the loop are proven best on the model's score. Opti
 
 ## Costs
 
-Option 1a costs €0.6m to €2.9m a year to run, with €2.1m central, and nothing up front. The cost is four extra Ballina–Manulla trips a day: 133 train-km, and 108 more minutes of railcar running.
+Option 1a costs €0.6m to €2.9m a year to run, with €2.1m central, and nothing up front. The cost is four extra Ballina–Manulla trips a day: 133 train-km, and 106 more minutes of railcar running.
 
 | Option | Extra train-km a day | Yearly running cost, low | Central | High |
 |---|---|---|---|---|
@@ -92,7 +92,7 @@ Option 1a costs €0.6m to €2.9m a year to run, with €2.1m central, and noth
 How the cost is built: extra train-km × 2 carriages × 360 days × a cost per carriage-km.
 
 - **Central, €22.40 per carriage-km:** Iarnród Éireann's 2024 PSO fare revenue (€214.8m) plus PSO subsidy (€215.3m), over 19.2m vehicle-km ([NTA PSO Bus and Rail Statistics 2024](https://www.nationaltransport.ie/wp-content/uploads/2025/11/PSO-Bus-and-Rail-Statistics-Bulletins-2024_18.11.25_WEB-FA-V2.pdf)). This is a full average cost, so it likely overstates extra trips by a railcar and crew already on duty.
-- **Low, €6:** fuel and wear only, with the crew already rostered. This figure is an assumption, not sourced.
+- **Low, €6:** fuel, maintenance and track wear only, with the crew already rostered. The fuel part is worked out from Irish Rail's own energy use in the [upside case](#upside-case-fares-cover-most-of-the-cost) below; the rest is an allowance.
 - **High, €30:** allows for an extra crew shift.
 
 No new trains, track or signalling are needed. The Ballina–Manulla distance is 33.2 km ([Ballina branch line](https://en.wikipedia.org/wiki/Ballina_branch_line)). Whether the extra running fits existing crew shifts is the main cost question for Irish Rail.
@@ -126,6 +126,22 @@ How the figures are built:
 - **Net cost and cost per journey:** the low end pairs low cost with high demand and fares, and the high end the reverse.
 
 Option 2 gives about the same new journeys as Option 1a, at about twice the running cost, because the markets counted here are the same ones Option 1a already serves. The figures also leave out any extra pull of a direct train over a change, which the [literature](#update-freight-and-a-manulla-loop-16-december-2026) puts at the equivalent of 20 to 40 minutes of journey time. They also leave out shorter waits for Dublin passengers, and car and carbon savings.
+
+### Upside case: fares cover most of the cost
+
+The central cost uses Irish Rail's average cost per vehicle-km, which includes staff, overheads and the whole fleet. Option 1a doesn't add a train or a crew: the same railcar and crew, already on duty from the first train to the last, run 106 more minutes a day in gaps where they now wait. On that basis the extra cost is mainly fuel, maintenance and track wear, the low cost figure of €6 per vehicle-km.
+
+- **Fuel:** Irish Rail used about 497 GWh of diesel and biofuel for 19.41 million train-km in 2024, about 26 kWh a train-km ([Iarnród Éireann Annual Report 2024](https://www.irishrail.ie/getmedia/445a55b5-eb0c-4a62-a04b-97f39154208b/Iarnrod-Eireann-Annual-Report-2024.pdf), energy table). At SEAI's October 2026 price for gas oil, 16.2 cent a kWh including VAT ([SEAI commercial fuel cost comparison](https://www.seai.ie/publications/Commercial-Fuel-Cost-Comparison.pdf)), that is about €3.70 a train-km before VAT, for the average train. A two-car railcar is lighter than the average train.
+- **The rest:** €6 per vehicle-km is €12 per train-km for the two-car railcar, so it leaves about €8 a train-km for maintenance and track wear.
+
+| Upside case, Option 1a | A year |
+|---|---|
+| Extra running cost at €6 per vehicle-km | €0.57m |
+| Fare revenue, central demand (84,600 journeys) at the central fare (€4.24) | €0.36m |
+| **Net cost** | **€0.21m** (fares cover about 63%) |
+| Net cost with the high demand (231,200 journeys) at the central fare | €0.41m surplus |
+
+This is the case to test first in a trial: it only holds if Irish Rail confirms the extra running fits existing crew shifts, which is the first check in the next steps below. Option 2 needs more running, so its upside net cost is about €0.72m.
 
 ## Wider assessment
 
