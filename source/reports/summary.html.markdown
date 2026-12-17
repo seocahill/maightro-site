@@ -40,7 +40,7 @@ The proposal has two parts. The figures count main line trains at Manulla that h
 
 **Update, 16 December 2026.** Re-run with the Thursday freight trains kept (the 11:10 XPO from Ballina and the timber train from Waterford), the 5-minute version meets 10 of the 11 main line trains both ways. A passing loop at Manulla brings it back to all 11. See the [appraisal update](/reports/appraisal.html) and the [proposal](/proposal.html#loop-benefits).
 
-The full result needs two 3-minute turnarounds at Ballina in the morning, at 08:04–08:07 and 10:33–10:36. Every other turnaround is 4 minutes or more. Irish Rail's shortest turnaround for this railcar today is 5 minutes, at Manulla. With 5-minute turnarounds throughout, all 11 trains still connect if a different pair of trains moves: the 07:15 Westport to Dublin leaves 6 minutes earlier (07:09), and the 10:07 from Ballyhaunis runs 31 minutes later. Journey times stay at 48 to 55 minutes.
+The full result needs two 3-minute turnarounds at Ballina in the morning, at 08:04–08:07 and 10:33–10:36. Every other turnaround is 4 minutes or more. Irish Rail's shortest turnaround for this railcar today is 5 minutes, at Manulla. Before the freight trains were added, with 5-minute turnarounds throughout, all 11 trains still connected if a different pair of trains moves: the 07:15 Westport to Dublin leaves 6 minutes earlier (07:09), and the 10:07 from Ballyhaunis runs 31 minutes later. Journey times stay at 48 to 55 minutes.
 
 **Ballina to Westport**
 
@@ -81,7 +81,13 @@ All journeys change at Manulla, with 2 to 10 minutes between trains. Castlebar g
 | 20:46 | 21:13 | 21:24 | 21:51 |
 | 21:59 | 22:26 | 22:33 | 23:00 |
 
-Foxford is served on every trip. This timetable matches the one in the original Maytró study (Option 1a, 2023), which was produced by a different method.
+Foxford is served on every trip. This timetable is close to the one in the original Maytró study (Option 1a, 2023), which was produced by a different method.
+
+## Cost: close to paying for itself
+
+No new train, crew or capital spending is needed. The existing railcar and crew, already on duty from the first train to the last, run 106 more minutes a day in gaps where they now wait. So the extra cost is mainly fuel, maintenance and track wear: about €0.57m a year.
+
+At today's average rail fare of €4.24, the service breaks even at about 135,000 extra journeys a year. Our central estimate is 85,000, where fares cover about 63% and the net cost is about €0.21m a year. Our high estimate, 231,000, gives a surplus of about €0.4m. This depends on Irish Rail confirming the extra running fits existing crew shifts; with an extra shift, or at Irish Rail's network average cost, it is €2.1m to €2.9m a year. The sources are in the [screening appraisal](/reports/appraisal.html#upside-case-fares-cover-most-of-the-cost).
 
 ## How it was tested
 
@@ -91,14 +97,14 @@ The timetables were produced by an open-source scheduling model. It works from I
 - Only one train may occupy each single-track section at a time. Trains can pass only where there is a loop: Claremorris, plus the termini.
 - No station holds more trains than it has platforms.
 - The railcar needs at least 3 minutes to turn around, and the timetable was also tested with 5. A connection is a change of 2 to 10 minutes at Manulla.
-- Every Dublin connection that Irish Rail guarantees today is kept.
+- Every Dublin connection that Irish Rail guarantees today is kept, and so is every other connection the Ballina railcar makes at Manulla today.
 
 As a check, the current published timetable was put through the same rules and passed with no conflicts. Running times come from that published timetable.
 
 **What the model does not cover:**
 
 - the main line east of Ballyhaunis
-- freight paths on the Ballina branch, because the freight working timetable is not public
+- the exact freight times on the Ballina branch. The Thursday freight trains are kept, but the working timetable is not public, so their times in Mayo are estimates.
 - crew rostering
 - the exact track layout at Manulla. The model assumes the railcar waits clear of the main line, as it does today.
 

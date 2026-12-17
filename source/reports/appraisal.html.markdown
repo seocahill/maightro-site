@@ -16,7 +16,7 @@ description: Options, costs, demand and risks for improving rail journeys within
 
 # Ballina–Westport rail connections: screening appraisal
 
-Re-timing the existing Ballina railcar, with 4 extra short trips a day and two main line trains moved within Mayo, connects every Dublin–Westport train at Manulla with Ballina in both directions. Ballina–Castlebar commuting becomes possible for the first time. It needs no new trains or track. The running cost is about €0.6m to €2.9m a year, with €2.1m central, of which fares would bring back about €0.36m. That is screening evidence for a timetable change, not a business case.
+Re-timing the existing Ballina railcar, with 4 extra short trips a day and two main line trains moved within Mayo, connects every Dublin–Westport train at Manulla with Ballina in both directions. Ballina–Castlebar commuting becomes possible for the first time. It needs no new trains or track. With the existing railcar and crew running the extra trips in gaps where they now wait, the extra cost is mainly fuel, maintenance and track wear, about €0.57m a year, and at today's average fare it breaks even at about 135,000 extra journeys a year; our central estimate is 85,000 and our high estimate 231,000 (see the [upside case](#upside-case-fares-cover-most-of-the-cost)). Costed at Irish Rail's network average, the running cost is €2.1m a year central (range €0.6m to €2.9m), of which fares would bring back about €0.36m. That is screening evidence for a timetable change, not a business case.
 
 ## Purpose and status
 
@@ -81,7 +81,7 @@ Option 1a and Option 1a with the loop are proven best on the model's score. Opti
 
 ## Costs
 
-Option 1a costs €0.6m to €2.9m a year to run, with €2.1m central, and nothing up front. The cost is four extra Ballina–Manulla trips a day: 133 train-km, and 108 more minutes of railcar running.
+Option 1a costs €0.6m to €2.9m a year to run, with €2.1m central, and nothing up front. The cost is four extra Ballina–Manulla trips a day: 133 train-km, and 106 more minutes of railcar running.
 
 | Option | Extra train-km a day | Yearly running cost, low | Central | High |
 |---|---|---|---|---|
@@ -92,7 +92,7 @@ Option 1a costs €0.6m to €2.9m a year to run, with €2.1m central, and noth
 How the cost is built: extra train-km × 2 carriages × 360 days × a cost per carriage-km.
 
 - **Central, €22.40 per carriage-km:** Iarnród Éireann's 2024 PSO fare revenue (€214.8m) plus PSO subsidy (€215.3m), over 19.2m vehicle-km ([NTA PSO Bus and Rail Statistics 2024](https://www.nationaltransport.ie/wp-content/uploads/2025/11/PSO-Bus-and-Rail-Statistics-Bulletins-2024_18.11.25_WEB-FA-V2.pdf)). This is a full average cost, so it likely overstates extra trips by a railcar and crew already on duty.
-- **Low, €6:** fuel and wear only, with the crew already rostered. This figure is an assumption, not sourced.
+- **Low, €6:** fuel, maintenance and track wear only, with the crew already rostered. The fuel part is worked out from Irish Rail's own energy use in the [upside case](#upside-case-fares-cover-most-of-the-cost) below; the rest is an allowance.
 - **High, €30:** allows for an extra crew shift.
 
 No new trains, track or signalling are needed. The Ballina–Manulla distance is 33.2 km ([Ballina branch line](https://en.wikipedia.org/wiki/Ballina_branch_line)). Whether the extra running fits existing crew shifts is the main cost question for Irish Rail.
@@ -127,6 +127,23 @@ How the figures are built:
 
 Option 2 gives about the same new journeys as Option 1a, at about twice the running cost, because the markets counted here are the same ones Option 1a already serves. The figures also leave out any extra pull of a direct train over a change, which the [literature](#update-freight-and-a-manulla-loop-16-december-2026) puts at the equivalent of 20 to 40 minutes of journey time. They also leave out shorter waits for Dublin passengers, and car and carbon savings.
 
+### Upside case: fares cover most of the cost
+
+The central cost uses Irish Rail's average cost per vehicle-km, which includes staff, overheads and the whole fleet. Option 1a doesn't add a train or a crew: the same railcar and crew, already on duty from the first train to the last, run 106 more minutes a day in gaps where they now wait. On that basis the extra cost is mainly fuel, maintenance and track wear, the low cost figure of €6 per vehicle-km.
+
+- **Fuel:** Irish Rail used about 497 GWh of diesel and biofuel for 19.41 million train-km in 2024, about 26 kWh a train-km ([Iarnród Éireann Annual Report 2024](https://www.irishrail.ie/getmedia/445a55b5-eb0c-4a62-a04b-97f39154208b/Iarnrod-Eireann-Annual-Report-2024.pdf), energy table). At SEAI's October 2026 price for gas oil, 16.2 cent a kWh including VAT ([SEAI commercial fuel cost comparison](https://www.seai.ie/publications/Commercial-Fuel-Cost-Comparison.pdf)), that is about €3.70 a train-km before VAT, for the average train. A two-car railcar is lighter than the average train.
+- **The rest:** €6 per vehicle-km is €12 per train-km for the two-car railcar, so it leaves about €8 a train-km for maintenance and track wear.
+
+| Upside case, Option 1a | A year |
+|---|---|
+| Extra running cost at €6 per vehicle-km | €0.57m |
+| Fare revenue, central demand (84,600 journeys) at the central fare (€4.24) | €0.36m |
+| **Net cost** | **€0.21m** (fares cover about 63%) |
+| Net cost with the high demand (231,200 journeys) at the central fare | €0.41m surplus |
+| Break-even demand at the central fare | about 135,000 journeys a year |
+
+This is the case to test first in a trial: it only holds if Irish Rail confirms the extra running fits existing crew shifts, which is the first check in the next steps below. Option 2 needs more running, so its upside net cost is about €0.72m.
+
 ## Wider assessment
 
 Option 1a scores positively or neutrally on every heading, and its main uncertainty is its net cost. The headings below are those long used in Irish transport appraisal. A formal appraisal would use the seven criteria in TAF Module 7.
@@ -146,10 +163,10 @@ The biggest risk is the two main line moves, because the model cannot see the ma
 
 | Risk | Why it matters | How to check |
 |---|---|---|
-| Main line moves east of Ballyhaunis | Each version moves two trains, by up to 31 minutes. They may clash with other trains, crossings or the Dublin end. | Irish Rail path check on the Dublin–Westport line. |
+| Main line moves east of Ballyhaunis | Each version moves two trains, by up to 32 minutes. They may clash with other trains, crossings or the Dublin end. | Irish Rail path check on the Dublin–Westport line. |
 | Unit diagrams at Westport | A train arriving later may form a later departure from Westport. The model does not link them. | Check the rolling stock diagrams. |
 | Freight on the Ballina branch | The working timetable is not public. The Thursday freight trains are now kept, with their Mayo times estimated from the IRRS Journal. They cost Option 1a one connection without a Manulla loop. | Overlay the freight working timetable. |
-| Crew shifts | 108 more railcar minutes a day may need a longer or extra shift. That is the difference between the low and high cost. | Check the crew roster. |
+| Crew shifts | 106 more railcar minutes a day may need a longer or extra shift. That is the difference between the low and high cost. | Check the crew roster. |
 | Turnaround time | The 3-minute version needs turnarounds below today's 5-minute minimum. | Use the 5-minute version, which needs none. |
 | Reliability | With 2–10 minute changes, a late main line train can break a connection. | Agree how long the railcar waits for a late train, as it does today. |
 | Demand and fares | Take-up, the other-trip multiplier and the hospital, student and event figures are assumptions, and the fare is a national average. | A survey or a 12-month trial with passenger counts, and Irish Rail's Ballina–Castlebar fares. |

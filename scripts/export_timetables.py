@@ -65,6 +65,16 @@ def join_through(rows):
     return out
 
 
+def freight_rows(path):
+    """The freight paths the options keep, for the train charts (not for journeys)."""
+    import yaml
+    with open(path) as fh:
+        paths = yaml.safe_load(fh).get("freight_paths") or []
+    mins = lambda t: None if t is None else int(t[:2]) * 60 + int(t[3:5])
+    place = lambda st: "manulla" if st == "manulla_bay" else st
+    return [{"id": f["id"], "stops": [[place(st), mins(a), mins(d)] for st, a, d in f["stops"]]} for f in paths]
+
+
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--out", required=True)
@@ -130,6 +140,8 @@ def main(argv=None):
         out["places"] = {**old.get("places", {}), **out["places"]}
         out.setdefault("gtfs", old.get("gtfs"))
         out.setdefault("date", old.get("date"))
+    # freight is drawn on the train charts only; the journey planner never offers it
+    out["freight"] = freight_rows(a.freight) if a.freight else []
     today = next((o for o in out["options"] if o["key"] == "today"), None)
     if today and not any(t["kind"] == "main" for t in today["trains"]):
         sys.exit(f"no main line trains on {out.get('date')} in {out.get('gtfs')}: is the date inside the feed?")

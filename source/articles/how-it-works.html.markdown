@@ -14,26 +14,34 @@ Every timetable on this site comes from an open-source scheduling model. The cod
 
 ## Reading the train charts
 
-These two charts show every train between Ballina and Westport across one weekday, today and with the re-timed Ballina train (Option 1a). Railway planners call this a time-distance or "string line" chart.
+These charts show every train between Ballina and Westport across one Thursday, today and with each option. Railway planners call this a time-distance or "string line" chart. The [timetable page](/timetable.html) shows the same chart for whichever option you pick.
 
 <div class="not-prose my-6 grid gap-6">
 <figure>
 <figcaption class="mb-1 font-bold">Today</figcaption>
-<svg id="marey-today" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of today's trains between Ballina and Westport"></svg>
+<svg data-marey="today" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of today's trains between Ballina and Westport"></svg>
 </figure>
 <figure>
-<figcaption class="mb-1 font-bold">With the re-timed Ballina train</figcaption>
-<svg id="marey-option" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of the proposed timetable between Ballina and Westport"></svg>
+<figcaption class="mb-1 font-bold">Option 1a: the re-timed Ballina train</figcaption>
+<svg data-marey="1a" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of Option 1a between Ballina and Westport"></svg>
+</figure>
+<figure>
+<figcaption class="mb-1 font-bold">Option 1a with a Manulla loop</figcaption>
+<svg data-marey="1a-loop" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of Option 1a with a Manulla loop between Ballina and Westport"></svg>
+</figure>
+<figure>
+<figcaption class="mb-1 font-bold">Option 2: direct trains, with a Manulla loop</figcaption>
+<svg data-marey="2" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of Option 2 between Ballina and Westport"></svg>
 </figure>
 </div>
 
 How to read them:
 
-- **Across** is the time of day, from 05:00 to 23:00. **Down** is the line, with Ballina at the top and Westport at the bottom.
+- **Across** is the time of day, from 05:00 to 23:30. **Down** is the line, with Ballina at the top and Westport at the bottom.
 - **Each sloping line is one train.** A line going down is travelling towards Westport; a line going up is travelling towards Ballina. The steeper the line, the faster the train.
-- **Green lines** are the Ballina train, which runs between Ballina and Manulla. **Blue lines** are the Dublin–Westport trains, which pass Manulla on their way between Claremorris and Westport. **Red lines** are new Ballina trips.
-- **A connection** is where a green line and a blue line meet at Manulla within a few minutes of each other. In the lower chart, every blue line has a green line meeting it in each direction. In the upper chart, many do not.
-- **Single track.** Two trains can only pass each other at a station with a loop. On the chart, lines going opposite ways may only cross at those stations. This is why a loop at Manulla matters: it lets the Ballina train continue to Castlebar and Westport without blocking the Dublin trains.
+- **Blue lines** are the Dublin–Westport trains, which pass Manulla on their way between Claremorris and Westport. **Green lines** are the Ballina railcar. In today's timetable and Option 1a it runs between Ballina and Manulla; in Option 2 it also runs on to Castlebar and Westport. **Red lines** are new railcar trips. **Grey dashed lines** are the Thursday freight trains on the Ballina branch, which turn off at Manulla towards Claremorris.
+- **A connection** is where a green line and a blue line meet at Manulla within a few minutes of each other. Every option keeps every connection today's timetable makes, and adds more.
+- **Single track.** Two trains can only pass each other at a station with a loop. On the chart, lines going opposite ways may only cross at those stations. A thicker Manulla line marks an option with a loop there, which lets the Ballina train wait for a Dublin train while another train passes, and run on to Castlebar and Westport.
 
 <script src="/javascripts/maytro.js" defer></script>
 <script src="/javascripts/charts.js" defer></script>
@@ -73,7 +81,8 @@ The model uses Google's OR-Tools CP-SAT solver to choose which railcar trips run
 - let only one train into a single-track section at a time
 - never put more trains at a station than it has tracks
 - give each railcar its turnaround
-- keep every Dublin connection Irish Rail guarantees today
+- keep the Thursday freight trains' paths on the Ballina branch
+- keep every Dublin connection Irish Rail guarantees today, and every other connection the Ballina train makes at Manulla today, in both directions, with a wait of no more than 10 minutes
 
 Within those rules it looks for the timetable that gives the most useful service: for each pair of towns, how many hours of the day have a train, direct or with one short change. Trains spread through the day score better than trains bunched together, and long waits at Manulla cost points.
 
@@ -86,10 +95,10 @@ The model exports each option's full timetable to a file the website loads. A Gi
 ## What the model doesn't cover
 
 - **The main line east of Ballyhaunis.** Where an option moves a Dublin–Westport train, Irish Rail would need to confirm the new path.
-- **Freight.** The freight working timetable isn't public, so freight paths on the Ballina branch aren't reserved.
+- **Exact freight times.** The Thursday freight trains are kept, but the working timetable isn't public, so their times in Mayo are estimates from the Irish Railway Record Society Journal. Other days and any extra freight aren't modelled.
 - **Crew rosters.** The model reports extra running time, not shifts.
 - **The exact layout at Manulla.** The Ballina railcar is assumed to wait clear of the main line, as it does today.
 
 ## History
 
-The first version of Maytró, in 2023, used a hand-written scheduling algorithm in Ruby and the Irish Rail website's journey data. It found the same Option 1a timetable the new model finds, by a different method. You can read the [2023 draft timetable](/articles/2023-draft-timetable.html) it produced.
+The first version of Maytró, in 2023, used a hand-written scheduling algorithm in Ruby and the Irish Rail website's journey data. Its Option 1a is close to what the new model finds, by a different method: 6 trains Ballina to Westport and 5 back, as with the Manulla loop, but using two 3-minute turnarounds at Ballina. You can read the [2023 draft timetable](/articles/2023-draft-timetable.html) it produced.
