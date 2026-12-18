@@ -1,5 +1,5 @@
 ---
-title: "Ballina–Westport–Dublin connections: improving the timetable with existing trains"
+title: "Ballina, Castlebar and Westport rail connections: improving the timetable with existing trains"
 layout: report_layout
 kicker: "Summary for decision makers · 18 December 2026"
 pdf: /downloads/maytro-summary.pdf
@@ -11,7 +11,7 @@ notes:
 description: Ten of the 11 Dublin–Westport trains at Manulla can connect with Ballina in both directions using the existing railcar, re-timed, and a passing loop at Manulla makes it all 11.
 ---
 
-# Ballina–Westport–Dublin connections: improving the timetable with existing trains
+# Ballina, Castlebar and Westport rail connections: improving the timetable with existing trains
 
 ## Summary
 
@@ -25,7 +25,7 @@ The Ballina railcar is timed for Dublin connections only, so most journeys withi
 
 - Ballina to Castlebar or Westport has a usable train in only 3 of the 17 hours between 06:00 and 23:00.
 - Castlebar or Westport to Ballina has a usable train in only 2 of those hours.
-- The first connection from Dublin or Castlebar reaches Ballina at 09:07, too late for school or a 9am start. Deputy Paul Lawless [raised this with the Minister](https://www.con-telegraph.ie/2026/04/04/mayo-commuters-late-for-work-and-school-due-to-irish-rail-timetable/) in April 2026, together with the hour-long waits at Manulla.
+- The first connection from a Dublin train reaches Ballina at 09:07, too late for school or a 9am start. From Castlebar there is a 06:05 arrival, and then nothing until 09:07, after a 65-minute wait at Manulla. Deputy Paul Lawless [raised this with the Minister](https://www.con-telegraph.ie/2026/04/04/mayo-commuters-late-for-work-and-school-due-to-irish-rail-timetable/) in April 2026, together with the hour-long waits at Manulla.
 
 The railcar, its crew and the track are already in place. The opportunity lies in when the railcar runs.
 
@@ -40,27 +40,27 @@ The proposal has two parts. The figures count main line trains at Manulla that h
 
 Both parts keep the Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford). With the loop, the two main line moves change: the 08:05 from Ballyhaunis runs 6 minutes later, and the 09:45 from Westport leaves at 10:17. The loop could instead carry direct trains: Ballina–Castlebar 9 trains out and 7 back, most of them direct, with no main line train moved, at about twice the running cost. The [proposal](/proposal.html#choice) sets out the trade-off.
 
-**Ballina to Westport**
+**Ballina to Castlebar and Westport**
 
-| Ballina dep | Westport arr | Journey | Today |
+| Ballina dep | Castlebar arr | Westport arr | Today |
 |---|---|---|---|
-| 08:02 | 08:57 | 55 min | No connection |
-| 15:04 | 15:59 | 55 min | 15:05, arr 15:59 |
-| 17:09 | 18:02 | 53 min | No connection |
-| 20:47 | 21:41 | 54 min | 20:43, arr 21:41 |
-| 22:01 | 22:56 | 55 min | 22:00, arr 22:56 |
+| 08:02 | 08:39 | 08:57 | No connection |
+| 15:04 | 15:40 | 15:59 | 15:05, Castlebar 15:40 |
+| 17:09 | 17:43 | 18:02 | No connection |
+| 20:47 | 21:23 | 21:41 | 20:43, Castlebar 21:23 |
+| 22:01 | 22:38 | 22:56 | 22:00, Castlebar 22:38 |
 
-**Westport to Ballina**
+**Westport and Castlebar to Ballina**
 
-| Westport dep | Ballina arr | Journey | Today |
+| Westport dep | Castlebar dep | Ballina arr | Today |
 |---|---|---|---|
-| 05:15 | 06:05 | 50 min | 05:15, arr 06:05 |
-| 07:08 | 07:57 | 49 min | 07:15, arr 09:07, after a 65-minute wait at Manulla |
-| 09:17 | 10:05 | 48 min | 09:45, arr 11:06, after a 35-minute wait |
-| 13:10 | 13:58 | 48 min | 13:10, arr 14:00 |
-| 18:30 | 19:21 | 51 min | 18:30, arr 19:19 |
+| 05:15 | 05:28 | 06:05 | Same times |
+| 07:08 | 07:21 | 07:57 | Castlebar 07:28, Ballina 09:07, after a 65-minute wait at Manulla |
+| 09:17 | 09:30 | 10:05 | Castlebar 09:58, Ballina 11:06, after a 35-minute wait |
+| 13:10 | 13:23 | 13:58 | Castlebar 13:23, Ballina 14:00 |
+| 18:30 | 18:43 | 19:21 | Castlebar 18:43, Ballina 19:19 |
 
-All journeys change at Manulla, with 2 to 10 minutes between trains. Castlebar gets the same trains: 34 to 37 minutes from Ballina, and 35 to 38 back. "No connection" means today's railcar does not meet that train within 30 minutes.
+All journeys change at Manulla, with 2 to 10 minutes between trains. Ballina to Castlebar takes 34 to 37 minutes, and 35 to 38 back; Ballina to Westport takes 53 to 55 minutes, and 48 to 51 back. "No connection" means today's railcar does not meet that train within 30 minutes.
 
 **Proposed Ballina railcar times**
 
