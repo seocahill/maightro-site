@@ -18,14 +18,14 @@ description: The Westport and Ballina lines are timed mainly around trains to an
     <table>
       <thead><tr><th>Option</th><th>What changes</th><th>Result</th><th>When</th></tr></thead>
       <tbody>
-        <% [["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and move two main line trains a few minutes within Mayo.", "5 trains Ballina to Westport, 5 back. All 11 Dublin connections kept. 10 of 11 main line trains also meet Ballina the other way, alongside the freight trains.", "Now"],
-            ["1a + loop", "Better connections, with a Manulla loop", "As 1a, with a passing loop at Manulla.", "6 trains Ballina to Westport, 5 back. All 11 Dublin connections kept, and all 11 main line trains also meet Ballina the other way.", "Preferred"],
-            ["2", "Direct trains, with a Manulla loop", "The railcar also runs through to Castlebar and Westport, and turns some trips at Castlebar. No main line train moves.", "5 trains Ballina to Westport, 6 back, 2 each way direct. Ballina–Castlebar 9 trains out and 7 back. All 11 Dublin connections and all 6 of today's connections the other way kept, but no more.", "Alternative"]].each do |k, t, d, n, tag| %>
+        <% [["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and run two Westport–Dublin trains earlier: the 07:15 at 07:08 and the 09:45 at 09:17.", "5 trains a day each way between Ballina and Castlebar, all running on to or from Westport. All 11 Dublin connections kept. 10 of 11 main line trains also meet Ballina the other way, alongside the freight trains.", "Now, no capital cost"],
+            ["1a + loop", "Better connections, with a Manulla loop", "As 1a, with a passing loop at Manulla. The two main line moves change: the 08:05 from Ballyhaunis runs 6 minutes later, and the 09:45 from Westport leaves at 10:17.", "6 trains from Ballina to Castlebar, 5 back, all running on to or from Westport. All 11 Dublin connections kept, and all 11 main line trains also meet Ballina the other way.", "With the loop: every connection"],
+            ["2", "Direct trains, with a Manulla loop", "The railcar also runs through to Castlebar and Westport, and turns some trips at Castlebar. No main line train moves.", "9 trains from Ballina to Castlebar, 7 back. 5 of them run on to Westport, and 6 come back from there, 2 each way direct. All 11 Dublin connections and all 6 of today's connections the other way kept, but no more.", "With the loop: most trains, some direct"]].each do |k, t, d, n, tag| %>
           <tr>
             <td class="whitespace-nowrap"><strong><%= k %></strong></td>
             <td><strong><%= t %>.</strong> <%= d %></td>
             <td><%= n %></td>
-            <td class="whitespace-nowrap <%= tag == "Preferred" ? "font-bold" : "text-mute" %>"><%= tag %></td>
+            <td class="text-mute"><%= tag %></td>
           </tr>
         <% end %>
       </tbody>
@@ -69,6 +69,27 @@ description: The Westport and Ballina lines are timed mainly around trains to an
       <li><strong>Limits.</strong> Option 1a, with and without the loop, is proven the best timetable on the model's score under these rules. Option 2 is the best found in the time we gave it, not proven best. An earlier version of it on this site dropped some of today's connections and has been replaced. The model can't see the main line east of Ballyhaunis, train crew rosters, or which train set forms which service at Westport.</li>
     </ul>
 
+    <h2 id="choice">The trade-off, and our recommendation</h2>
+    <p>Option 1a can start at the next timetable change. The other two both need the Manulla loop, and the same loop serves either, so the choice between them is about how to use it, not what to build.</p>
+    <table>
+      <thead><tr><th></th><th>Option 1a</th><th>1a + loop</th><th>Option 2: direct trains + loop</th></tr></thead>
+      <tbody>
+        <tr><td><strong>When</strong></td><td>Next timetable change</td><td>Once the loop is built</td><td>Once the loop is built</td></tr>
+        <tr><td><strong>Capital cost</strong></td><td>None</td><td>The loop, not yet estimated</td><td>The same loop</td></tr>
+        <tr><td><strong>Ballina ↔ Castlebar, trains a day out / back</strong></td><td>5 / 5</td><td>6 / 5</td><td>9 / 7</td></tr>
+        <tr><td><strong>Direct trains, no change at Manulla</strong></td><td>None</td><td>None</td><td>Ballina–Castlebar: 6 of 9 out, all 7 back. Ballina–Westport: 2 each way</td></tr>
+        <tr><td><strong>Main line trains meeting Ballina both ways</strong></td><td>10 of 11</td><td>11 of 11</td><td>6 of 11, all of today's</td></tr>
+        <tr><td><strong>Main line trains moved</strong></td><td>2</td><td>2</td><td>None</td></tr>
+        <tr><td><strong>Running cost a year, fuel and wear only / at Irish Rail's average</strong></td><td>€0.57m / €2.1m</td><td>€0.57m / €2.1m</td><td>€1.1m / €4.0m</td></tr>
+        <tr><td><strong>Best for</strong></td><td>Starting now</td><td>Every connection, at the lowest running cost</td><td>Ballina–Castlebar, and direct trains</td></tr>
+      </tbody>
+    </table>
+    <p>All three keep every Dublin connection Irish Rail guarantees today. In every version of Option 1a, passengers between Ballina and Castlebar or Westport change at Manulla.</p>
+    <p><strong>Our recommendation.</strong> Start Option 1a at the next timetable change: it needs no capital spending and takes Ballina–Castlebar from 3 trains a day each way to 5. Build the Manulla loop. Once it is open, choosing between 1a + loop and Option 2 is a timetable decision, which can be revisited at any timetable change.</p>
+    <ul>
+      <li><strong>1a + loop is the better value on our figures.</strong> It serves the same journeys we count for about half the running cost, and meets every main line train both ways.</li>
+      <li><strong>Option 2 is the better service between Ballina and Castlebar,</strong> Mayo's two largest towns: 9 trains out and 7 back against 3 each way today, some of them direct. It is the one to choose if Irish Rail can't move the two main line trains, or if trial counts show Ballina–Castlebar demand can carry the extra running. Our counts give direct trains no credit for avoiding the change at Manulla, so they understate it.</li>
+    </ul>
     <h2 id="next">Next steps</h2>
     <p>We would welcome the following:</p>
     <ol>

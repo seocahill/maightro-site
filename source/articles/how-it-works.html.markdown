@@ -77,7 +77,7 @@ Each option is then a short list of settings: which railcars run, where each may
 
 The model uses Google's OR-Tools CP-SAT solver to choose which railcar trips run and when. It must:
 
-- keep every main line train at its published time, unless the option allows a few minutes' move within Mayo
+- keep every main line train at its published time, unless the option allows it to move within Mayo
 - let only one train into a single-track section at a time
 - never put more trains at a station than it has tracks
 - give each railcar its turnaround
