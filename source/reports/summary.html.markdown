@@ -40,6 +40,8 @@ The proposal has two parts. The figures count main line trains at Manulla that h
 
 Both parts keep the Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford). With the loop, the two main line moves change: the 08:05 from Ballyhaunis runs 6 minutes later, and the 09:45 from Westport leaves at 10:17. The loop could instead carry direct trains: Ballina–Castlebar 9 trains out and 7 back, most of them direct, with no main line train moved, at about twice the running cost. The [proposal](/proposal.html#choice) sets out the trade-off.
 
+**If the freight trains can move instead.** The freight times in the model are our estimates, and Irish Rail may find it easier to re-path a freight train than a passenger train. In our first runs, without the freight trains, Option 1a met all 11 main line trains both ways without a loop, still moving two main line trains. Re-timing the railcar with no main line train moved met 7 of the 11, with the same 18 trips and no extra running cost. Neither has yet been re-run with the freight trains moved.
+
 **Ballina to Castlebar and Westport**
 
 | Ballina dep | Castlebar arr | Westport arr | Today |
@@ -109,7 +111,7 @@ Irish Rail are best placed to check these points. The code is public at [github.
 
 ## What we are asking
 
-1. **Irish Rail:** check the re-timed railcar schedule against freight paths and crew rosters, and confirm whether the two main line moves are possible east of Ballyhaunis.
+1. **Irish Rail:** check the re-timed railcar schedule against freight paths and crew rosters, confirm whether the two main line moves are possible east of Ballyhaunis, and say whether the Thursday freight trains could be re-pathed instead.
 2. **Department of Transport and the NTA:** support including the change in the next timetable consultation. It needs no capital spending and no new subsidy.
 3. **A short meeting:** walk through the timetable with Irish Rail's timetabling team. We will share the model and its data in advance.
 
