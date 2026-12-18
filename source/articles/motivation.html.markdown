@@ -28,7 +28,7 @@ This site is my attempt to show, with real timetables, what Mayo's existing rail
 
 Five of Mayo's six largest towns are on a railway that is open every day: Castlebar, Ballina, Westport, Claremorris and Ballyhaunis. With Foxford, the six railway towns are home to about 38,500 people, 28% of the county ([Census 2022](https://westerndevelopment.ie/insights/changing-town-populations-in-the-western-region-in-census-2022/)). Their surrounding areas add more.
 
-But the timetable is built around Dublin. The Ballina railcar shuttles to Manulla Junction to meet Dublin–Westport trains, and its times follow theirs. Today Ballina has a usable train to Castlebar or Westport in 3 hours of the day. The first connection reaches Ballina at 09:07, too late for school or a 9am start. About 1,100 people commute between the Ballina and Castlebar areas, and public transport carries under 1% of them ([Western Development Commission](https://westerndevelopment.ie/wp-content/uploads/2024/09/Castlebar-labour-catchment.pdf)). The [journey times](/journeys.html) page shows today's connections.
+But the timetable is built around Dublin. The Ballina railcar shuttles to Manulla Junction to meet Dublin–Westport trains, and its times follow theirs. Today Ballina has a usable train to Castlebar or Westport in 3 hours of the day. The first connection from a Dublin train reaches Ballina at 09:07, too late for school or a 9am start. About 1,100 people commute between the Ballina and Castlebar areas, and public transport carries under 1% of them ([Western Development Commission](https://westerndevelopment.ie/wp-content/uploads/2024/09/Castlebar-labour-catchment.pdf)). The [journey times](/journeys.html) page shows today's connections.
 
 ## Why it hasn't happened
 
@@ -135,7 +135,7 @@ A local railway could do something similar for how Mayo's towns are seen, by vis
 
 ## Summing up
 
-Mayo has a railway linking five of its six largest towns, and a railcar that already runs all day. Re-timing it would connect every Dublin–Westport train with Ballina and make commuting between Ballina and Castlebar possible, with no new trains or track. A loop at Manulla would then allow through trains from Ballina to Castlebar and Westport.
+Mayo has a railway linking five of its six largest towns, and a railcar that already runs all day. Re-timing it would connect 10 of the 11 Dublin–Westport trains with Ballina in both directions and make commuting between Ballina and Castlebar possible, with no new trains or track. A loop at Manulla would then connect all 11, or allow through trains from Ballina to Castlebar and Westport.
 
 Regional strategy, the county plan and national transport and climate policy all support this. What's missing is a timetable planned for journeys within Mayo, and the [submission to the NTA](/reports/nta-submission.html) asks for exactly that.
 

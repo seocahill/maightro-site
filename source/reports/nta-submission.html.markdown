@@ -24,7 +24,7 @@ The Rail Project Prioritisation Strategy (2025) already identifies passing loops
 
 ## Why
 
-The Mayo timetable is built around Dublin. Today Ballina has a usable train to Castlebar or Westport in 3 hours of the day, and the first connection reaches Ballina at 09:07. Yet about 1,100 people commute between Ballina and Castlebar, and about 1,900 between Castlebar and Westport ([Western Development Commission](https://westerndevelopment.ie/wp-content/uploads/2024/09/Castlebar-labour-catchment.pdf)).
+The Mayo timetable is built around Dublin. Today Ballina has a usable train to Castlebar or Westport in 3 hours of the day, and the first connection from a Dublin train reaches Ballina at 09:07. Yet about 1,100 people commute between Ballina and Castlebar, and about 1,900 between Castlebar and Westport ([Western Development Commission](https://westerndevelopment.ie/wp-content/uploads/2024/09/Castlebar-labour-catchment.pdf)).
 
 ## What it would deliver
 
