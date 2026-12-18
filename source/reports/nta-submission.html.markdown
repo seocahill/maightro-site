@@ -30,9 +30,10 @@ The Mayo timetable is built around Dublin. Today Ballina has a usable train to C
 
 | Trains a day, Thursday 17 December 2026, with freight running | Today | Re-timed railcar | Re-timed, with a loop at Manulla | Direct trains, with a loop at Manulla |
 | --- | --- | --- | --- | --- |
-| Ballina to Westport | 3 | 5 | 6 | 5 |
-| Westport to Ballina | 3 | 5 | 5 | 6 |
 | Ballina to Castlebar | 3 | 5 | 6 | 9 |
+| Castlebar to Ballina | 3 | 5 | 5 | 7 |
+| Ballina to Westport (all via Castlebar) | 3 | 5 | 6 | 5 |
+| Westport to Ballina (all via Castlebar) | 3 | 5 | 5 | 6 |
 | Castlebar to Westport | 6 | 6 | 6 | 8 |
 | Dublin connections kept (into every train to Dublin, out of every train from Dublin) | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 |
 | Main line trains also meeting Ballina the other way, for travel within Mayo | 6 of 11 | 10 of 11 | 11 of 11 | 6 of 11 |
