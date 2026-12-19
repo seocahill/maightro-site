@@ -45,47 +45,56 @@ The [proposal](/proposal.html) works within these limits. Its first step re-time
 
 Buses matter, and most of Mayo will always rely on them. TFI Local Link [route 454](https://www.transportforireland.ie/news/tfi-local-link-mayo-launches-new-bus-service-connecting-ballina-to-castlebar/) has run between Ballina and Castlebar since 2023, with three return trips a day via Crossmolina and Pontoon. But the railway between Ballina, Castlebar and Westport is already built, signalled, staffed and running every day. Using it better costs running time, not construction.
 
-The two work best together. The Mayo County Development Plan calls for "a greater integration of bus and rail services". Local buses that meet trains at Ballina and Castlebar would carry the railway's reach into the towns' surrounding areas. These are two sketches of what that could look like.
+The two work best together. The Mayo County Development Plan calls for "a greater integration of bus and rail services". Mayo County Council's Local Transport Plans for Ballina and Castlebar each propose a town bus, every 30 minutes, under the National Transport Authority's town bus programme. Both would stop at the railway station, so buses timed to meet trains would carry the railway's reach into each town.
 
 <div class="not-prose my-6">
 <figure class="linemap max-w-[520px]">
-<svg class="block h-auto w-full" viewBox="0 0 520 440" role="img" aria-label="Ballina local bus network. The Tireragh line runs from Crossmolina through Ballina and the Quay to Enniscrone. The Tirawley line runs from Killala through Ballina and Ardnaree to Bonniconlon. Both meet the railway at Ballina station.">
-<path d="M322 0 C300 80 340 140 315 220 S330 360 310 440" fill="none" stroke-width="30" style="stroke: rgb(var(--blue) / 0.14)"/>
-<g fill="none" stroke-width="8" stroke-linecap="round"><path d="M90 390 L430 50" style="stroke: rgb(var(--nephin))"/><path d="M90 50 L430 390" style="stroke: rgb(var(--costello))"/></g>
-<circle class="s" cx="90" cy="390" r="9"/><circle class="s" cx="350" cy="130" r="7"/><circle class="s" cx="430" cy="50" r="9"/>
-<circle class="s" cx="90" cy="50" r="9"/><circle class="s" cx="350" cy="310" r="7"/><circle class="s" cx="430" cy="390" r="9"/>
-<rect class="s" x="240" y="200" width="40" height="40" rx="12" style="stroke-width: 4"/>
+<svg class="block h-auto w-full" viewBox="0 0 520 460" role="img" aria-label="Ballina town bus proposed in the Ballina Local Transport Plan. One route from Hollister on the Foxford Road via Bunree, Ballina railway station, Libradore and the town centre, across the River Moy to Ardnaree, the Quay and the Quay school.">
+<path d="M320 0 V460" fill="none" stroke-width="30" style="stroke: rgb(var(--blue) / 0.14)"/>
+<path d="M110 420 V150 H460 V30" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="stroke: rgb(var(--nephin))"/>
+<circle class="s" cx="110" cy="420" r="9"/><circle class="s" cx="110" cy="355" r="7"/><circle class="s" cx="110" cy="220" r="7"/>
+<circle class="s" cx="240" cy="150" r="9"/><circle class="s" cx="390" cy="150" r="7"/><circle class="s" cx="460" cy="90" r="7"/><circle class="s" cx="460" cy="30" r="9"/>
+<rect class="s" x="90" y="270" width="40" height="40" rx="12" style="stroke-width: 4"/>
 <g font-size="17">
-<text x="90" y="426" text-anchor="middle">Crossmolina</text><text x="368" y="136">The Quay</text><text x="430" y="30" text-anchor="middle">Enniscrone</text>
-<text x="90" y="30" text-anchor="middle">Killala</text><text x="368" y="316">Ardnaree</text><text x="430" y="426" text-anchor="middle">Bonniconlon</text>
-<text x="222" y="218" text-anchor="end" font-size="18" font-weight="700">Ballina</text><text class="m" x="222" y="238" text-anchor="end" font-size="14">rail and bus</text>
-<text class="m" x="298" y="432" text-anchor="end" font-size="14" font-style="italic">River Moy</text>
+<text x="132" y="426">Hollister, Foxford Road</text><text x="132" y="361">Bunree</text>
+<text x="146" y="296" font-size="18" font-weight="700">Ballina station</text>
+<text x="132" y="226">Libradore</text><text class="m" x="132" y="246" font-size="14">hospital, St Mary's school</text>
+<text x="240" y="128" text-anchor="middle" font-weight="700">Town centre</text><text class="m" x="240" y="180" text-anchor="middle" font-size="14">Market Square hub</text>
+<text x="390" y="180" text-anchor="middle">Ardnaree</text>
+<text x="442" y="96" text-anchor="end">The Quay</text><text x="442" y="36" text-anchor="end">Quay school</text>
+<text class="m" x="308" y="446" text-anchor="end" font-size="14" font-style="italic">River Moy</text>
 </g>
 </svg>
-<p class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-[15px]"><span class="inline-flex items-center gap-2"><span class="inline-block h-1.5 w-6" style="background: rgb(var(--nephin))"></span>Tireragh line</span><span class="inline-flex items-center gap-2"><span class="inline-block h-1.5 w-6" style="background: rgb(var(--costello))"></span>Tirawley line</span></p>
-<figcaption class="mt-2 text-[15px] text-mute">An example local bus network for Ballina, linking the traditional satellite towns of 500 to 2,000 people. Ardnaree is the east bank of the town centre and the Quay is the main suburb. Tireragh and Tirawley are historical túatha either side of the town.</figcaption>
+<figcaption class="mt-2 text-[15px] text-mute">The town bus proposed in the <a href="https://www.mayo.ie/getmedia/b221988b-f1db-410f-848c-26497f7253f1/Ballina-Local-Transport-Plan.pdf">Ballina Local Transport Plan</a> (2025): one route of about 10.8 km, every 30 minutes, with about 30 stops each way, timed to meet Local Link buses at a mobility hub in Market Square. Simplified from the plan's Figure 7-2; not to scale.</figcaption>
 </figure>
 </div>
 
 <div class="not-prose my-6">
-<figure class="linemap max-w-[500px]">
-<svg class="block h-auto w-full" viewBox="0 0 500 520" role="img" aria-label="Castlebar orbital bus. A loop from Castlebar railway station via The Mall, Theatre and Hospital, University, Shopping centres, Church, Linenhall Arts, Market Street, Movieworld, Stadium, Baxter and the Industrial and Retail Park, back to the station.">
-<rect x="180" y="60" width="140" height="400" rx="50" fill="none" stroke-width="8" style="stroke: rgb(var(--nephin))"/>
-<circle class="s" cx="320" cy="120" r="8"/><circle class="s" cx="320" cy="190" r="8"/><circle class="s" cx="320" cy="260" r="8"/><circle class="s" cx="320" cy="330" r="8"/><circle class="s" cx="320" cy="400" r="8"/>
-<circle class="s" cx="250" cy="460" r="8"/>
-<circle class="s" cx="180" cy="400" r="8"/><circle class="s" cx="180" cy="330" r="8"/><circle class="s" cx="180" cy="260" r="8"/><circle class="s" cx="180" cy="190" r="8"/><circle class="s" cx="180" cy="120" r="8"/>
-<rect class="s" x="230" y="40" width="40" height="40" rx="12" style="stroke-width: 4"/>
+<figure class="linemap max-w-[520px]">
+<svg class="block h-auto w-full" viewBox="0 0 520 460" role="img" aria-label="Castlebar town bus routes proposed in the Castlebar Local Transport Plan. A north/south route from the south-west through Mayo University Hospital and ATU on the Old Westport Road to the town centre and the north-east. An east/west route from the west of the town through the town centre and the eastern business parks to Castlebar railway station. The two meet in the town centre at Stephen Garvey Way.">
+<g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 200 H470 V380" style="stroke: rgb(var(--nephin))"/>
+<path d="M70 430 L390 21" style="stroke: rgb(var(--costello))"/>
+</g>
+<circle class="s" cx="40" cy="200" r="9"/><circle class="s" cx="380" cy="200" r="7"/>
+<circle class="s" cx="70" cy="430" r="9"/><circle class="s" cx="160" cy="315" r="7"/><circle class="s" cx="390" cy="21" r="9"/>
+<circle class="s" cx="250" cy="200" r="11"/>
+<rect class="s" x="450" y="380" width="40" height="40" rx="12" style="stroke-width: 4"/>
 <g font-size="17">
-<text x="250" y="26" text-anchor="middle" font-size="18" font-weight="700">Castlebar station</text>
-<text x="338" y="126">The Mall</text><text x="338" y="196">Theatre &amp; Hospital</text><text x="338" y="266">University</text><text x="338" y="336">Shopping centres</text><text x="338" y="406">Church</text>
-<text x="250" y="492" text-anchor="middle">Linenhall Arts</text>
-<text x="162" y="406" text-anchor="end">Market Street</text><text x="162" y="336" text-anchor="end">Movieworld</text><text x="162" y="266" text-anchor="end">Stadium</text><text x="162" y="196" text-anchor="end">Baxter</text>
-<text x="162" y="115" text-anchor="end">Industrial &amp;</text><text x="162" y="135" text-anchor="end">Retail Park</text>
+<text x="40" y="180">West of town</text>
+<text x="268" y="228" font-weight="700">Town centre</text><text class="m" x="268" y="248" font-size="14">Stephen Garvey Way</text><text class="m" x="268" y="266" font-size="14">interchange; Mill Street</text><text class="m" x="268" y="284" font-size="14">car park hub</text>
+<text x="380" y="180" text-anchor="middle">Business parks</text>
+<text x="438" y="406" text-anchor="end" font-size="18" font-weight="700">Castlebar station</text>
+<text x="178" y="321">Mayo University Hospital</text><text class="m" x="178" y="341" font-size="14">and ATU, Old Westport Road</text>
+<text x="92" y="436">South-west</text><text x="372" y="26" text-anchor="end">North-east</text>
 </g>
 </svg>
-<figcaption class="mt-2 text-[15px] text-mute">My attempt at an orbital bus line for Castlebar, starting and finishing at the railway station. The <a href="https://consult.mayo.ie/en/consultation/draft-castlebar-town-environs-local-area-plan-2023-2029">Draft Castlebar Town Plan</a> (section 7.9.1) describes two bus routes, one of which serves the station on a roundabout route.</figcaption>
+<p class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-[15px]"><span class="inline-flex items-center gap-2"><span class="inline-block h-1.5 w-6" style="background: rgb(var(--nephin))"></span>East/west route</span><span class="inline-flex items-center gap-2"><span class="inline-block h-1.5 w-6" style="background: rgb(var(--costello))"></span>North/south route</span></p>
+<figcaption class="mt-2 text-[15px] text-mute">The two town bus routes proposed in the <a href="https://www.mayo.ie/getmedia/aed77368-4612-4cac-8856-95e3b31a7f12/Castlebar_Local_Transport_Plan_2024.pdf">Castlebar Local Transport Plan</a> (2024) and the <a href="https://www.mayo.ie/getmedia/99c3a387-efbc-4d85-91e3-378414452275/Written-Statement-Castlebar-Town-Environs-Local-Area-Plan-2023-2029.pdf">Castlebar Local Area Plan 2023–2029</a> (section 7.9.1): about 19 km together, a bus every 30 minutes on each, timed to connect in the town centre. The east/west route serves the railway station. Simplified from the plan's Figures 5-1 and 5-2; not to scale.</figcaption>
 </figure>
 </div>
+
+Westport has no town bus route yet. Its [Local Transport Plan](https://www.mayo.ie/getmedia/7cd45ee9-3e36-42db-81c2-8227c33895dc/Westport-Local-Transport-Plan_Final_1.pdf) (2024) recommends assessing a dedicated Westport town bus with the National Transport Authority, and looked at a shuttle between the town centre and the railway station timed to meet trains. That was not taken forward, because bus services are outside the council's control.
 
 ## Policy
 
