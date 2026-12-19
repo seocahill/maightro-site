@@ -1,7 +1,7 @@
 ---
 title: "Submission to the NTA Draft Integrated Implementation Plan 2027–2032"
 layout: report_layout
-kicker: "Consultation submission · 17 December 2026"
+kicker: "Consultation submission · 19 December 2026"
 pdf: /downloads/maytro-nta-submission.pdf
 notes:
   - title: Consultation
@@ -17,7 +17,7 @@ description: "Maytró's submission asks the NTA to include the Westport and Ball
 
 We welcome the draft Plan and its quick wins programme for loops on single-track lines (section 9.10). We ask that it include the Westport and Ballina lines, with two measures:
 
-1. **Re-time the Ballina railcar** at the next timetable change. No capital cost, no new train or crew, and fares could cover most or all of the running cost.
+1. **Re-time the Ballina railcar** at the next timetable change. No capital cost, no new train or crew, and fares could cover most or all of the running cost. If the two main line moves it needs aren't possible, re-timing the railcar's existing 18 trips alone still adds a connection, at no extra cost.
 2. **Build a passing loop at Manulla Junction**, so the railcar can run through to Castlebar and Westport.
 
 The Rail Project Prioritisation Strategy (2025) already identifies passing loops on the Westport/Ballina route ([Department of Transport](https://www.gov.ie/en/department-of-transport/press-releases/ministers-welcome-publication-of-rail-project-prioritisation-strategy/)).
@@ -28,17 +28,19 @@ The Mayo timetable is built around Dublin. Today Ballina has a usable train to C
 
 ## What it would deliver
 
-| Trains a day, Thursday 17 December 2026, with freight running | Today | Re-timed railcar | Re-timed, with a loop at Manulla | Direct trains, with a loop at Manulla |
-| --- | --- | --- | --- | --- |
-| Ballina to Castlebar | 3 | 5 | 6 | 9 |
-| Castlebar to Ballina | 3 | 5 | 5 | 7 |
-| Ballina to Westport (all via Castlebar) | 3 | 5 | 6 | 5 |
-| Westport to Ballina (all via Castlebar) | 3 | 5 | 5 | 6 |
-| Castlebar to Westport | 6 | 6 | 6 | 8 |
-| Dublin connections kept (into every train to Dublin, out of every train from Dublin) | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 |
-| Main line trains also meeting Ballina the other way, for travel within Mayo | 6 of 11 | 10 of 11 | 11 of 11 | 6 of 11 |
+| Trains a day, Thursday 17 December 2026, with freight running | Today | Re-timed, same 18 trips, no main line moves | Re-timed railcar, 4 extra trips | Re-timed, with a loop at Manulla | Direct trains, with a loop at Manulla |
+| --- | --- | --- | --- | --- | --- |
+| Ballina to Castlebar | 3 | 4 | 5 | 6 | 9 |
+| Castlebar to Ballina | 3 | 3 | 5 | 5 | 7 |
+| Ballina to Westport (all via Castlebar) | 3 | 4 | 5 | 6 | 5 |
+| Westport to Ballina (all via Castlebar) | 3 | 3 | 5 | 5 | 6 |
+| Castlebar to Westport | 6 | 6 | 6 | 6 | 8 |
+| Dublin connections kept (into every train to Dublin, out of every train from Dublin) | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 |
+| Main line trains also meeting Ballina the other way, for travel within Mayo | 6 of 11 | 7 of 11 | 10 of 11 | 11 of 11 | 6 of 11 |
+| Main line trains moved | – | none | 2 | 2 | none |
+| Extra running cost a year (fuel and wear) | – | none | €0.57m | €0.57m | about €1.1m |
 
-Every Dublin connection Irish Rail guarantees today is kept, and so is every connection the Ballina train makes today the other way. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. With the loop, the railcar can instead run some trains direct to Castlebar and Westport. Keeping every connection limits that to more Ballina–Castlebar trains and 2 direct Ballina–Westport trains each way. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+Every Dublin connection Irish Rail guarantees today is kept, and so is every connection the Ballina train makes today the other way. The Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) cost the re-timed railcar one connection; the loop wins it back. Re-timing the existing trips alone, with no main line train moved, loses nothing to the freight trains. With the loop, the railcar can instead run some trains direct to Castlebar and Westport. Keeping every connection limits that to more Ballina–Castlebar trains and 2 direct Ballina–Westport trains each way. Figures are from an open scheduling model run on Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
 
 ## Costings
 
