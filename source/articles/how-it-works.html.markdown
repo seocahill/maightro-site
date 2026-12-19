@@ -22,6 +22,10 @@ These charts show every train between Ballina and Westport across one Thursday, 
 <svg data-marey="today" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of today's trains between Ballina and Westport"></svg>
 </figure>
 <figure>
+<figcaption class="mb-1 font-bold">Do-minimum: the same trips, re-timed</figcaption>
+<svg data-marey="do-min" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of the do-minimum between Ballina and Westport"></svg>
+</figure>
+<figure>
 <figcaption class="mb-1 font-bold">Option 1a: the re-timed Ballina train</figcaption>
 <svg data-marey="1a" class="chart block h-auto w-full" viewBox="0 0 600 300" role="img" aria-label="Time-distance chart of Option 1a between Ballina and Westport"></svg>
 </figure>
@@ -39,8 +43,8 @@ How to read them:
 
 - **Across** is the time of day, from 05:00 to 23:30. **Down** is the line, with Ballina at the top and Westport at the bottom.
 - **Each sloping line is one train.** A line going down is travelling towards Westport; a line going up is travelling towards Ballina. The steeper the line, the faster the train.
-- **Blue lines** are the Dublin–Westport trains, which pass Manulla on their way between Claremorris and Westport. **Green lines** are the Ballina railcar. In today's timetable and Option 1a it runs between Ballina and Manulla; in Option 2 it also runs on to Castlebar and Westport. **Red lines** are new railcar trips. **Grey dashed lines** are the Thursday freight trains on the Ballina branch, which turn off at Manulla towards Claremorris.
-- **A connection** is where a green line and a blue line meet at Manulla within a few minutes of each other. Every option keeps every connection today's timetable makes, and Option 1a adds more.
+- **Blue lines** are the Dublin–Westport trains, which pass Manulla on their way between Claremorris and Westport. **Green lines** are the Ballina railcar. In today's timetable, the do-minimum and Option 1a it runs between Ballina and Manulla; in Option 2 it also runs on to Castlebar and Westport. **Red lines** are new railcar trips. **Grey dashed lines** are the Thursday freight trains on the Ballina branch, which turn off at Manulla towards Claremorris.
+- **A connection** is where a green line and a blue line meet at Manulla within a few minutes of each other. Every option keeps every connection today's timetable makes, and the do-minimum and Option 1a add more.
 - **Single track.** Two trains can only pass each other at a station with a loop. On the chart, lines going opposite ways may only cross at those stations. A thicker Manulla line marks an option with a loop there, which lets the Ballina train wait for a Dublin train while another train passes, and run on to Castlebar and Westport.
 
 <script src="/javascripts/maytro.js" defer></script>
