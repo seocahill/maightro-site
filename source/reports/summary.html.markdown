@@ -1,7 +1,7 @@
 ---
 title: "Ballina, Castlebar and Westport rail connections: improving the timetable with existing trains"
 layout: report_layout
-kicker: "Summary for decision makers · 18 December 2026"
+kicker: "Summary for decision makers · 19 December 2026"
 pdf: /downloads/maytro-summary.pdf
 notes:
   - title: Next steps
