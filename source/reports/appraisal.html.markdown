@@ -178,24 +178,27 @@ The model's code and data are public at [github.com/seocahill/maightro](https://
 
 ## Recommendation and next steps
 
-Option 1a can start at the next timetable change. The other two options both need the Manulla loop, and the same loop serves either, so the choice between them is about how to use it, not what to build.
+The do-minimum and Option 1a can start at the next timetable change. The other two options both need the Manulla loop, and the same loop serves either, so the choice between them is about how to use it, not what to build.
 
-| | Option 1a | 1a + loop | Option 2: direct trains + loop |
-|---|---|---|---|
-| When | Next timetable change | Once the loop is built | Once the loop is built |
-| Capital cost | None | The loop, not yet estimated | The same loop |
-| Ballina ↔ Castlebar, trains a day out / back | 5 / 5 | 6 / 5 | 9 / 7 |
-| Direct trains, no change at Manulla | None | None | Ballina–Castlebar: 6 of 9 out, all 7 back. Ballina–Westport: 2 each way |
-| Main line trains meeting Ballina both ways | 10 of 11 | 11 of 11 | 6 of 11, all of today's |
-| Main line trains moved | 2 | 2 | None |
-| Running cost a year, fuel and wear only / central | €0.57m / €2.14m | €0.57m / €2.14m | €1.1m / €4.0m |
-| Cost per extra journey, central | €25 | €25 | €47 |
-| Best for | Starting now | Every connection, at the lowest running cost | Ballina–Castlebar, and direct trains |
+| | Do-minimum: re-time only* | Option 1a | 1a + loop | Option 2: direct trains + loop |
+|---|---|---|---|---|
+| When | Next timetable change | Next timetable change | Once the loop is built | Once the loop is built |
+| Capital cost | None | None | The loop, not yet estimated | The same loop |
+| Ballina ↔ Castlebar, trains a day out / back | 4 / 3 | 5 / 5 | 6 / 5 | 9 / 7 |
+| Direct trains, no change at Manulla | None | None | None | Ballina–Castlebar: 6 of 9 out, all 7 back. Ballina–Westport: 2 each way |
+| Main line trains meeting Ballina both ways | 7 of 11 | 10 of 11 | 11 of 11 | 6 of 11, all of today's |
+| Main line trains moved | None | 2 | 2 | None |
+| Running cost a year, fuel and wear only / central | None: the same 18 trips | €0.57m / €2.14m | €0.57m / €2.14m | €1.1m / €4.0m |
+| Cost per extra journey, central | Not estimated | €25 | €25 | €47 |
+| Best for | If Irish Rail can't move main line trains or build the loop | Starting now | Every connection, at the lowest running cost | Ballina–Castlebar, and direct trains |
+
+\* Do-minimum figures are from the first runs, before the freight trains were added, and have not yet been re-run with them.
 
 Take Option 1a with 5-minute turnarounds forward to an Irish Rail timetable check. If the main line moves work, include it in the next timetable consultation, ideally as a 12-month trial with passenger counts. Plan the Manulla loop alongside it. Once the loop is open, choosing between 1a + loop and Option 2 is a timetable decision, which can be revisited at any timetable change:
 
 - **1a + loop is the better value on these figures.** It serves the same counted journeys for about half the running cost, and meets every main line train both ways.
 - **Option 2 is the better service between Ballina and Castlebar,** with 9 trains out and 7 back against 3 today, some of them direct, and no main line train moved. Choose it if Irish Rail can't move the two main line trains, or if the trial's counts show Ballina–Castlebar demand can carry the extra running. The demand figures give direct trains no credit for avoiding the change at Manulla, so they understate it.
+- **If Irish Rail can neither move main line trains nor build the loop,** take the do-minimum: the railcar's existing 18 trips, re-timed. It is a smaller gain, 7 of 11 connections against 6 today, but it costs nothing extra and is better than nothing. Re-run it with the freight trains before relying on that figure.
 
 1. **Irish Rail:** check the two main line moves east of Ballyhaunis, the Westport unit diagrams, branch freight paths and the crew roster, and say whether the Thursday freight trains could be re-pathed instead of the main line trains.
 2. **NTA and the Department of Transport:** agree the extra running for about €0.6m to €2.9m a year, subject to that check, and support a trial.

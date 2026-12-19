@@ -18,7 +18,8 @@ description: The Westport and Ballina lines are timed mainly around trains to an
     <table>
       <thead><tr><th>Option</th><th>What changes</th><th>Result</th><th>When</th></tr></thead>
       <tbody>
-        <% [["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and run two Westport–Dublin trains earlier: the 07:15 at 07:08 and the 09:45 at 09:17.", "5 trains a day each way between Ballina and Castlebar, all running on to or from Westport. All 11 Dublin connections kept. 10 of 11 main line trains also meet Ballina the other way, alongside the freight trains.", "Now, no capital cost"],
+        <% [["Do-min", "Re-time only", "Re-time the Ballina railcar's existing 18 trips. No main line train moves, and no extra trips.", "4 trains from Ballina to Castlebar, 3 back, all running on to or from Westport. All 11 Dublin connections kept. 7 of 11 main line trains also meet Ballina the other way. Figures from before the freight trains were added.", "Fallback: no main line moves, no extra cost"],
+            ["1a", "Better connections", "Re-time the Ballina railcar, add 4 short trips a day, and run two Westport–Dublin trains earlier: the 07:15 at 07:08 and the 09:45 at 09:17.", "5 trains a day each way between Ballina and Castlebar, all running on to or from Westport. All 11 Dublin connections kept. 10 of 11 main line trains also meet Ballina the other way, alongside the freight trains.", "Now, no capital cost"],
             ["1a + loop", "Better connections, with a Manulla loop", "As 1a, with a passing loop at Manulla. The two main line moves change: the 08:05 from Ballyhaunis runs 6 minutes later, and the 09:45 from Westport leaves at 10:17.", "6 trains from Ballina to Castlebar, 5 back, all running on to or from Westport. All 11 Dublin connections kept, and all 11 main line trains also meet Ballina the other way.", "With the loop: every connection"],
             ["2", "Direct trains, with a Manulla loop", "The railcar also runs through to Castlebar and Westport, and turns some trips at Castlebar. No main line train moves.", "9 trains from Ballina to Castlebar, 7 back. 5 of them run on to Westport, and 6 come back from there, 2 each way direct. All 11 Dublin connections and all 6 of today's connections the other way kept, but no more.", "With the loop: most trains, some direct"]].each do |k, t, d, n, tag| %>
           <tr>
@@ -70,27 +71,28 @@ description: The Westport and Ballina lines are timed mainly around trains to an
     </ul>
 
     <h2 id="choice">The trade-off, and our recommendation</h2>
-    <p>Option 1a can start at the next timetable change. The other two both need the Manulla loop, and the same loop serves either, so the choice between them is about how to use it, not what to build.</p>
+    <p>The do-minimum and Option 1a can start at the next timetable change. The other two both need the Manulla loop, and the same loop serves either, so the choice between them is about how to use it, not what to build.</p>
     <table>
-      <thead><tr><th></th><th>Option 1a</th><th>1a + loop</th><th>Option 2: direct trains + loop</th></tr></thead>
+      <thead><tr><th></th><th>Do-minimum: re-time only*</th><th>Option 1a</th><th>1a + loop</th><th>Option 2: direct trains + loop</th></tr></thead>
       <tbody>
-        <tr><td><strong>When</strong></td><td>Next timetable change</td><td>Once the loop is built</td><td>Once the loop is built</td></tr>
-        <tr><td><strong>Capital cost</strong></td><td>None</td><td>The loop, not yet estimated</td><td>The same loop</td></tr>
-        <tr><td><strong>Ballina ↔ Castlebar, trains a day out / back</strong></td><td>5 / 5</td><td>6 / 5</td><td>9 / 7</td></tr>
-        <tr><td><strong>Direct trains, no change at Manulla</strong></td><td>None</td><td>None</td><td>Ballina–Castlebar: 6 of 9 out, all 7 back. Ballina–Westport: 2 each way</td></tr>
-        <tr><td><strong>Main line trains meeting Ballina both ways</strong></td><td>10 of 11</td><td>11 of 11</td><td>6 of 11, all of today's</td></tr>
-        <tr><td><strong>Main line trains moved</strong></td><td>2</td><td>2</td><td>None</td></tr>
-        <tr><td><strong>Running cost a year, fuel and wear only / at Irish Rail's average</strong></td><td>€0.57m / €2.1m</td><td>€0.57m / €2.1m</td><td>€1.1m / €4.0m</td></tr>
-        <tr><td><strong>Best for</strong></td><td>Starting now</td><td>Every connection, at the lowest running cost</td><td>Ballina–Castlebar, and direct trains</td></tr>
+        <tr><td><strong>When</strong></td><td>Next timetable change</td><td>Next timetable change</td><td>Once the loop is built</td><td>Once the loop is built</td></tr>
+        <tr><td><strong>Capital cost</strong></td><td>None</td><td>None</td><td>The loop, not yet estimated</td><td>The same loop</td></tr>
+        <tr><td><strong>Ballina ↔ Castlebar, trains a day out / back</strong></td><td>4 / 3</td><td>5 / 5</td><td>6 / 5</td><td>9 / 7</td></tr>
+        <tr><td><strong>Direct trains, no change at Manulla</strong></td><td>None</td><td>None</td><td>None</td><td>Ballina–Castlebar: 6 of 9 out, all 7 back. Ballina–Westport: 2 each way</td></tr>
+        <tr><td><strong>Main line trains meeting Ballina both ways</strong></td><td>7 of 11</td><td>10 of 11</td><td>11 of 11</td><td>6 of 11, all of today's</td></tr>
+        <tr><td><strong>Main line trains moved</strong></td><td>None</td><td>2</td><td>2</td><td>None</td></tr>
+        <tr><td><strong>Running cost a year, fuel and wear only / at Irish Rail's average</strong></td><td>None: the same 18 trips</td><td>€0.57m / €2.1m</td><td>€0.57m / €2.1m</td><td>€1.1m / €4.0m</td></tr>
+        <tr><td><strong>Best for</strong></td><td>If Irish Rail can't move main line trains or build the loop</td><td>Starting now</td><td>Every connection, at the lowest running cost</td><td>Ballina–Castlebar, and direct trains</td></tr>
       </tbody>
     </table>
-    <p>All three keep every Dublin connection Irish Rail guarantees today. In every version of Option 1a, passengers between Ballina and Castlebar or Westport change at Manulla.</p>
+    <p>* Do-minimum figures are from our first runs, before the freight trains were added, and have not yet been re-run with them. All four keep every Dublin connection Irish Rail guarantees today. In the do-minimum and every version of Option 1a, passengers between Ballina and Castlebar or Westport change at Manulla.</p>
     <p><strong>Our recommendation.</strong> Start Option 1a at the next timetable change: it needs no capital spending and takes Ballina–Castlebar from 3 trains a day each way to 5. Build the Manulla loop. Once it is open, choosing between 1a + loop and Option 2 is a timetable decision, which can be revisited at any timetable change.</p>
     <ul>
       <li><strong>1a + loop is the better value on our figures.</strong> It serves the same journeys we count for about half the running cost, and meets every main line train both ways.</li>
       <li><strong>Option 2 is the better service between Ballina and Castlebar,</strong> Mayo's two largest towns: 9 trains out and 7 back against 3 each way today, some of them direct. It is the one to choose if Irish Rail can't move the two main line trains, or if trial counts show Ballina–Castlebar demand can carry the extra running. Our counts give direct trains no credit for avoiding the change at Manulla, so they understate it.</li>
     </ul>
-    <p><strong>If the freight trains can move instead.</strong> The freight times in the model are our estimates, and Irish Rail may find it easier to re-path a freight train than a passenger train. In our first runs, without the freight trains, Option 1a met all 11 main line trains both ways without a loop, still moving two main line trains. Re-timing the railcar with no main line train moved met 7 of the 11, with the same 18 trips and no extra running cost. Neither has yet been re-run with the freight trains moved.</p>
+    <p><strong>If Irish Rail says no to moves and the loop.</strong> If Irish Rail can't move main line trains or build the loop, the fallback is the do-minimum: re-time the railcar's existing 18 trips, with no main line train moved and no extra running cost. On our first runs, before the freight trains were added, it met 7 of the 11 main line trains both ways, against 6 today, with 4 trains a day from Ballina to Castlebar and Westport and 3 back. It is a smaller gain, but it is better than nothing, and it has not yet been re-run with the freight trains.</p>
+    <p><strong>If the freight trains can move instead.</strong> The freight times in the model are our estimates, and Irish Rail may find it easier to re-path a freight train than a passenger train. In our first runs, without the freight trains, Option 1a met all 11 main line trains both ways without a loop, still moving two main line trains. That has not yet been re-run with the freight trains moved.</p>
     <h2 id="next">Next steps</h2>
     <p>We would welcome the following:</p>
     <ol>

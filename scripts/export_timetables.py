@@ -23,6 +23,10 @@ from maytro_engine.scenario import load_scenarios
 # "today" is the published timetable.
 OPTIONS = [
     ("status_quo", [], "today", "Today", "The published Irish Rail timetable."),
+    ("do_minimum", [], "do-min", "Re-time only",
+     "Do-minimum. The same Ballina railcar doing the same number of trips as today, re-timed to meet "
+     "more Dublin–Westport trains at Manulla. No main line train moves, no extra trips, no new trains "
+     "or track."),
     ("option_1a_5min_turns", [], "1a", "Better connections",
      "Option 1a. The same Ballina railcar, re-timed with four extra short trips a day so it meets "
      "Dublin–Westport trains at Manulla in both directions. Two main line trains move within Mayo. "
