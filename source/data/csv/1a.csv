@@ -2,52 +2,52 @@ option,option_name,train,kind,stop,station,arrive,depart
 1a,Better connections,ballina_railcar-01,railcar,1,Ballina,,05:06
 1a,Better connections,ballina_railcar-01,railcar,2,Foxford,05:17,05:17
 1a,Better connections,ballina_railcar-01,railcar,3,Manulla Junction,05:33,
-1a,Better connections,6099_7599,main,1,Westport,,05:15
-1a,Better connections,6099_7599,main,2,Castlebar,05:28,05:28
-1a,Better connections,6099_7599,main,3,Manulla Junction,05:34,05:35
-1a,Better connections,6099_7599,main,4,Claremorris,05:48,05:48
-1a,Better connections,6099_7599,main,5,Ballyhaunis,06:01,
+1a,Better connections,6110_7664,main,1,Westport,,05:15
+1a,Better connections,6110_7664,main,2,Castlebar,05:28,05:28
+1a,Better connections,6110_7664,main,3,Manulla Junction,05:34,05:35
+1a,Better connections,6110_7664,main,4,Claremorris,05:48,05:48
+1a,Better connections,6110_7664,main,5,Ballyhaunis,06:01,
 1a,Better connections,ballina_railcar-02,railcar,1,Manulla Junction,,05:38
 1a,Better connections,ballina_railcar-02,railcar,2,Foxford,05:52,05:52
 1a,Better connections,ballina_railcar-02,railcar,3,Ballina,06:05,
 1a,Better connections,ballina_railcar-03,railcar,1,Ballina,,06:58
 1a,Better connections,ballina_railcar-03,railcar,2,Foxford,07:09,07:09
 1a,Better connections,ballina_railcar-03,railcar,3,Manulla Junction,07:25,
-1a,Better connections,6099_7607,main,1,Westport,,07:08
-1a,Better connections,6099_7607,main,2,Castlebar,07:21,07:21
-1a,Better connections,6099_7607,main,3,Manulla Junction,07:28,07:29
-1a,Better connections,6099_7607,main,4,Claremorris,07:43,07:43
-1a,Better connections,6099_7607,main,5,Ballyhaunis,07:57,
+1a,Better connections,6110_7672,main,1,Westport,,07:08
+1a,Better connections,6110_7672,main,2,Castlebar,07:21,07:21
+1a,Better connections,6110_7672,main,3,Manulla Junction,07:28,07:29
+1a,Better connections,6110_7672,main,4,Claremorris,07:43,07:43
+1a,Better connections,6110_7672,main,5,Ballyhaunis,07:57,
 1a,Better connections,ballina_railcar-04,railcar,1,Manulla Junction,,07:30
 1a,Better connections,ballina_railcar-04,railcar,2,Foxford,07:44,07:44
 1a,Better connections,ballina_railcar-04,railcar,3,Ballina,07:57,
 1a,Better connections,ballina_railcar-05,railcar,1,Ballina,,08:02
 1a,Better connections,ballina_railcar-05,railcar,2,Foxford,08:13,08:13
 1a,Better connections,ballina_railcar-05,railcar,3,Manulla Junction,08:29,
-1a,Better connections,6099_7682,main,1,Ballyhaunis,,08:05
-1a,Better connections,6099_7682,main,2,Claremorris,08:19,08:19
-1a,Better connections,6099_7682,main,3,Manulla Junction,08:32,08:32
-1a,Better connections,6099_7682,main,4,Castlebar,08:39,08:39
-1a,Better connections,6099_7682,main,5,Westport,08:57,
+1a,Better connections,6110_7747,main,1,Ballyhaunis,,08:05
+1a,Better connections,6110_7747,main,2,Claremorris,08:19,08:19
+1a,Better connections,6110_7747,main,3,Manulla Junction,08:32,08:32
+1a,Better connections,6110_7747,main,4,Castlebar,08:39,08:39
+1a,Better connections,6110_7747,main,5,Westport,08:57,
 1a,Better connections,ballina_railcar-06,railcar,1,Manulla Junction,,08:34
 1a,Better connections,ballina_railcar-06,railcar,2,Foxford,08:48,08:48
 1a,Better connections,ballina_railcar-06,railcar,3,Ballina,09:01,
 1a,Better connections,ballina_railcar-07,railcar,1,Ballina,,09:06
 1a,Better connections,ballina_railcar-07,railcar,2,Foxford,09:17,09:17
 1a,Better connections,ballina_railcar-07,railcar,3,Manulla Junction,09:33,
-1a,Better connections,6099_7621,main,1,Westport,,09:17
-1a,Better connections,6099_7621,main,2,Castlebar,09:30,09:30
-1a,Better connections,6099_7621,main,3,Manulla Junction,09:36,09:36
-1a,Better connections,6099_7621,main,4,Claremorris,09:51,09:54
-1a,Better connections,6099_7621,main,5,Ballyhaunis,10:06,
+1a,Better connections,6110_7686,main,1,Westport,,09:17
+1a,Better connections,6110_7686,main,2,Castlebar,09:30,09:30
+1a,Better connections,6110_7686,main,3,Manulla Junction,09:36,09:36
+1a,Better connections,6110_7686,main,4,Claremorris,09:51,09:54
+1a,Better connections,6110_7686,main,5,Ballyhaunis,10:06,
 1a,Better connections,ballina_railcar-08,railcar,1,Manulla Junction,,09:38
 1a,Better connections,ballina_railcar-08,railcar,2,Foxford,09:52,09:52
 1a,Better connections,ballina_railcar-08,railcar,3,Ballina,10:05,
-1a,Better connections,6099_7702,main,1,Ballyhaunis,,10:07
-1a,Better connections,6099_7702,main,2,Claremorris,10:21,10:23
-1a,Better connections,6099_7702,main,3,Manulla Junction,10:36,10:36
-1a,Better connections,6099_7702,main,4,Castlebar,10:42,10:42
-1a,Better connections,6099_7702,main,5,Westport,11:02,
+1a,Better connections,6110_7750,main,1,Ballyhaunis,,10:07
+1a,Better connections,6110_7750,main,2,Claremorris,10:21,10:23
+1a,Better connections,6110_7750,main,3,Manulla Junction,10:36,10:36
+1a,Better connections,6110_7750,main,4,Castlebar,10:42,10:42
+1a,Better connections,6110_7750,main,5,Westport,11:02,
 1a,Better connections,ballina_railcar-09,railcar,1,Ballina,,10:10
 1a,Better connections,ballina_railcar-09,railcar,2,Foxford,10:21,10:21
 1a,Better connections,ballina_railcar-09,railcar,3,Manulla Junction,10:37,
@@ -57,70 +57,70 @@ option,option_name,train,kind,stop,station,arrive,depart
 1a,Better connections,ballina_railcar-11,railcar,1,Ballina,,12:59
 1a,Better connections,ballina_railcar-11,railcar,2,Foxford,13:10,13:10
 1a,Better connections,ballina_railcar-11,railcar,3,Manulla Junction,13:26,
-1a,Better connections,6099_7629,main,1,Westport,,13:10
-1a,Better connections,6099_7629,main,2,Castlebar,13:23,13:23
-1a,Better connections,6099_7629,main,3,Manulla Junction,13:29,13:29
-1a,Better connections,6099_7629,main,4,Claremorris,13:44,13:44
-1a,Better connections,6099_7629,main,5,Ballyhaunis,13:58,
+1a,Better connections,6110_7694,main,1,Westport,,13:10
+1a,Better connections,6110_7694,main,2,Castlebar,13:23,13:23
+1a,Better connections,6110_7694,main,3,Manulla Junction,13:29,13:29
+1a,Better connections,6110_7694,main,4,Claremorris,13:44,13:44
+1a,Better connections,6110_7694,main,5,Ballyhaunis,13:58,
 1a,Better connections,ballina_railcar-12,railcar,1,Manulla Junction,,13:31
 1a,Better connections,ballina_railcar-12,railcar,2,Foxford,13:45,13:45
 1a,Better connections,ballina_railcar-12,railcar,3,Ballina,13:58,
 1a,Better connections,ballina_railcar-13,railcar,1,Ballina,,15:04
 1a,Better connections,ballina_railcar-13,railcar,2,Foxford,15:15,15:15
 1a,Better connections,ballina_railcar-13,railcar,3,Manulla Junction,15:31,
-1a,Better connections,6099_7710,main,1,Ballyhaunis,,15:06
-1a,Better connections,6099_7710,main,2,Claremorris,15:21,15:21
-1a,Better connections,6099_7710,main,3,Manulla Junction,15:34,15:34
-1a,Better connections,6099_7710,main,4,Castlebar,15:40,15:40
-1a,Better connections,6099_7710,main,5,Westport,15:59,
+1a,Better connections,6110_7777,main,1,Ballyhaunis,,15:06
+1a,Better connections,6110_7777,main,2,Claremorris,15:21,15:21
+1a,Better connections,6110_7777,main,3,Manulla Junction,15:34,15:34
+1a,Better connections,6110_7777,main,4,Castlebar,15:40,15:40
+1a,Better connections,6110_7777,main,5,Westport,15:59,
 1a,Better connections,ballina_railcar-14,railcar,1,Manulla Junction,,15:36
 1a,Better connections,ballina_railcar-14,railcar,2,Foxford,15:50,15:50
 1a,Better connections,ballina_railcar-14,railcar,3,Ballina,16:03,
-1a,Better connections,6099_7657,main,1,Westport,,16:20
-1a,Better connections,6099_7657,main,2,Castlebar,16:33,16:33
-1a,Better connections,6099_7657,main,3,Claremorris,16:51,16:51
-1a,Better connections,6099_7657,main,4,Ballyhaunis,17:06,
-1a,Better connections,6099_7719,main,1,Ballyhaunis,,17:08
-1a,Better connections,6099_7719,main,2,Claremorris,17:23,17:23
-1a,Better connections,6099_7719,main,3,Manulla Junction,17:37,17:38
-1a,Better connections,6099_7719,main,4,Castlebar,17:43,17:43
-1a,Better connections,6099_7719,main,5,Westport,18:02,
+1a,Better connections,6110_7722,main,1,Westport,,16:20
+1a,Better connections,6110_7722,main,2,Castlebar,16:33,16:33
+1a,Better connections,6110_7722,main,3,Claremorris,16:51,16:51
+1a,Better connections,6110_7722,main,4,Ballyhaunis,17:06,
+1a,Better connections,6110_7786,main,1,Ballyhaunis,,17:08
+1a,Better connections,6110_7786,main,2,Claremorris,17:23,17:23
+1a,Better connections,6110_7786,main,3,Manulla Junction,17:37,17:38
+1a,Better connections,6110_7786,main,4,Castlebar,17:43,17:43
+1a,Better connections,6110_7786,main,5,Westport,18:02,
 1a,Better connections,ballina_railcar-15,railcar,1,Ballina,,17:09
 1a,Better connections,ballina_railcar-15,railcar,2,Foxford,17:20,17:20
 1a,Better connections,ballina_railcar-15,railcar,3,Manulla Junction,17:36,
 1a,Better connections,ballina_railcar-16,railcar,1,Manulla Junction,,17:41
 1a,Better connections,ballina_railcar-16,railcar,2,Foxford,17:55,17:55
 1a,Better connections,ballina_railcar-16,railcar,3,Ballina,18:08,
-1a,Better connections,ballina_railcar-17,railcar,1,Ballina,,18:22
-1a,Better connections,ballina_railcar-17,railcar,2,Foxford,18:33,18:33
-1a,Better connections,ballina_railcar-17,railcar,3,Manulla Junction,18:49,
-1a,Better connections,6099_7668,main,1,Westport,,18:30
-1a,Better connections,6099_7668,main,2,Castlebar,18:43,18:43
-1a,Better connections,6099_7668,main,3,Manulla Junction,18:50,18:51
-1a,Better connections,6099_7668,main,4,Claremorris,19:05,19:05
-1a,Better connections,6099_7668,main,5,Ballyhaunis,19:19,
-1a,Better connections,ballina_railcar-18,railcar,1,Manulla Junction,,18:54
-1a,Better connections,ballina_railcar-18,railcar,2,Foxford,19:08,19:08
-1a,Better connections,ballina_railcar-18,railcar,3,Ballina,19:21,
+1a,Better connections,ballina_railcar-17,railcar,1,Ballina,,18:20
+1a,Better connections,ballina_railcar-17,railcar,2,Foxford,18:31,18:31
+1a,Better connections,ballina_railcar-17,railcar,3,Manulla Junction,18:47,
+1a,Better connections,6110_7733,main,1,Westport,,18:30
+1a,Better connections,6110_7733,main,2,Castlebar,18:43,18:43
+1a,Better connections,6110_7733,main,3,Manulla Junction,18:50,18:51
+1a,Better connections,6110_7733,main,4,Claremorris,19:05,19:05
+1a,Better connections,6110_7733,main,5,Ballyhaunis,19:19,
+1a,Better connections,ballina_railcar-18,railcar,1,Manulla Junction,,18:52
+1a,Better connections,ballina_railcar-18,railcar,2,Foxford,19:06,19:06
+1a,Better connections,ballina_railcar-18,railcar,3,Ballina,19:19,
 1a,Better connections,ballina_railcar-19,railcar,1,Ballina,,20:47
 1a,Better connections,ballina_railcar-19,railcar,2,Foxford,20:58,20:58
 1a,Better connections,ballina_railcar-19,railcar,3,Manulla Junction,21:14,
-1a,Better connections,6099_7738,main,1,Ballyhaunis,,20:48
-1a,Better connections,6099_7738,main,2,Claremorris,21:03,21:03
-1a,Better connections,6099_7738,main,3,Manulla Junction,21:16,21:16
-1a,Better connections,6099_7738,main,4,Castlebar,21:23,21:23
-1a,Better connections,6099_7738,main,5,Westport,21:41,
+1a,Better connections,6110_7805,main,1,Ballyhaunis,,20:48
+1a,Better connections,6110_7805,main,2,Claremorris,21:03,21:03
+1a,Better connections,6110_7805,main,3,Manulla Junction,21:16,21:16
+1a,Better connections,6110_7805,main,4,Castlebar,21:23,21:23
+1a,Better connections,6110_7805,main,5,Westport,21:41,
 1a,Better connections,ballina_railcar-20,railcar,1,Manulla Junction,,21:19
 1a,Better connections,ballina_railcar-20,railcar,2,Foxford,21:33,21:33
 1a,Better connections,ballina_railcar-20,railcar,3,Ballina,21:46,
-1a,Better connections,6099_7750,main,1,Ballyhaunis,,22:01
-1a,Better connections,6099_7750,main,2,Claremorris,22:15,22:19
-1a,Better connections,6099_7750,main,3,Manulla Junction,22:31,22:32
-1a,Better connections,6099_7750,main,4,Castlebar,22:38,22:38
-1a,Better connections,6099_7750,main,5,Westport,22:56,
-1a,Better connections,ballina_railcar-21,railcar,1,Ballina,,22:01
-1a,Better connections,ballina_railcar-21,railcar,2,Foxford,22:12,22:12
-1a,Better connections,ballina_railcar-21,railcar,3,Manulla Junction,22:28,
-1a,Better connections,ballina_railcar-22,railcar,1,Manulla Junction,,22:33
-1a,Better connections,ballina_railcar-22,railcar,2,Foxford,22:47,22:47
-1a,Better connections,ballina_railcar-22,railcar,3,Ballina,23:00,
+1a,Better connections,6110_7817,main,1,Ballyhaunis,,22:01
+1a,Better connections,6110_7817,main,2,Claremorris,22:15,22:19
+1a,Better connections,6110_7817,main,3,Manulla Junction,22:31,22:32
+1a,Better connections,6110_7817,main,4,Castlebar,22:38,22:38
+1a,Better connections,6110_7817,main,5,Westport,22:56,
+1a,Better connections,ballina_railcar-21,railcar,1,Ballina,,22:03
+1a,Better connections,ballina_railcar-21,railcar,2,Foxford,22:14,22:14
+1a,Better connections,ballina_railcar-21,railcar,3,Manulla Junction,22:30,
+1a,Better connections,ballina_railcar-22,railcar,1,Manulla Junction,,22:35
+1a,Better connections,ballina_railcar-22,railcar,2,Foxford,22:49,22:49
+1a,Better connections,ballina_railcar-22,railcar,3,Ballina,23:02,
