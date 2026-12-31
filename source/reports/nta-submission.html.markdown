@@ -32,15 +32,13 @@ The rail timetable in Mayo is designed primarily around services to and from Dub
 | --- | --- | --- | --- | --- | --- |
 | Ballina to Castlebar | 3 | 4 | 5 | 6 | 9 |
 | Castlebar to Ballina | 3 | 3 | 5 | 5 | 7 |
-| Ballina to Westport (all via Castlebar) | 3 | 4 | 5 | 6 | 5 |
-| Westport to Ballina (all via Castlebar) | 3 | 3 | 5 | 5 | 6 |
 | Castlebar to Westport | 6 | 6 | 6 | 6 | 8 |
 | Dublin connections retained (all trains to and from Dublin) | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 | 11 of 11 |
 | Main line trains also connecting in the other direction, for travel within Mayo | 6 of 11 | 7 of 11 | 10 of 11 | 11 of 11 | 6 of 11 |
 | Main line trains re-timed | – | none | 2 | 2 | none |
 | Additional annual running cost (fuel and wear) | – | none | €0.57m | €0.57m | about €1.1m |
 
-All Dublin connections currently guaranteed by Irish Rail are retained, as are all connections the Ballina train currently makes in the other direction. Accommodating the Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) reduces the connections made by the re-timed railcar by one; the loop would restore that connection. Where only the existing trips are re-timed and no main line train is changed, no connection is lost as a result of the freight trains. With the loop, the railcar could instead operate some trains directly to Castlebar and Westport. The requirement to retain every connection limits this to additional Ballina–Castlebar trains and 2 direct Ballina–Westport trains in each direction. The figures are taken from an open-source scheduling model applied to Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
+All Dublin connections currently guaranteed by Irish Rail are retained, as are all connections the Ballina train currently makes in the other direction. Accommodating the Thursday freight trains (the 11:10 XPO from Ballina and the timber train from Waterford) reduces the connections made by the re-timed railcar by one; the loop would restore that connection. Where only the existing trips are re-timed and no main line train is changed, no connection is lost as a result of the freight trains. With the loop, the railcar could instead operate some trains directly to Castlebar and Westport. The additional trains would run mainly between Ballina and Castlebar. The number of trains between Ballina and Westport would be 11 a day in total, the same as for the re-timed railcar with the loop, and 2 in each direction would be direct. In the other columns, every train between Ballina and Castlebar also serves Westport. The figures are taken from an open-source scheduling model applied to Irish Rail's published timetable ([code and results](https://github.com/seocahill/maightro)).
 
 ## Costings
 
@@ -96,18 +94,31 @@ The loop would restore the layout in place at Manulla until the 1960s, with two 
 
 With the loop and the freight trains operating, the re-timed railcar would connect with all 11 main line trains in both directions, and Ballina would have a sixth train to Westport. The changes to the two main line trains would differ from those in section A: the 08:05 from Ballyhaunis would run 6 minutes later, and the 09:45 Westport to Dublin would depart at 10:17.
 
-Alternatively, the loop would allow the railcar to operate directly to Castlebar and Westport, with some trips terminating at Castlebar and no change to main line trains. The resulting Ballina–Westport journeys would be:
+Alternatively, the loop would allow the railcar to operate directly to Castlebar and Westport, with some trips terminating at Castlebar and no change to main line trains. The resulting journeys would be:
 
-| Ballina to Westport | Westport to Ballina |
-| --- | --- |
-| 07:07 to 08:04 (direct) | 05:15 to 06:24 |
-| 14:44 to 15:59 | 08:10 to 09:01 (direct) |
-| 16:11 to 17:06 (direct) | 09:45 to 11:05 |
-| 20:46 to 21:41 | 13:10 to 14:19 |
-| 22:02 to 22:56 | 17:14 to 18:06 (direct) |
-|  | 18:30 to 19:40 |
+| Ballina dep | Castlebar arr | Westport arr |
+| --- | --- | --- |
+| 05:05 | 05:42 (direct) | – |
+| 07:07 | 07:46 (direct) | 08:04 (direct) |
+| 09:35 | 10:23 | – |
+| 13:00 | 13:37 (direct) | – |
+| 14:44 | 15:21 (direct) | 15:59 |
+| 16:11 | 16:48 (direct) | 17:06 (direct) |
+| 18:21 | 18:58 (direct) | – |
+| 20:46 | 21:23 | 21:41 |
+| 22:02 | 22:38 | 22:56 |
 
-"Direct" indicates that passengers remain on the railcar, which reverses at Manulla. All other journeys require a change at Manulla.
+| Westport dep | Castlebar dep | Ballina arr |
+| --- | --- | --- |
+| 05:15 | 05:47 (direct) | 06:24 |
+| 08:10 (direct) | 08:24 (direct) | 09:01 |
+| 09:45 | 10:28 (direct) | 11:05 |
+| 13:10 | 13:42 (direct) | 14:19 |
+| – | 15:26 (direct) | 16:03 |
+| 17:14 (direct) | 17:28 (direct) | 18:06 |
+| 18:30 | 19:03 (direct) | 19:40 |
+
+"Direct" indicates that passengers remain on the railcar, which reverses at Manulla. All other journeys require a change at Manulla. A dash indicates that there is no connection to or from Westport.
 
 British research indicates that a change of train deters passengers to the same extent as approximately 20 to 40 additional minutes of travel ([Wardman and Hine, 2000](https://eprints.whiterose.ac.uk/2075/1/ITS208_WP546_uploadable.pdf); [Wheat and Wardman, 2017](https://eprints.whiterose.ac.uk/id/eprint/107059/)). Direct trains would therefore be expected to attract more passengers than equivalent journeys requiring a change.
 
