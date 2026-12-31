@@ -84,6 +84,22 @@ Resulting journeys, changing at Manulla:
 
 | Ballina to Westport | Westport to Ballina |
 | --- | --- |
+| 08:02 to 08:57 (new) | 05:15 to 06:05 |
+| 15:04 to 15:59 | 07:08 to 07:57 (new) |
+| 17:09 to 18:02 (new) | 09:17 to 10:05 (new) |
+| 20:47 to 21:41 | 13:10 to 13:58 |
+| 22:01 to 22:56 | 18:30 to 19:21 |
+
+### B. Manulla loop: extension of the Ballina railcar to Castlebar and Westport (measure 2)
+
+The loop would restore the layout in place at Manulla until the 1960s, with two platforms connected to the main line at both ends. The Ballina platform track would be extended beyond the present buffer stop and under the road bridge, which was built for two tracks, to rejoin the main line. A second crossover would be installed at the Westport end. Main line trains could then pass at Manulla, and the Ballina railcar could leave its platform in either direction. A track diagram and further detail are provided on the [proposal page](/proposal.html#manulla). The clearance through the bridge and the length of the loop would require a site survey.
+
+With the loop and the freight trains operating, the re-timed railcar would connect with all 11 main line trains in both directions, and Ballina would have a sixth train to Westport. The changes to the two main line trains would differ from those in section A: the 08:05 from Ballyhaunis would run 6 minutes later, and the 09:45 Westport to Dublin would depart at 10:17.
+
+Alternatively, the loop would allow the railcar to operate directly to Castlebar and Westport, with some trips terminating at Castlebar and no change to main line trains. The resulting Ballina–Westport journeys would be:
+
+| Ballina to Westport | Westport to Ballina |
+| --- | --- |
 | 07:07 to 08:04 (direct) | 05:15 to 06:24 |
 | 14:44 to 15:59 | 08:10 to 09:01 (direct) |
 | 16:11 to 17:06 (direct) | 09:45 to 11:05 |

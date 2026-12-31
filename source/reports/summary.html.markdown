@@ -114,7 +114,7 @@ Irish Rail is best placed to verify these points. The code is public at [github.
 ## Actions requested
 
 1. **Irish Rail:** to assess the re-timed railcar schedule against freight paths and crew rosters, to confirm whether the changes to the two main line trains are possible east of Ballyhaunis, and to advise whether the Thursday freight trains could be re-pathed instead.
-2. **Department of Transport and the NTA:** to support the inclusion of the change in the next timetable consultation. It requires no capital expenditure and no new subsidy.
+2. **Department of Transport and the NTA:** to support the inclusion of the change in the next timetable consultation. It requires no capital expenditure. If the additional running can be accommodated within existing crew shifts, the net cost would be about €0.21m a year at the central demand estimate, and the service would break even at approximately 135,000 additional journeys a year.
 3. **Meeting with Irish Rail:** a short meeting with Irish Rail's timetabling team to review the timetable. The model and its data will be provided in advance.
 
 The change is consistent with the Mayo County Development Plan 2022–2028, which calls for more frequent rail services between Westport, Castlebar and Ballina (Objective MTO 18). It would also precede the passing loops on the Westport/Ballina line planned under the [Rail Project Prioritisation Strategy](https://www.gov.ie/en/department-of-transport/press-releases/ministers-welcome-publication-of-rail-project-prioritisation-strategy/), which would allow further improvements.
